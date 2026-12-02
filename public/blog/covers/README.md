@@ -26,5 +26,10 @@ Fotos de [Pexels](https://www.pexels.com) (licencia libre, uso comercial, sin at
 | web-lenta-como-medirla.jpg | https://www.pexels.com/photo/4458420/ |
 | dominio-com-ar-a-tu-nombre-nic-argentina.jpg | https://www.pexels.com/photo/7875785/ |
 | como-recibir-proyecto-terminado-checklist.jpg | https://www.pexels.com/photo/7651554/ |
+| como-comparar-presupuestos-desarrollo.jpg | https://www.pexels.com/photo/6457522/ |
+| precio-cerrado-o-por-hora.jpg | https://www.pexels.com/photo/11899617/ |
+| tienda-online-no-vende-causas.jpg | https://www.pexels.com/photo/34534099/ |
+| que-chatgpt-recomiende-tu-negocio.jpg | https://www.pexels.com/photo/7188681/ |
+| copias-de-seguridad-comercio.jpg | https://www.pexels.com/photo/3915760/ |
 
 Los artículos sin portada (`cover:` en el .md o "Imagen de portada" en /admin) muestran una portada con la marca, generada por `components/blog/cover.tsx`.
