@@ -2,6 +2,8 @@ import { NextResponse } from "next/server"
 
 export const runtime = "nodejs"
 export const dynamic = "force-dynamic"
+// Room for up to three Gemini attempts (see TOTAL_BUDGET_MS).
+export const maxDuration = 60
 
 // gemini-2.5-flash was retired for new accounts; 3.6-flash is the current tier.
 const MODEL = "gemini-3.6-flash"
@@ -85,49 +87,84 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "bad request" }, { status: 400 })
   }
 
+  const payload = JSON.stringify({
+    systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+    contents: history,
+    generationConfig: {
+      temperature: 0.4,
+      // Gemini 3.x spends "thinking" tokens inside this budget; too low
+      // and replies arrive truncated mid-sentence. (thinkingBudget: 0 is
+      // rejected with INVALID_ARGUMENT on this model.)
+      maxOutputTokens: 1024,
+    },
+  })
+
+  // Gemini fails now and then with 429/5xx, timeouts or an empty candidate.
+  // Those are almost always momentary, so retry before showing the
+  // WhatsApp fallback. Client errors (bad key, bad request) are not retried.
+  const deadline = Date.now() + TOTAL_BUDGET_MS
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    const remaining = deadline - Date.now()
+    if (remaining < 3_000) break
+    const outcome = await callGemini(apiKey, payload, Math.min(ATTEMPT_TIMEOUT_MS, remaining))
+    if (outcome.kind === "ok") return NextResponse.json({ reply: stripMarkdown(outcome.reply) })
+    console.error(`gemini attempt ${attempt}/${MAX_ATTEMPTS} failed:`, outcome.detail)
+    if (outcome.kind === "fatal") break
+    if (attempt < MAX_ATTEMPTS) await sleep(BACKOFF_MS[attempt - 1] ?? 1_500)
+  }
+  return NextResponse.json({ fallback: true })
+}
+
+const MAX_ATTEMPTS = 3
+const BACKOFF_MS = [700, 1_500]
+const ATTEMPT_TIMEOUT_MS = 20_000
+const TOTAL_BUDGET_MS = 45_000
+const RETRYABLE_STATUS = new Set([408, 429, 500, 502, 503, 504])
+
+type Outcome =
+  | { kind: "ok"; reply: string }
+  | { kind: "retry"; detail: string }
+  | { kind: "fatal"; detail: string }
+
+async function callGemini(apiKey: string, payload: string, timeoutMs: number): Promise<Outcome> {
   try {
     const res = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
       {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "x-goog-api-key": apiKey,
-        },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-          contents: history,
-          generationConfig: {
-            temperature: 0.4,
-            // Gemini 3.x spends "thinking" tokens inside this budget; too low
-            // and replies arrive truncated mid-sentence. (thinkingBudget: 0 is
-            // rejected with INVALID_ARGUMENT on this model.)
-            maxOutputTokens: 1024,
-          },
-        }),
-        signal: AbortSignal.timeout(25_000),
+        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+        body: payload,
+        signal: AbortSignal.timeout(timeoutMs),
       },
     )
 
     if (!res.ok) {
-      console.error("gemini error", res.status, await res.text().catch(() => ""))
-      return NextResponse.json({ fallback: true })
+      const body = await res.text().catch(() => "")
+      const detail = `HTTP ${res.status} ${body.slice(0, 500)}`
+      return RETRYABLE_STATUS.has(res.status) ? { kind: "retry", detail } : { kind: "fatal", detail }
     }
 
     const data = await res.json()
-    const reply: unknown = data?.candidates?.[0]?.content?.parts
+    const candidate = data?.candidates?.[0]
+    const reply: unknown = candidate?.content?.parts
       ?.map((p: { text?: string }) => p?.text ?? "")
       .join("")
 
     if (typeof reply !== "string" || reply.trim().length === 0) {
-      return NextResponse.json({ fallback: true })
+      return {
+        kind: "retry",
+        detail: `empty reply (finishReason=${candidate?.finishReason ?? "none"}, blockReason=${data?.promptFeedback?.blockReason ?? "none"})`,
+      }
     }
-
-    return NextResponse.json({ reply: stripMarkdown(reply) })
+    return { kind: "ok", reply }
   } catch (err) {
-    console.error("gemini request failed", err)
-    return NextResponse.json({ fallback: true })
+    // Network errors and our own timeout.
+    return { kind: "retry", detail: err instanceof Error ? `${err.name}: ${err.message}` : String(err) }
   }
+}
+
+function sleep(ms: number) {
+  return new Promise((resolve) => setTimeout(resolve, ms))
 }
 
 /** The widget renders plain text, so markdown the model emits shows up raw. */
