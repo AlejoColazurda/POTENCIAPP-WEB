@@ -13,6 +13,9 @@ import type { ProjectKey } from "@/lib/projects"
 export type Item = { title: string; desc: string }
 export type Faq = { q: string; a: string }
 
+/** Comparison with the usual experience: never names a competitor. */
+export type WhyUs = { title: string; accent: string; points: { others: string; us: string; desc: string }[] }
+
 export type Servicio = {
   slug: string
   /** Short name for chips and nav. */
@@ -24,6 +27,7 @@ export type Servicio = {
   h1: string
   accent: string
   intro: string
+  whyUs?: WhyUs
   includes: Item[]
   forWho: Item[]
   /** Live portfolio projects that show this service. */
@@ -261,6 +265,37 @@ export const SERVICIOS: Servicio[] = [
     accent: "Con un precio fijo.",
     intro:
       "Llevar las redes de un negocio pide tiempo y constancia, y suele quedar para cuando todo lo demás está hecho. Nos ocupamos nosotros: planificamos qué publicar, preparamos el contenido y mantenemos tus cuentas activas. Es un servicio mensual con precio fijo, para empresas y emprendimientos, con todo lo que incluye definido por escrito antes de empezar.",
+    whyUs: {
+      title: "Cualquiera puede subir una foto.",
+      accent: "Nosotros trabajamos con un plan.",
+      points: [
+        {
+          others: "Publican por publicar",
+          us: "Cada publicación tiene un para qué",
+          desc: "El mes arranca con un plan: qué se publica, cuándo y con qué objetivo, sea mostrar un producto, responder una duda o generar consultas.",
+        },
+        {
+          others: "Manejan las redes y nada más",
+          us: "Redes, web, tienda y anuncios en un solo equipo",
+          desc: "Si la gente llega desde Instagram y se pierde en tu página, también lo podemos resolver. No tenés que coordinar a tres proveedores.",
+        },
+        {
+          others: "El precio cambia y aparecen extras",
+          us: "Precio fijo por mes, por escrito",
+          desc: "Sabés qué incluye y cuánto pagás antes de empezar. Si querés sumar algo, te lo cotizamos antes de hacerlo.",
+        },
+        {
+          others: "Se van y se llevan las claves",
+          us: "Tus cuentas son siempre tuyas",
+          desc: "Trabajamos con un acceso a cuentas que están a nombre de tu negocio. Si un día no seguimos, no perdés nada.",
+        },
+        {
+          others: "No sabés a quién reclamarle",
+          us: "Nombre, factura y oficina",
+          desc: "Facturamos cada pago, sabés quién responde y podés venir a vernos a nuestra oficina de Baradero.",
+        },
+      ],
+    },
     includes: [
       { title: "Planificación mensual", desc: "Qué se publica, cuándo y para qué, según tu negocio y tus fechas importantes." },
       { title: "Contenido para tu marca", desc: "Piezas y textos con tu identidad, pensados para la red donde salen." },
