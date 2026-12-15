@@ -136,23 +136,28 @@
           "Conversiones"
         ]
       },
+      "redes": {
+        "eyebrow": "06 · Redes",
+        "title": "Community manager",
+        "desc": "Nos ocupamos de las redes de tu empresa o emprendimiento: planificación, contenido y publicación. Servicio mensual con precio fijo."
+      },
       "sitios": {
-        "eyebrow": "06 · Web",
+        "eyebrow": "07 · Web",
         "title": "Sitios web",
         "desc": "Diseñamos tu sitio desde cero o renovamos el que ya tenés, esté en WordPress, Wix o hecho a medida: diseño, velocidad, SEO, textos y WhatsApp."
       },
       "sistemas": {
-        "eyebrow": "07 · Backoffice",
+        "eyebrow": "08 · Backoffice",
         "title": "Sistemas internos",
         "desc": "ERPs, CRMs y dashboards a medida. Reemplazá 5 planillas y 3 SaaS por una herramienta tuya."
       },
       "automatizaciones": {
-        "eyebrow": "08 · Operación",
+        "eyebrow": "09 · Operación",
         "title": "Automatizaciones",
         "desc": "Flujos que conectan lo que ya usás. n8n, Zapier, custom workers — sin tocar tu stack."
       },
       "ciberseguridad": {
-        "eyebrow": "09 · Seguridad",
+        "eyebrow": "10 · Seguridad",
         "title": "Ciberseguridad",
         "desc": "Auditamos, endurecemos y protegemos lo que ya tenés online: accesos, datos, backups y certificados.",
         "chips": [
@@ -164,7 +169,7 @@
         ]
       },
       "infraestructura": {
-        "eyebrow": "10 · Infraestructura",
+        "eyebrow": "11 · Infraestructura",
         "title": "Infraestructura y cloud",
         "desc": "Arquitectura de software, servidores, redes y despliegues. Montamos, monitoreamos y mantenemos tu infraestructura completa.",
         "chips": [
@@ -177,7 +182,7 @@
         ]
       },
       "consultoria": {
-        "eyebrow": "11 · Estrategia",
+        "eyebrow": "12 · Estrategia",
         "title": "Arquitectura y consultoría",
         "desc": "¿Construir, comprar o tercerizar? Auditamos tu stack, diseñamos la arquitectura y dejamos un roadmap aplicable en 2 semanas."
       }

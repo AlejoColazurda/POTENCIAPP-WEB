@@ -2,8 +2,9 @@
 
 import { useId, useState } from "react"
 import { ArrowRight } from "lucide-react"
-import { useTranslations } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
 import { Reveal, SectionIndex } from "@/components/editorial/reveal"
+import { Link } from "@/i18n/navigation"
 
 const KEYS = [
   "apps",
@@ -11,6 +12,7 @@ const KEYS = [
   "ecommerce",
   "mercadolibre",
   "marketing",
+  "redes",
   "sitios",
   "sistemas",
   "automatizaciones",
@@ -21,13 +23,33 @@ const KEYS = [
 
 type CardKey = (typeof KEYS)[number]
 
+/** Detail page of each row. Those pages exist in Spanish only. */
+const DETAIL: Record<CardKey, string> = {
+  apps: "/servicios/apps-moviles",
+  ia: "/servicios/ia-y-automatizaciones",
+  ecommerce: "/servicios/tiendas-online",
+  mercadolibre: "/servicios/mercado-libre",
+  marketing: "/servicios/marketing-digital",
+  redes: "/servicios/community-manager",
+  sitios: "/servicios/paginas-web",
+  sistemas: "/servicios/sistemas-a-medida",
+  automatizaciones: "/servicios/ia-y-automatizaciones",
+  ciberseguridad: "/servicios/ciberseguridad",
+  infraestructura: "/servicios/infraestructura-cloud",
+  consultoria: "/servicios/consultoria",
+}
+
+const MORE_CLASS =
+  "group/cta inline-flex items-center gap-2 self-start font-ed-sans text-[15px] font-semibold text-gray-100 ed-link"
+
 /**
- * Services as an editorial index instead of a card grid: eleven numbered
+ * Services as an editorial index instead of a card grid: numbered
  * rows set large, each opening to its description and stack. On desktop a
  * sticky margin keeps the number of the row under the pointer, set huge.
  */
 export function ServicesSection() {
   const t = useTranslations("services")
+  const locale = useLocale()
   const [open, setOpen] = useState<CardKey | null>("apps")
   const [hover, setHover] = useState<CardKey>("apps")
   const baseId = useId()
@@ -141,10 +163,17 @@ export function ServicesSection() {
                           {chips.length > 0 && (
                             <p className="ed-label text-gray-100 leading-[1.9]">{chips.join("  /  ")}</p>
                           )}
-                          <a href="#contacto" className="group/cta inline-flex items-center gap-2 self-start font-ed-sans text-[15px] font-semibold text-gray-100 ed-link">
-                            {t("verMas")}
-                            <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" strokeWidth={2} />
-                          </a>
+                          {locale === "es" ? (
+                            <Link href={DETAIL[key]} className={MORE_CLASS} aria-label={`${t("verMas")}: ${t(`cards.${key}.title`)}`}>
+                              {t("verMas")}
+                              <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" strokeWidth={2} />
+                            </Link>
+                          ) : (
+                            <a href="#contacto" className={MORE_CLASS}>
+                              {t("verMas")}
+                              <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" strokeWidth={2} />
+                            </a>
+                          )}
                         </div>
                       </div>
                     </div>

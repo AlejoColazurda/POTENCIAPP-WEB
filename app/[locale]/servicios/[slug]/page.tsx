@@ -143,6 +143,56 @@ export default async function ServicioPage({ params }: PageProps) {
           </Reveal>
         </section>
 
+        {/* Why us, against the usual experience */}
+        {s.whyUs && (
+          <section className="bg-black border-t border-gray-800">
+            <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
+              <Reveal>
+                <div className="ed-rise">
+                  <SectionIndex n="§" label="Por qué elegirnos" />
+                </div>
+                <h2
+                  className="ed-rise mt-8 font-ed-display font-medium text-[clamp(28px,3.6vw,60px)] leading-[1.02] tracking-[-0.035em]"
+                  style={{ ["--i" as string]: 1 }}
+                >
+                  {s.whyUs.title} <span className="ed-mark">{s.whyUs.accent}</span>
+                </h2>
+                <ul className="mt-10 lg:mt-14 border-t border-gray-100/35">
+                  {s.whyUs.points.map((p, i) => (
+                    <li
+                      key={p.us}
+                      className="ed-rise grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-3 border-b border-gray-800 py-6 lg:py-8"
+                      style={{ ["--i" as string]: i + 2 }}
+                    >
+                      <p className="md:col-span-4 font-ed-sans text-[16px] leading-[1.5] text-gray-400">
+                        <span className="ed-label block mb-1">Lo que suele pasar</span>
+                        {p.others}
+                      </p>
+                      <div className="md:col-span-8">
+                        <span className="ed-label block mb-1 text-brand-green">Con nosotros</span>
+                        <h3 className="font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em] leading-[1.2]">
+                          {p.us}
+                        </h3>
+                        <p className="mt-2 font-ed-sans text-[16px] leading-[1.6] text-gray-300 max-w-[62ch]">{p.desc}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={whatsAppUrl(s.waGreeting)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group mt-10 inline-flex items-center gap-3 bg-brand-green px-5 py-4 font-ed-sans font-semibold text-ink transition-colors duration-300 hover:bg-green-hover"
+                >
+                  <WhatsAppIcon className="h-5 w-5" />
+                  Contanos de tu negocio
+                  <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" strokeWidth={2} />
+                </a>
+              </Reveal>
+            </div>
+          </section>
+        )}
+
         {/* What it includes */}
         <section className="bg-gray-900 border-y border-gray-800">
           <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
@@ -198,9 +248,12 @@ export default async function ServicioPage({ params }: PageProps) {
                 <SectionIndex n="03" label="Cómo contratamos" />
               </div>
               <p className="ed-rise col-span-12 lg:col-span-8 font-ed-display text-xl lg:text-3xl font-medium tracking-[-0.02em] leading-[1.25]" style={{ ["--i" as string]: 1 }}>
-                Contrato con alcance, etapas y fechas. Precio cerrado. Factura de {COMPANY.legalName} por cada pago,
-                CUIT {COMPANY.cuit}. Pagos contra entregas que podés probar
-                {s.warranty ? `, y ${COMPANY.warrantyYears} años de garantía por escrito sobre lo entregado.` : "."}{" "}
+                {s.monthly
+                  ? "Servicio mensual con precio fijo. Alcance definido por escrito."
+                  : "Contrato con alcance, etapas y fechas. Precio cerrado."}{" "}
+                Factura de {COMPANY.legalName} por cada pago, CUIT {COMPANY.cuit}.
+                {!s.monthly && " Pagos contra entregas que podés probar"}
+                {s.monthly ? "" : s.warranty ? `, y ${COMPANY.warrantyYears} años de garantía por escrito sobre lo entregado.` : "."}{" "}
                 <Link href={TRUST_PATH} className="ed-link text-brand-green">Ver todos los detalles</Link>
               </p>
             </Reveal>

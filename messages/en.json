@@ -136,23 +136,28 @@
           "Conversions"
         ]
       },
+      "redes": {
+        "eyebrow": "06 · Social",
+        "title": "Community management",
+        "desc": "We run the social media of your company or small business: planning, content and publishing. A monthly service at a fixed price."
+      },
       "sitios": {
-        "eyebrow": "06 · Web",
+        "eyebrow": "07 · Web",
         "title": "Websites",
         "desc": "We design your site from scratch or refresh the one you have, whether it is on WordPress, Wix or custom-built: design, speed, SEO, copy and WhatsApp."
       },
       "sistemas": {
-        "eyebrow": "07 · Backoffice",
+        "eyebrow": "08 · Backoffice",
         "title": "Internal systems",
         "desc": "Custom ERPs, CRMs and dashboards. Replace 5 spreadsheets and 3 SaaS tools with one tool of your own."
       },
       "automatizaciones": {
-        "eyebrow": "08 · Operations",
+        "eyebrow": "09 · Operations",
         "title": "Automations",
         "desc": "Flows that connect what you already use. n8n, Zapier, custom workers — without touching your stack."
       },
       "ciberseguridad": {
-        "eyebrow": "09 · Security",
+        "eyebrow": "10 · Security",
         "title": "Cybersecurity",
         "desc": "We audit, harden and protect what you already run online: access, data, backups and certificates.",
         "chips": [
@@ -164,7 +169,7 @@
         ]
       },
       "infraestructura": {
-        "eyebrow": "10 · Infrastructure",
+        "eyebrow": "11 · Infrastructure",
         "title": "Infrastructure & cloud",
         "desc": "Software architecture, servers, networks and deployments. We set up, monitor and maintain your full infrastructure.",
         "chips": [
@@ -177,7 +182,7 @@
         ]
       },
       "consultoria": {
-        "eyebrow": "11 · Strategy",
+        "eyebrow": "12 · Strategy",
         "title": "Architecture & consulting",
         "desc": "Build, buy or outsource? We audit your stack, design the architecture and leave an actionable roadmap in 2 weeks."
       }

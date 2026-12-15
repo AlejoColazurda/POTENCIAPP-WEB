@@ -44,10 +44,12 @@ export async function GET() {
 - Tiendas online desarrolladas a medida, y también en Tiendanube, Empretienda, Shopify y WooCommerce.
 - Mercado Libre: cuenta de vendedor, optimización de publicaciones y campañas de Mercado Libre Ads.
 - Marketing digital: anuncios en Meta Ads (Facebook e Instagram), Google Ads y Mercado Libre Ads.
+- Community manager: gestión de redes sociales para empresas y emprendimientos, servicio mensual con precio fijo.
 - Sitios web a medida y renovación de sitios en WordPress, Wix u otras plataformas.
 - IA aplicada y automatizaciones.
 - Ciberseguridad: auditorías, hardening, backups y certificados SSL.
 - Infraestructura y cloud: Docker, AWS, VPS, redes, CI/CD y mantenimiento.
+- Consultoría técnica y arquitectura de software.
 
 ## Datos de la empresa
 

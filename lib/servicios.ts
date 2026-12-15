@@ -13,6 +13,9 @@ import type { ProjectKey } from "@/lib/projects"
 export type Item = { title: string; desc: string }
 export type Faq = { q: string; a: string }
 
+/** Comparison with the usual experience: never names a competitor. */
+export type WhyUs = { title: string; accent: string; points: { others: string; us: string; desc: string }[] }
+
 export type Servicio = {
   slug: string
   /** Short name for chips and nav. */
@@ -24,6 +27,7 @@ export type Servicio = {
   h1: string
   accent: string
   intro: string
+  whyUs?: WhyUs
   includes: Item[]
   forWho: Item[]
   /** Live portfolio projects that show this service. */
@@ -32,6 +36,8 @@ export type Servicio = {
   waGreeting: string
   /** Whether the 2-year written warranty applies (software deliverables). */
   warranty: boolean
+  /** Recurring service billed monthly at a fixed price (no staged deliveries). */
+  monthly?: boolean
 }
 
 export const SERVICIOS: Servicio[] = [
@@ -249,6 +255,87 @@ export const SERVICIOS: Servicio[] = [
     warranty: false,
   },
   {
+    slug: "community-manager",
+    name: "Community manager",
+    serviceType: "Community manager y gestión de redes sociales",
+    metaTitle: "Community manager para empresas y emprendimientos | PotenciApp",
+    metaDescription:
+      "Servicio mensual de community manager para empresas y emprendimientos de Argentina: planificación, contenido y publicación en tus redes. Precio fijo por mes, alcance por escrito y factura.",
+    h1: "Tus redes al día, todos los meses.",
+    accent: "Con un precio fijo.",
+    intro:
+      "Llevar las redes de un negocio pide tiempo y constancia, y suele quedar para cuando todo lo demás está hecho. Nos ocupamos nosotros: planificamos qué publicar, preparamos el contenido y mantenemos tus cuentas activas. Es un servicio mensual con precio fijo, para empresas y emprendimientos, con todo lo que incluye definido por escrito antes de empezar.",
+    whyUs: {
+      title: "Cualquiera puede subir una foto.",
+      accent: "Nosotros trabajamos con un plan.",
+      points: [
+        {
+          others: "Publican por publicar",
+          us: "Cada publicación tiene un para qué",
+          desc: "El mes arranca con un plan: qué se publica, cuándo y con qué objetivo, sea mostrar un producto, responder una duda o generar consultas.",
+        },
+        {
+          others: "Manejan las redes y nada más",
+          us: "Redes, web, tienda y anuncios en un solo equipo",
+          desc: "Si la gente llega desde Instagram y se pierde en tu página, también lo podemos resolver. No tenés que coordinar a tres proveedores.",
+        },
+        {
+          others: "El precio cambia y aparecen extras",
+          us: "Precio fijo por mes, por escrito",
+          desc: "Sabés qué incluye y cuánto pagás antes de empezar. Si querés sumar algo, te lo cotizamos antes de hacerlo.",
+        },
+        {
+          others: "Se van y se llevan las claves",
+          us: "Tus cuentas son siempre tuyas",
+          desc: "Trabajamos con un acceso a cuentas que están a nombre de tu negocio. Si un día no seguimos, no perdés nada.",
+        },
+        {
+          others: "No sabés a quién reclamarle",
+          us: "Nombre, factura y oficina",
+          desc: "Facturamos cada pago, sabés quién responde y podés venir a vernos a nuestra oficina de Baradero.",
+        },
+      ],
+    },
+    includes: [
+      { title: "Planificación mensual", desc: "Qué se publica, cuándo y para qué, según tu negocio y tus fechas importantes." },
+      { title: "Contenido para tu marca", desc: "Piezas y textos con tu identidad, pensados para la red donde salen." },
+      { title: "Publicación", desc: "Mantenemos tus cuentas activas con la frecuencia que acordamos." },
+      { title: "Alcance por escrito", desc: "Qué redes, cuántas publicaciones y qué tareas entran en el mes, definido en la propuesta." },
+      { title: "Precio fijo por mes", desc: "Sabés cuánto vas a pagar. Si querés sumar algo, se cotiza aparte y por escrito." },
+    ],
+    forWho: [
+      { title: "Emprendimientos", desc: "Que venden por redes y no llegan a producir, atender y publicar a la vez." },
+      { title: "Comercios", desc: "Que tienen la cuenta abierta pero pasan semanas sin publicar." },
+      { title: "Empresas", desc: "Que quieren una presencia prolija y constante sin armar un área propia." },
+    ],
+    projects: [],
+    faq: [
+      {
+        q: "¿Cuánto cuesta el servicio de community manager?",
+        a: "Es un precio fijo por mes, que depende de las redes y de la cantidad de contenido que necesites. Nos contás qué buscás y te pasamos la propuesta por escrito, con lo que incluye y el valor mensual.",
+      },
+      {
+        q: "¿Qué redes manejan y cuántas publicaciones incluye?",
+        a: "Lo definimos con vos según dónde están tus clientes, y queda detallado en la propuesta antes de empezar.",
+      },
+      {
+        q: "¿También responden los mensajes y comentarios?",
+        a: "Depende del alcance que acordemos. Si lo necesitás, decinos cuando pidas la propuesta y lo dejamos definido por escrito.",
+      },
+      {
+        q: "¿Incluye los anuncios pagos?",
+        a: "No. La gestión de anuncios en Meta Ads y Google Ads es otro servicio, y el presupuesto de anuncios lo pagás directo a la plataforma. Podés contratar uno solo o los dos.",
+      },
+      {
+        q: "¿Las cuentas siguen siendo mías?",
+        a: "Sí. Las cuentas están a nombre de tu negocio y nosotros trabajamos con un acceso. Si dejamos de trabajar juntos, todo queda en tus manos.",
+      },
+    ],
+    waGreeting: "Hola PotenciApp, quiero una propuesta de community manager para mi negocio.",
+    warranty: false,
+    monthly: true,
+  },
+  {
     slug: "mercado-libre",
     name: "Mercado Libre",
     serviceType: "Gestión de cuentas de vendedor y publicaciones en Mercado Libre",
@@ -410,6 +497,47 @@ export const SERVICIOS: Servicio[] = [
       },
     ],
     waGreeting: "Hola PotenciApp, quiero una propuesta de infraestructura y servidores.",
+    warranty: false,
+  },
+  {
+    slug: "consultoria",
+    name: "Arquitectura y consultoría",
+    serviceType: "Consultoría técnica y arquitectura de software",
+    metaTitle: "Consultoría técnica y arquitectura de software | PotenciApp",
+    metaDescription:
+      "¿Construir, comprar o tercerizar? Auditamos tus sistemas, diseñamos la arquitectura y te dejamos un plan de trabajo aplicable, por escrito. Para pymes y empresas de Argentina.",
+    h1: "¿Construir, comprar o tercerizar?",
+    accent: "Decidilo con información.",
+    intro:
+      "Una mala decisión técnica se paga durante años: un sistema que no crece, una plataforma que no era para vos, un proveedor del que no podés salir. Auditamos lo que tenés hoy, diseñamos la arquitectura que necesitás y te dejamos un plan por escrito, con prioridades, para que lo ejecutes con nosotros, con tu equipo o con quien elijas.",
+    includes: [
+      { title: "Auditoría de lo que ya tenés", desc: "Sistemas, plataformas, servidores e integraciones: qué funciona, qué frena y qué es un riesgo." },
+      { title: "Construir, comprar o tercerizar", desc: "Las opciones comparadas para tu caso, con sus ventajas y sus costos a la vista." },
+      { title: "Diseño de la arquitectura", desc: "Cómo se conectan las piezas y cómo crece el sistema junto con el negocio." },
+      { title: "Plan de trabajo aplicable", desc: "Qué hacer primero, qué puede esperar y qué depende de qué." },
+      { title: "Explicado en lenguaje simple", desc: "Para que la decisión la pueda tomar quien dirige el negocio, no solo quien programa." },
+    ],
+    forWho: [
+      { title: "Empresas por invertir en un sistema", desc: "Que quieren saber qué les conviene antes de firmar un presupuesto." },
+      { title: "Negocios con sistemas que no se hablan", desc: "Que fueron sumando herramientas y hoy necesitan ordenarlas." },
+      { title: "Equipos técnicos chicos", desc: "Que quieren una segunda opinión sobre una decisión importante." },
+    ],
+    projects: [],
+    faq: [
+      {
+        q: "¿Tengo que hacer el desarrollo con ustedes?",
+        a: "No. El plan queda por escrito y es tuyo: podés ejecutarlo con nosotros, con tu equipo o con otro proveedor.",
+      },
+      {
+        q: "¿Y si lo que me conviene es una herramienta que ya existe?",
+        a: "Te lo vamos a decir. Desarrollar a medida es nuestro fuerte, pero no siempre es la respuesta.",
+      },
+      {
+        q: "¿Qué diferencia hay con el diagnóstico sin costo?",
+        a: "El diagnóstico sirve para entender qué necesitás y pasarte una propuesta. La consultoría es un trabajo en sí mismo: auditoría, diseño de la arquitectura y un plan detallado.",
+      },
+    ],
+    waGreeting: "Hola PotenciApp, quiero una consultoría sobre los sistemas de mi empresa.",
     warranty: false,
   },
 ]

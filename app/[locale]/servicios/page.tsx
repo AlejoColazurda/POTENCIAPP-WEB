@@ -16,7 +16,7 @@ interface PageProps {
 
 const TITLE = "Servicios de desarrollo web, software y marketing en Argentina | PotenciApp"
 const DESCRIPTION =
-  "Páginas web, tiendas online, sistemas a medida, apps para iOS y Android, Meta Ads y Google Ads, Mercado Libre, IA, ciberseguridad e infraestructura. Con contrato, precio cerrado y factura."
+  "Páginas web, tiendas online, sistemas a medida, apps para iOS y Android, Meta Ads y Google Ads, community manager, Mercado Libre, IA, ciberseguridad e infraestructura. Con contrato, precio cerrado y factura."
 
 export async function generateMetadata(): Promise<Metadata> {
   return esOnlyMetadata({ path: SERVICIOS_PATH, title: TITLE, description: DESCRIPTION })
