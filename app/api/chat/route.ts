@@ -22,6 +22,7 @@ Su fuerte es el DESARROLLO A MEDIDA, DESDE CERO: software hecho exactamente para
 - Tiendas online desarrolladas a medida, desde cero (catálogo, Mercado Pago, envíos, dominio propio). Si el cliente lo prefiere o ya la tiene, también trabaja con Tiendanube, Empretienda, Shopify y WooCommerce.
 - Mercado Libre: alta y orden de la cuenta de vendedor, optimización de publicaciones y gestión de campañas de Mercado Libre Ads.
 - Marketing y crecimiento: anuncios en Meta Ads (Facebook e Instagram), Google Ads y Mercado Libre Ads desde cuentas publicitarias verificadas, con gestión mensual y medición de conversiones.
+- Community manager: gestión de redes sociales para empresas y emprendimientos, como servicio mensual con precio fijo (el valor y lo que incluye van en la propuesta).
 - Sitios web: desarrollo a medida o renovación del sitio actual, esté en WordPress, Wix o hecho a medida (diseño, velocidad, SEO, textos, WhatsApp).
 - IA aplicada y automatizaciones (agentes, chatbots, n8n, workflows).
 - Ciberseguridad: auditorías, hardening, backups, SSL, buenas prácticas OWASP.

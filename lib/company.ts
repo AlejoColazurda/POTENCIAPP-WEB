@@ -177,6 +177,8 @@ export function organizationJsonLd(description: string) {
       "Meta Ads",
       "Google Ads",
       "Marketing digital",
+      "Community manager",
+      "Gestión de redes sociales",
       "Sistemas internos y ERPs",
       "Inteligencia artificial aplicada",
       "Automatización de procesos",

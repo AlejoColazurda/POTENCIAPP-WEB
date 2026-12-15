@@ -136,23 +136,28 @@
           "Conversions"
         ]
       },
+      "redes": {
+        "eyebrow": "06 · Réseaux",
+        "title": "Community management",
+        "desc": "Nous gérons les réseaux sociaux de votre entreprise : planification, contenu et publication. Un service mensuel à prix fixe."
+      },
       "sitios": {
-        "eyebrow": "06 · Web",
+        "eyebrow": "07 · Web",
         "title": "Sites web",
         "desc": "Nous créons votre site à partir de zéro ou rénovons celui que vous avez, qu’il soit sur WordPress, Wix ou développé sur mesure : design, vitesse, SEO, textes et WhatsApp."
       },
       "sistemas": {
-        "eyebrow": "07 · Backoffice",
+        "eyebrow": "08 · Backoffice",
         "title": "Systèmes internes",
         "desc": "ERP, CRM et tableaux de bord sur mesure. Remplacez 5 tableurs et 3 SaaS par un outil à vous."
       },
       "automatizaciones": {
-        "eyebrow": "08 · Opérations",
+        "eyebrow": "09 · Opérations",
         "title": "Automatisations",
         "desc": "Des flux qui connectent ce que vous utilisez déjà. n8n, Zapier, workers custom — sans toucher à votre stack."
       },
       "ciberseguridad": {
-        "eyebrow": "09 · Sécurité",
+        "eyebrow": "10 · Sécurité",
         "title": "Cybersécurité",
         "desc": "Nous auditons, durcissons et protégeons ce que vous avez déjà en ligne : accès, données, sauvegardes et certificats.",
         "chips": [
@@ -164,7 +169,7 @@
         ]
       },
       "infraestructura": {
-        "eyebrow": "10 · Infrastructure",
+        "eyebrow": "11 · Infrastructure",
         "title": "Infrastructure & cloud",
         "desc": "Architecture logicielle, serveurs, réseaux et déploiements. Nous montons, surveillons et maintenons toute votre infrastructure.",
         "chips": [
@@ -177,7 +182,7 @@
         ]
       },
       "consultoria": {
-        "eyebrow": "11 · Stratégie",
+        "eyebrow": "12 · Stratégie",
         "title": "Architecture & conseil",
         "desc": "Construire, acheter ou externaliser ? Nous auditons votre stack, dessinons l'architecture et laissons une feuille de route applicable en 2 semaines."
       }

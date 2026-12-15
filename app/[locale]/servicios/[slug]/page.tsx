@@ -198,9 +198,12 @@ export default async function ServicioPage({ params }: PageProps) {
                 <SectionIndex n="03" label="Cómo contratamos" />
               </div>
               <p className="ed-rise col-span-12 lg:col-span-8 font-ed-display text-xl lg:text-3xl font-medium tracking-[-0.02em] leading-[1.25]" style={{ ["--i" as string]: 1 }}>
-                Contrato con alcance, etapas y fechas. Precio cerrado. Factura de {COMPANY.legalName} por cada pago,
-                CUIT {COMPANY.cuit}. Pagos contra entregas que podés probar
-                {s.warranty ? `, y ${COMPANY.warrantyYears} años de garantía por escrito sobre lo entregado.` : "."}{" "}
+                {s.monthly
+                  ? "Servicio mensual con precio fijo. Alcance definido por escrito."
+                  : "Contrato con alcance, etapas y fechas. Precio cerrado."}{" "}
+                Factura de {COMPANY.legalName} por cada pago, CUIT {COMPANY.cuit}.
+                {!s.monthly && " Pagos contra entregas que podés probar"}
+                {s.monthly ? "" : s.warranty ? `, y ${COMPANY.warrantyYears} años de garantía por escrito sobre lo entregado.` : "."}{" "}
                 <Link href={TRUST_PATH} className="ed-link text-brand-green">Ver todos los detalles</Link>
               </p>
             </Reveal>
