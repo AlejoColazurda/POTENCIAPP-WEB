@@ -4,11 +4,11 @@ import { ArrowUpRight, CalendarDays } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { Line, Reveal, SectionIndex } from "@/components/editorial/reveal"
-import { BOOKING_URL, CONTACT_EMAIL, openFloatingChat, whatsAppUrl } from "@/lib/site"
+import { BOOKING_URL, CONTACT_EMAIL, openServicePicker, whatsAppUrl } from "@/lib/site"
 
 /**
  * Closing statement on ink: one word set at poster scale, the WhatsApp CTA
- * as a full-width bar that floods green on hover, the assistant and the
+ * as a full-width bar that floods green on hover, the service picker and the
  * email as secondary lines. Flows straight into the footer.
  */
 export function ContactSection() {
@@ -94,10 +94,10 @@ export function ContactSection() {
           <div className="ed-rise grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-6 pt-8" style={{ ["--i" as string]: 2 }}>
             <button
               type="button"
-              onClick={openFloatingChat}
+              onClick={openServicePicker}
               className="md:col-span-4 flex items-center justify-between border-b border-gray-800 pb-4 text-left font-ed-sans text-lg font-semibold hover:text-brand-green transition-colors"
             >
-              {t("ctaAssistant")}
+              {t("ctaService")}
               <span aria-hidden>→</span>
             </button>
             <a

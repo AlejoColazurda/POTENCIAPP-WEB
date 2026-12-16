@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react"
 import { useTranslations } from "next-intl"
-import { openFloatingChat } from "@/lib/site"
+import { openServicePicker } from "@/lib/site"
 import { Reveal, SectionIndex } from "@/components/editorial/reveal"
 
 /**
@@ -32,7 +32,7 @@ export function FaqSection() {
             </h2>
             <p className="ed-rise mt-8 font-ed-sans text-[16px] text-gray-300" style={{ ["--i" as string]: 2 }}>
               {t("cta")}{" "}
-              <button type="button" onClick={openFloatingChat} className="font-semibold text-gray-100 ed-link">
+              <button type="button" onClick={openServicePicker} className="font-semibold text-gray-100 ed-link">
                 {t("ctaLink")}
               </button>
             </p>

@@ -142,7 +142,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-6 mb-20 flex flex-col gap-4 border-t border-gray-800 py-6 md:flex-row md:items-center md:justify-between">
+        {/* md:pr-20 keeps the legal links clear of the floating button. */}
+        <div className="mt-6 flex flex-col gap-4 border-t border-gray-800 py-6 md:flex-row md:items-center md:justify-between md:pr-20 2xl:pr-0">
           <div>
             <p className="ed-label text-gray-400">{t("rights", { year })}</p>
             {/* Legal identity in plain text: the first thing anyone verifying us looks for. */}

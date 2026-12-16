@@ -482,7 +482,7 @@ export const SERVICIOS: Servicio[] = [
     intro:
       "La inteligencia artificial sirve cuando resuelve una tarea concreta: responder consultas frecuentes, calificar clientes, resumir documentos, cargar datos. Diseñamos asistentes y automatizaciones que se conectan con tus herramientas actuales, como WhatsApp, planillas, tu CRM o tu tienda, para que el equipo deje de hacer a mano lo que una máquina hace mejor.",
     includes: [
-      { title: "Asistentes de atención y ventas", desc: "Responden consultas frecuentes y derivan a una persona cuando hace falta. El de nuestro sitio es un ejemplo." },
+      { title: "Asistentes de atención y ventas", desc: "Responden consultas frecuentes y derivan a una persona cuando hace falta." },
       { title: "Automatización de procesos", desc: "Flujos que conectan formularios, planillas, correo, WhatsApp y sistemas." },
       { title: "Procesamiento de documentos", desc: "Extraer datos de facturas, remitos o pedidos y cargarlos donde corresponde." },
       { title: "Reportes automáticos", desc: "El resumen semanal de ventas o stock, sin que nadie lo arme a mano." },
@@ -501,7 +501,7 @@ export const SERVICIOS: Servicio[] = [
       },
       {
         q: "¿Qué pasa con la privacidad de los datos?",
-        a: "Definimos con vos qué información puede procesar el modelo y cuál no, y lo informamos en tu política de privacidad, como hacemos en nuestro propio sitio.",
+        a: "Definimos con vos qué información puede procesar el modelo y cuál no, y lo informamos en tu política de privacidad.",
       },
       {
         q: "¿Por dónde conviene empezar?",

@@ -495,26 +495,14 @@
     ],
     "stats": []
   },
-  "assistant": {
-    "title": "Assistente PotenciApp",
-    "status": "Online",
-    "open": "Abrir chat",
-    "close": "Fechar chat",
-    "send": "Enviar",
-    "thinking": "Digitando...",
-    "greeting": "Olá! Sou o assistente da PotenciApp. Desenvolvemos software, apps e lojas sob medida, e ajudamos você a vender mais. Conte o que você quer alcançar e eu te oriento.",
-    "placeholder": "Digite sua pergunta...",
-    "suggestions": [
-      "Quero uma loja ou um app sob medida",
-      "Preciso de um sistema para o meu negócio",
-      "Quero vender mais no Mercado Livre",
-      "Quero anúncios que vendam no Meta, Google ou Mercado Livre"
-    ],
-    "fallbackMessage": "Agora não consigo responder por aqui. Seguimos pelo WhatsApp e a equipe responde em breve.",
-    "fallbackCta": "Continuar no WhatsApp",
-    "waGreeting": "Olá PotenciApp, vim do site.",
-    "privacyNote": "Este chat usa IA (Google Gemini). Não compartilhe senhas nem dados sensíveis.",
-    "privacyLink": "Privacidade"
+  "servicePicker": {
+    "open": "Consultar um serviço pelo WhatsApp",
+    "close": "Fechar",
+    "title": "Qual serviço interessa a você?",
+    "subtitle": "Escolha e abrimos o WhatsApp com a mensagem já escrita.",
+    "other": "Outra coisa ou não tenho certeza",
+    "message": "Olá PotenciApp, vim do site. Tenho interesse neste serviço: {service}. Podem me enviar mais informações?",
+    "messageOther": "Olá PotenciApp, vim do site. Quero fazer uma consulta."
   },
   "faq": {
     "eyebrow": "Perguntas frequentes",
@@ -544,7 +532,7 @@
       },
       {
         "q": "Vocês emitem nota fiscal?",
-        "a": "Sim. PotenciApp é o nome comercial de Vladimir Gonzalez, com inscrição fiscal na Argentina, e cada pagamento do projeto é faturado em seu nome. Quem assina o contrato é quem emite a nota, e você pode verificar antes de pagar."
+        "a": "Sim. Cada pagamento do projeto é faturado em seu nome. Quem assina o contrato é quem emite a nota, e você pode verificar antes de pagar: os dados fiscais estão nos nossos termos."
       },
       {
         "q": "Como é a comunicação durante o projeto?",
@@ -580,14 +568,14 @@
     "eyebrow": "Começar",
     "title": "Peça sua proposta",
     "accent": "por escrito.",
-    "subtitle": "Conte o que você precisa pelo WhatsApp ou pelo assistente. Respondemos com um diagnóstico inicial e, se fizer sentido, uma proposta com escopo, datas e preço fechado.",
+    "subtitle": "Conte o que você precisa pelo WhatsApp. Respondemos com um diagnóstico inicial e, se fizer sentido, uma proposta com escopo, datas e preço fechado.",
     "perks": [
       "Diagnóstico sem custo",
       "Proposta com preço fechado",
       "Garantia por escrito"
     ],
     "ctaWhatsApp": "Falar no WhatsApp",
-    "ctaAssistant": "Falar com o assistente",
+    "ctaService": "Escolher um serviço",
     "waGreeting": "Olá PotenciApp, quero pedir uma proposta.",
     "ctaBooking": "Agendar uma reunião",
     "ctaBookingHint": "Escolha dia e horário na nossa agenda"
@@ -616,7 +604,7 @@
   "legal": {
     "title": "Legal",
     "backHome": "← Voltar ao início",
-    "updated": "Última atualização: agosto de 2026",
+    "updated": "Última atualização: dezembro de 2026",
     "termsTitle": "Termos e condições",
     "termsBlocks": [
       {
@@ -644,11 +632,7 @@
     "privacyBlocks": [
       {
         "h": "Quais dados recebemos",
-        "p": "Este site não usa cookies de rastreamento nem ferramentas de análise. Só recebemos os dados que você envia voluntariamente: o que escreve no chat do site, no WhatsApp ou por email (normalmente nome, contato e descrição do projeto)."
-      },
-      {
-        "h": "O chat do site",
-        "p": "O assistente do site funciona com inteligência artificial (Google Gemini). As mensagens que você escreve no chat são enviadas à API do Google para gerar a resposta e não são armazenadas por nós em nenhum banco de dados próprio. Não escreva senhas, dados de cartão nem informações sensíveis no chat."
+        "p": "Este site não usa cookies de rastreamento nem ferramentas de análise. Só recebemos os dados que você envia voluntariamente: o que escreve no WhatsApp ou por email (normalmente nome, contato e descrição do projeto)."
       },
       {
         "h": "Para que usamos",

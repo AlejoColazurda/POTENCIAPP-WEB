@@ -5,7 +5,7 @@ import { NextIntlClientProvider, hasLocale } from "next-intl"
 import { setRequestLocale, getMessages, getTranslations } from "next-intl/server"
 import { notFound } from "next/navigation"
 import { routing } from "@/i18n/routing"
-import { FloatingChat } from "@/components/floating-chat"
+import { ServicePicker } from "@/components/service-picker"
 import { organizationJsonLd } from "@/lib/company"
 import "../globals.css"
 
@@ -130,7 +130,7 @@ export default async function LocaleLayout({
         />
         <NextIntlClientProvider messages={messages}>
           {children}
-          <FloatingChat />
+          <ServicePicker />
           <Toaster richColors theme="dark" position="top-center" />
         </NextIntlClientProvider>
       </body>

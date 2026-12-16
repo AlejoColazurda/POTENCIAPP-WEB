@@ -9,9 +9,9 @@ export function whatsAppUrl(text: string) {
   return `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text)}`
 }
 
-/** Cross-component signal to open the floating assistant. */
-export const OPEN_CHAT_EVENT = "potenciapp:open-chat"
+/** Cross-component signal to open the floating service picker. */
+export const OPEN_SERVICE_PICKER_EVENT = "potenciapp:open-service-picker"
 
-export function openFloatingChat() {
-  window.dispatchEvent(new Event(OPEN_CHAT_EVENT))
+export function openServicePicker() {
+  window.dispatchEvent(new Event(OPEN_SERVICE_PICKER_EVENT))
 }

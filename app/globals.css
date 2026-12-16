@@ -203,11 +203,6 @@
   50% { opacity: 0.55; box-shadow: 0 0 0 8px rgba(34,242,58,0); }
 }
 
-@keyframes typing {
-  0%, 60%, 100% { transform: translateY(0); opacity: 0.3; }
-  30% { transform: translateY(-4px); opacity: 1; }
-}
-
 /* Seamless marquee: single track, 2N items each with trailing padding-right
    equal to "gap". Total width = 2N × (item + pad). -50% lands exactly on
    the boundary between copy A and copy B — reset to 0 is invisible. */

@@ -495,26 +495,14 @@
     ],
     "stats": []
   },
-  "assistant": {
-    "title": "Assistant PotenciApp",
-    "status": "En ligne",
-    "open": "Ouvrir le chat",
-    "close": "Fermer le chat",
-    "send": "Envoyer",
-    "thinking": "En train d'écrire...",
-    "greeting": "Bonjour ! Je suis l'assistant de PotenciApp. Nous développons des logiciels, des apps et des boutiques sur mesure, et vous aidons à vendre plus. Dites-moi ce que vous voulez atteindre et je vous oriente.",
-    "placeholder": "Écrivez votre question...",
-    "suggestions": [
-      "Je veux une boutique ou une app sur mesure",
-      "J'ai besoin d'un système pour mon entreprise",
-      "Je veux vendre plus sur Mercado Libre",
-      "Je veux des publicités qui vendent sur Meta, Google ou Mercado Libre"
-    ],
-    "fallbackMessage": "Je ne peux pas répondre ici pour le moment. On continue sur WhatsApp et l'équipe vous répond rapidement.",
-    "fallbackCta": "Continuer sur WhatsApp",
-    "waGreeting": "Bonjour PotenciApp, je viens du site.",
-    "privacyNote": "Ce chat utilise l'IA (Google Gemini). Ne partagez ni mots de passe ni données sensibles.",
-    "privacyLink": "Confidentialité"
+  "servicePicker": {
+    "open": "Se renseigner sur un service via WhatsApp",
+    "close": "Fermer",
+    "title": "Quel service vous intéresse ?",
+    "subtitle": "Choisissez-le et nous ouvrons WhatsApp avec le message déjà écrit.",
+    "other": "Autre chose, ou je ne sais pas encore",
+    "message": "Bonjour PotenciApp, je viens du site. Ce service m’intéresse : {service}. Pouvez-vous m’envoyer plus d’informations ?",
+    "messageOther": "Bonjour PotenciApp, je viens du site. J’ai une question."
   },
   "faq": {
     "eyebrow": "Questions fréquentes",
@@ -544,7 +532,7 @@
       },
       {
         "q": "Émettez-vous des factures ?",
-        "a": "Oui. PotenciApp est le nom commercial de Vladimir Gonzalez, inscrit auprès de l'administration fiscale argentine, et chaque paiement du projet vous est facturé. Le signataire du contrat est celui qui émet la facture, et vous pouvez le vérifier avant de payer."
+        "a": "Oui. Chaque paiement du projet vous est facturé. Le signataire du contrat est celui qui émet la facture, et vous pouvez le vérifier avant de payer : nos données fiscales figurent dans nos conditions."
       },
       {
         "q": "Comment se passe la communication pendant le projet ?",
@@ -580,14 +568,14 @@
     "eyebrow": "Démarrer",
     "title": "Demandez votre proposition",
     "accent": "par écrit.",
-    "subtitle": "Dites-nous ce dont vous avez besoin sur WhatsApp ou via l'assistant. Nous répondons avec un diagnostic initial et, si ça colle, une proposition avec périmètre, dates et prix ferme.",
+    "subtitle": "Dites-nous ce dont vous avez besoin sur WhatsApp. Nous répondons avec un diagnostic initial et, si ça colle, une proposition avec périmètre, dates et prix ferme.",
     "perks": [
       "Diagnostic sans frais",
       "Proposition à prix ferme",
       "Garantie écrite"
     ],
     "ctaWhatsApp": "Parler sur WhatsApp",
-    "ctaAssistant": "Parler à l'assistant",
+    "ctaService": "Choisir un service",
     "waGreeting": "Bonjour PotenciApp, je souhaite demander une proposition.",
     "ctaBooking": "Prendre rendez-vous",
     "ctaBookingHint": "Choisissez un jour et une heure dans notre agenda"
@@ -616,7 +604,7 @@
   "legal": {
     "title": "Mentions légales",
     "backHome": "← Retour à l'accueil",
-    "updated": "Dernière mise à jour : août 2026",
+    "updated": "Dernière mise à jour : décembre 2026",
     "termsTitle": "Conditions générales",
     "termsBlocks": [
       {
@@ -644,11 +632,7 @@
     "privacyBlocks": [
       {
         "h": "Quelles données nous recevons",
-        "p": "Ce site n'utilise ni cookies de suivi ni outils d'analyse. Nous ne recevons que les données que vous nous envoyez volontairement : ce que vous écrivez dans le chat du site, sur WhatsApp ou par email (généralement nom, coordonnées et description du projet)."
-      },
-      {
-        "h": "Le chat du site",
-        "p": "L'assistant du site fonctionne avec de l'intelligence artificielle (Google Gemini). Les messages écrits dans le chat sont envoyés à l'API de Google pour générer la réponse et ne sont stockés par nous dans aucune base de données propre. N'écrivez ni mots de passe, ni données de carte, ni informations sensibles dans le chat."
+        "p": "Ce site n'utilise ni cookies de suivi ni outils d'analyse. Nous ne recevons que les données que vous nous envoyez volontairement : ce que vous écrivez sur WhatsApp ou par email (généralement nom, coordonnées et description du projet)."
       },
       {
         "h": "Comment nous les utilisons",

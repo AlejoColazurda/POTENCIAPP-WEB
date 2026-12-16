@@ -281,7 +281,7 @@ export default async function ServicioPage({ params }: PageProps) {
           </Reveal>
         </section>
 
-        {/* How we hire */}
+        {/* How we hire. Name and CUIT stay in the footer, /legal and TRUST_PATH. */}
         <section className="bg-gray-900 border-y border-gray-800">
           <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-14 lg:py-20">
             <Reveal className="grid grid-cols-12 gap-x-6 gap-y-6 items-baseline">
@@ -292,7 +292,7 @@ export default async function ServicioPage({ params }: PageProps) {
                 {s.monthly
                   ? "Servicio mensual con precio fijo. Alcance definido por escrito."
                   : "Contrato con alcance, etapas y fechas. Precio cerrado."}{" "}
-                Factura de {COMPANY.legalName} por cada pago, CUIT {COMPANY.cuit}.
+                Factura por cada pago.
                 {!s.monthly && " Pagos contra entregas que podés probar"}
                 {s.monthly ? "" : s.warranty ? `, y ${COMPANY.warrantyYears} años de garantía por escrito sobre lo entregado.` : "."}{" "}
                 <Link href={TRUST_PATH} className="ed-link text-brand-green">Ver todos los detalles</Link>
