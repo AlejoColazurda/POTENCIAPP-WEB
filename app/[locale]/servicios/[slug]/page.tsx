@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import { notFound } from "next/navigation"
 import { ArrowRight, ArrowUpRight, CalendarDays } from "lucide-react"
 import { getTranslations, setRequestLocale } from "next-intl/server"
@@ -142,6 +143,44 @@ export default async function ServicioPage({ params }: PageProps) {
             </div>
           </Reveal>
         </section>
+
+        {/* Illustrative photos: one wide plate, then the service in three steps */}
+        {s.photos && (
+          <section className="mx-auto max-w-[1440px] px-4 md:px-8 pb-16 lg:pb-24">
+            <div className="relative aspect-[4/3] md:aspect-[21/9] overflow-hidden bg-gray-900">
+              <Image
+                src={s.photos.hero.src}
+                alt={s.photos.hero.alt}
+                fill
+                priority
+                sizes="(max-width: 1440px) 100vw, 1376px"
+                className="object-cover"
+              />
+            </div>
+            <ol className="mt-10 lg:mt-14 grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-10">
+              {s.photos.steps.map((p, i) => (
+                <li key={p.src}>
+                  <div className="relative aspect-[4/3] overflow-hidden bg-gray-900">
+                    <Image
+                      src={p.src}
+                      alt={p.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="mt-4 grid grid-cols-[2.5rem_1fr] gap-x-2 border-t border-gray-800 pt-3 items-baseline">
+                    <span className="ed-label text-gray-400 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+                    <div>
+                      <h2 className="font-ed-display text-lg lg:text-xl font-medium tracking-[-0.02em]">{p.title}</h2>
+                      <p className="mt-1 font-ed-sans text-[16px] leading-[1.5] text-gray-300">{p.desc}</p>
+                    </div>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
 
         {/* Why us, against the usual experience */}
         {s.whyUs && (

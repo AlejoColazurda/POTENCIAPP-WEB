@@ -16,6 +16,10 @@ export type Faq = { q: string; a: string }
 /** Comparison with the usual experience: never names a competitor. */
 export type WhyUs = { title: string; accent: string; points: { others: string; us: string; desc: string }[] }
 
+export type Photo = { src: string; alt: string }
+/** Illustrative stock photos (see public/servicios/README.md), never shown as client work. */
+export type Photos = { hero: Photo; steps: (Photo & { title: string; desc: string })[] }
+
 export type Servicio = {
   slug: string
   /** Short name for chips and nav. */
@@ -27,6 +31,7 @@ export type Servicio = {
   h1: string
   accent: string
   intro: string
+  photos?: Photos
   whyUs?: WhyUs
   includes: Item[]
   forWho: Item[]
@@ -265,6 +270,32 @@ export const SERVICIOS: Servicio[] = [
     accent: "Con un precio fijo.",
     intro:
       "Llevar las redes de un negocio pide tiempo y constancia, y suele quedar para cuando todo lo demás está hecho. Nos ocupamos nosotros: planificamos qué publicar, preparamos el contenido y mantenemos tus cuentas activas. Es un servicio mensual con precio fijo, para empresas y emprendimientos, con todo lo que incluye definido por escrito antes de empezar.",
+    photos: {
+      hero: {
+        src: "/servicios/community-manager-producto.jpg",
+        alt: "Una emprendedora fotografía sus piezas de cerámica con el celular",
+      },
+      steps: [
+        {
+          src: "/servicios/community-manager-planificacion.jpg",
+          alt: "Una persona completa a mano un calendario mensual de contenidos",
+          title: "Planificamos",
+          desc: "Armamos el calendario del mes con vos.",
+        },
+        {
+          src: "/servicios/community-manager-produccion.jpg",
+          alt: "Un celular en un trípode graba una mesa con vajilla",
+          title: "Producimos",
+          desc: "Preparamos las piezas y los textos de tu marca.",
+        },
+        {
+          src: "/servicios/community-manager-publicacion.jpg",
+          alt: "Unas manos arman una historia con la foto de una taza en el celular",
+          title: "Publicamos",
+          desc: "Mantenemos tus cuentas activas todo el mes.",
+        },
+      ],
+    },
     whyUs: {
       title: "Cualquiera puede subir una foto.",
       accent: "Nosotros trabajamos con un plan.",
