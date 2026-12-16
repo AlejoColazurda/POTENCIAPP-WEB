@@ -49,7 +49,7 @@ En el proyecto de Vercel de potenciapp.com → **Settings → Environment Variab
 | `SUPABASE_SERVICE_ROLE_KEY` | service_role key |
 | `ADMIN_EMAILS` | emails de los dueños, separados por coma |
 | `CRON_SECRET` | una contraseña larga al azar |
-| `GEMINI_API_KEY` | ya existe (la usa el chat) |
+| `GEMINI_API_KEY` | ya existe (la usan los borradores y las traducciones del blog) |
 | `AGENT_API_SECRET` | opcional: solo si un agente externo va a mandar borradores por API. Mínimo 24 caracteres al azar |
 
 Después de guardarlas, **Redeploy** del último deploy.

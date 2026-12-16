@@ -17,7 +17,7 @@ type MenuLink = { key: string; title: string; desc?: string; href: string }
 type MenuGroup = { key: string; title: string; links: MenuLink[] }
 
 /** "Automatizaciones" shares its page with "IA", so the menu lists them once. */
-const SERVICE_GROUPS: { key: string; services: ServiceKey[] }[] = [
+export const SERVICE_GROUPS: { key: string; services: ServiceKey[] }[] = [
   { key: "desarrollo", services: ["sitios", "ecommerce", "apps", "sistemas"] },
   { key: "ventas", services: ["redes", "marketing", "mercadolibre"] },
   { key: "tecnologia", services: ["ia", "ciberseguridad", "infraestructura", "consultoria"] },
