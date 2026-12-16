@@ -1,4 +1,10 @@
-# Fotos de las páginas de servicios
+# Imágenes de las páginas de servicios
+
+## `dualcomm/`: trabajo propio
+
+Piezas diseñadas por PotenciApp para las redes de Dualcomm (Baradero), tomadas del portfolio de Vladimir Gonzalez. Se muestran como trabajo real.
+
+## Fotos ilustrativas
 
 Fotos de [Pexels](https://www.pexels.com) (licencia libre, uso comercial, sin atribución obligatoria). Son ilustrativas: no muestran clientes ni trabajos de PotenciApp.
 

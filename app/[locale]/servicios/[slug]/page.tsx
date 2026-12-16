@@ -5,6 +5,7 @@ import { ArrowRight, ArrowUpRight, CalendarDays } from "lucide-react"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { SocialWork } from "@/components/social-work"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { Reveal, SectionIndex } from "@/components/editorial/reveal"
 import { Link } from "@/i18n/navigation"
@@ -144,15 +145,16 @@ export default async function ServicioPage({ params }: PageProps) {
           </Reveal>
         </section>
 
+        {s.socialWork && <SocialWork work={s.socialWork} />}
+
         {/* Illustrative photos: one wide plate, then the service in three steps */}
         {s.photos && (
-          <section className="mx-auto max-w-[1440px] px-4 md:px-8 pb-16 lg:pb-24">
+          <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
             <div className="relative aspect-[4/3] md:aspect-[21/9] overflow-hidden bg-gray-900">
               <Image
                 src={s.photos.hero.src}
                 alt={s.photos.hero.alt}
                 fill
-                priority
                 sizes="(max-width: 1440px) 100vw, 1376px"
                 className="object-cover"
               />

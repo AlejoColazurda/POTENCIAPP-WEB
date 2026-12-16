@@ -20,6 +20,18 @@ export type Photo = { src: string; alt: string }
 /** Illustrative stock photos (see public/servicios/README.md), never shown as client work. */
 export type Photos = { hero: Photo; steps: (Photo & { title: string; desc: string })[] }
 
+export type SocialCarousel = { title: string; desc: string; slides: Photo[] }
+/** Real client work, unlike `Photos`: only pieces made by us, named with the client. */
+export type SocialWork = {
+  title: string
+  accent: string
+  intro: string
+  profile: { name: string; bio: string; logo: string }
+  grid: string[]
+  gridCaption: string
+  carousels: SocialCarousel[]
+}
+
 export type Servicio = {
   slug: string
   /** Short name for chips and nav. */
@@ -31,6 +43,7 @@ export type Servicio = {
   h1: string
   accent: string
   intro: string
+  socialWork?: SocialWork
   photos?: Photos
   whyUs?: WhyUs
   includes: Item[]
@@ -270,6 +283,56 @@ export const SERVICIOS: Servicio[] = [
     accent: "Con un precio fijo.",
     intro:
       "Llevar las redes de un negocio pide tiempo y constancia, y suele quedar para cuando todo lo demás está hecho. Nos ocupamos nosotros: planificamos qué publicar, preparamos el contenido y mantenemos tus cuentas activas. Es un servicio mensual con precio fijo, para empresas y emprendimientos, con todo lo que incluye definido por escrito antes de empezar.",
+    socialWork: {
+      title: "Mirá cómo se ve un feed cuidado.",
+      accent: "Lo hicimos para un local de Baradero.",
+      intro:
+        "Dualcomm vende y repara celulares en Baradero. Estas son algunas de las piezas que diseñamos para sus redes: deslizá los carruseles como si estuvieras en Instagram.",
+      profile: {
+        name: "Dualcomm",
+        bio: "Venta y reparación de celulares. Baradero.",
+        logo: "/servicios/dualcomm/logo.webp",
+      },
+      grid: [
+        "/servicios/dualcomm/reparaciones-1.webp",
+        "/servicios/dualcomm/reparaciones-2.webp",
+        "/servicios/dualcomm/reparaciones-3.webp",
+        "/servicios/dualcomm/amoled-1.webp",
+        "/servicios/dualcomm/carga-1.webp",
+        "/servicios/dualcomm/amoled-2.webp",
+        "/servicios/dualcomm/carga-3.webp",
+        "/servicios/dualcomm/amoled-4.webp",
+        "/servicios/dualcomm/carga-2.webp",
+      ],
+      gridCaption: "Muestra del feed: las tres primeras piezas forman una sola imagen.",
+      carousels: [
+        {
+          title: "5 beneficios de las pantallas AMOLED",
+          desc: "Un carrusel que explica el producto antes de venderlo, con una idea por imagen.",
+          slides: [
+            { src: "/servicios/dualcomm/amoled-1.webp", alt: "Portada: 5 beneficios en pantallas AMOLED" },
+            { src: "/servicios/dualcomm/amoled-2.webp", alt: "1. Pantallas AMOLED ofrecen colores vivos y precisos" },
+            { src: "/servicios/dualcomm/amoled-3.webp", alt: "2. Alto contraste y negros profundos" },
+            { src: "/servicios/dualcomm/amoled-4.webp", alt: "3. Ángulos de visión amplios" },
+            { src: "/servicios/dualcomm/amoled-5.webp", alt: "4. Tiempos de respuesta rápidos" },
+            { src: "/servicios/dualcomm/amoled-6.webp", alt: "5. Eficiencia energética" },
+          ],
+        },
+        {
+          title: "Cómo funciona la carga inalámbrica",
+          desc: "Responde una duda común de los clientes y cierra con una invitación a pasar por el local.",
+          slides: [
+            { src: "/servicios/dualcomm/carga-1.webp", alt: "Portada: ¿Sabías cómo funciona la carga inalámbrica en los celulares?" },
+            { src: "/servicios/dualcomm/carga-2.webp", alt: "Campo electromagnético: qué pasa al apoyar el celular en el cargador" },
+            { src: "/servicios/dualcomm/carga-3.webp", alt: "El campo electromagnético transfiere la energía sin cables" },
+            { src: "/servicios/dualcomm/carga-4.webp", alt: "Cargador por dentro: la bobina de inducción" },
+            { src: "/servicios/dualcomm/carga-5.webp", alt: "Eficiencia energética de la carga inalámbrica" },
+            { src: "/servicios/dualcomm/carga-6.webp", alt: "La comodidad de cargar los dispositivos sin cables" },
+            { src: "/servicios/dualcomm/carga-7.webp", alt: "Cierre: seguinos y acercate a nuestro local" },
+          ],
+        },
+      ],
+    },
     photos: {
       hero: {
         src: "/servicios/community-manager-producto.jpg",
