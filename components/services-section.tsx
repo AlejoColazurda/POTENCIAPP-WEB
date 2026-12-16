@@ -1,10 +1,11 @@
 "use client"
 
-import { useId, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { ArrowRight } from "lucide-react"
 import { useLocale, useTranslations } from "next-intl"
 import { Reveal, SectionIndex } from "@/components/editorial/reveal"
 import { Link } from "@/i18n/navigation"
+import { SERVICE_PATHS, serviceRowId, type ServiceKey } from "@/lib/service-links"
 
 const KEYS = [
   "apps",
@@ -19,25 +20,9 @@ const KEYS = [
   "ciberseguridad",
   "infraestructura",
   "consultoria",
-] as const
+] as const satisfies readonly ServiceKey[]
 
 type CardKey = (typeof KEYS)[number]
-
-/** Detail page of each row. Those pages exist in Spanish only. */
-const DETAIL: Record<CardKey, string> = {
-  apps: "/servicios/apps-moviles",
-  ia: "/servicios/ia-y-automatizaciones",
-  ecommerce: "/servicios/tiendas-online",
-  mercadolibre: "/servicios/mercado-libre",
-  marketing: "/servicios/marketing-digital",
-  redes: "/servicios/community-manager",
-  sitios: "/servicios/paginas-web",
-  sistemas: "/servicios/sistemas-a-medida",
-  automatizaciones: "/servicios/ia-y-automatizaciones",
-  ciberseguridad: "/servicios/ciberseguridad",
-  infraestructura: "/servicios/infraestructura-cloud",
-  consultoria: "/servicios/consultoria",
-}
 
 const MORE_CLASS =
   "group/cta inline-flex items-center gap-2 self-start font-ed-sans text-[15px] font-semibold text-gray-100 ed-link"
@@ -53,6 +38,26 @@ export function ServicesSection() {
   const [open, setOpen] = useState<CardKey | null>("apps")
   const [hover, setHover] = useState<CardKey>("apps")
   const baseId = useId()
+
+  // The header menu links to a row by hash where there is no detail page.
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const openFromHash = () => {
+      const key = KEYS.find((k) => window.location.hash === `#${serviceRowId(k)}`)
+      if (!key) return
+      setOpen(key)
+      setHover(key)
+      // Rows above may collapse (500ms): settle the scroll once they have.
+      clearTimeout(timer)
+      timer = setTimeout(() => document.getElementById(serviceRowId(key))?.scrollIntoView({ behavior: "smooth" }), 520)
+    }
+    openFromHash()
+    window.addEventListener("hashchange", openFromHash)
+    return () => {
+      clearTimeout(timer)
+      window.removeEventListener("hashchange", openFromHash)
+    }
+  }, [])
   const platforms = t.raw("platforms") as string[]
   const focus = hover ?? open ?? "apps"
   const focusIndex = KEYS.indexOf(focus)
@@ -111,7 +116,7 @@ export function ServicesSection() {
               const btnId = `${baseId}-b-${key}`
               const panelId = `${baseId}-p-${key}`
               return (
-                <li key={key} className="border-b border-gray-800" onMouseEnter={() => setHover(key)}>
+                <li key={key} id={serviceRowId(key)} className="scroll-mt-24 border-b border-gray-800" onMouseEnter={() => setHover(key)}>
                   <h3>
                     <button
                       type="button"
@@ -164,7 +169,7 @@ export function ServicesSection() {
                             <p className="ed-label text-gray-100 leading-[1.9]">{chips.join("  /  ")}</p>
                           )}
                           {locale === "es" ? (
-                            <Link href={DETAIL[key]} className={MORE_CLASS} aria-label={`${t("verMas")}: ${t(`cards.${key}.title`)}`}>
+                            <Link href={SERVICE_PATHS[key]} className={MORE_CLASS} aria-label={`${t("verMas")}: ${t(`cards.${key}.title`)}`}>
                               {t("verMas")}
                               <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" strokeWidth={2} />
                             </Link>

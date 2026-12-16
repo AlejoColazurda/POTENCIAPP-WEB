@@ -5,6 +5,102 @@
     "ogTitle": "PotenciApp | Software que se assina, se entrega e se garante.",
     "ogDescription": "Apps, e-commerce, sistemas, cibersegurança e infraestrutura cloud. Contrato, preço fechado, nota fiscal e garantia por escrito."
   },
+  "megaMenu": {
+    "servicesLabel": "Serviços",
+    "companyLabel": "Empresa",
+    "allServices": "Ver todos os serviços",
+    "unsure": "Não sabe por onde começar?",
+    "featuredLabel": "Projeto no ar",
+    "promise": "Contrato, preço fechado e fatura. Tudo por escrito.",
+    "promiseCta": "O que exigir antes de contratar",
+    "groups": {
+      "desarrollo": "Desenvolvimento",
+      "ventas": "Vendas e redes",
+      "tecnologia": "Tecnologia e segurança",
+      "trabajo": "Como trabalhamos",
+      "donde": "Onde estamos",
+      "contacto": "Contato"
+    },
+    "services": {
+      "sitios": {
+        "title": "Sites",
+        "desc": "Que trazem clientes"
+      },
+      "ecommerce": {
+        "title": "Lojas online",
+        "desc": "Sob medida ou na sua plataforma"
+      },
+      "apps": {
+        "title": "Apps móveis",
+        "desc": "iOS e Android, publicados"
+      },
+      "sistemas": {
+        "title": "Sistemas sob medida",
+        "desc": "Vendas, estoque e gestão"
+      },
+      "redes": {
+        "title": "Community manager",
+        "desc": "Suas redes, com preço fixo"
+      },
+      "marketing": {
+        "title": "Meta Ads e Google Ads",
+        "desc": "Anúncios com relatórios claros"
+      },
+      "mercadolibre": {
+        "title": "Mercado Livre",
+        "desc": "Conta, anúncios e campanhas"
+      },
+      "ia": {
+        "title": "IA e automações",
+        "desc": "Menos tarefas manuais"
+      },
+      "ciberseguridad": {
+        "title": "Cibersegurança",
+        "desc": "Auditorias, acessos e backups"
+      },
+      "infraestructura": {
+        "title": "Infraestrutura e cloud",
+        "desc": "Servidores, AWS e Docker"
+      },
+      "consultoria": {
+        "title": "Arquitetura e consultoria",
+        "desc": "O que construir e como"
+      }
+    },
+    "company": {
+      "proceso": {
+        "title": "Processo",
+        "desc": "As etapas de cada projeto"
+      },
+      "garantia": {
+        "title": "Garantia",
+        "desc": "O que vai no contrato"
+      },
+      "confianza": {
+        "title": "Antes de nos contratar",
+        "desc": "O que pedir e verificar"
+      },
+      "faq": {
+        "title": "Perguntas frequentes",
+        "desc": "Preços, contrato e garantia"
+      },
+      "baradero": {
+        "title": "Baradero",
+        "desc": "Nosso escritório na Argentina"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "desc": "Fale direto conosco"
+      },
+      "reunion": {
+        "title": "Agendar uma reunião",
+        "desc": "Escolha dia e horário"
+      },
+      "email": {
+        "title": "E-mail"
+      }
+    }
+  },
   "nav": {
     "soluciones": "Soluções",
     "proyectos": "Projetos",

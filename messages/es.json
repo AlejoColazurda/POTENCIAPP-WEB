@@ -5,6 +5,106 @@
     "ogTitle": "PotenciApp | Software que se firma, se entrega y se garantiza.",
     "ogDescription": "Apps, e-commerce, sistemas, ciberseguridad e infraestructura cloud. Contrato, precio cerrado, factura y garantía por escrito."
   },
+  "megaMenu": {
+    "servicesLabel": "Servicios",
+    "companyLabel": "Empresa",
+    "allServices": "Ver todos los servicios",
+    "unsure": "¿No sabés por dónde empezar?",
+    "featuredLabel": "Proyecto en vivo",
+    "promise": "Contrato, precio cerrado y factura. Todo por escrito.",
+    "promiseCta": "Qué exigirnos antes de contratar",
+    "groups": {
+      "desarrollo": "Desarrollo",
+      "ventas": "Ventas y redes",
+      "tecnologia": "Tecnología y seguridad",
+      "trabajo": "Cómo trabajamos",
+      "donde": "Dónde estamos",
+      "contacto": "Contacto"
+    },
+    "services": {
+      "sitios": {
+        "title": "Páginas web",
+        "desc": "Que te consiguen clientes"
+      },
+      "ecommerce": {
+        "title": "Tiendas online",
+        "desc": "A medida o en tu plataforma"
+      },
+      "apps": {
+        "title": "Apps móviles",
+        "desc": "iOS y Android, publicadas"
+      },
+      "sistemas": {
+        "title": "Sistemas a medida",
+        "desc": "Ventas, stock y gestión"
+      },
+      "redes": {
+        "title": "Community manager",
+        "desc": "Tus redes, con precio fijo"
+      },
+      "marketing": {
+        "title": "Meta Ads y Google Ads",
+        "desc": "Anuncios medidos peso por peso"
+      },
+      "mercadolibre": {
+        "title": "Mercado Libre",
+        "desc": "Cuenta, publicaciones y anuncios"
+      },
+      "ia": {
+        "title": "IA y automatizaciones",
+        "desc": "Menos tareas a mano"
+      },
+      "ciberseguridad": {
+        "title": "Ciberseguridad",
+        "desc": "Auditorías, accesos y backups"
+      },
+      "infraestructura": {
+        "title": "Infraestructura y cloud",
+        "desc": "Servidores, AWS y Docker"
+      },
+      "consultoria": {
+        "title": "Arquitectura y consultoría",
+        "desc": "Qué construir y cómo"
+      }
+    },
+    "company": {
+      "proceso": {
+        "title": "Proceso",
+        "desc": "Los pasos de cada proyecto"
+      },
+      "garantia": {
+        "title": "Garantía",
+        "desc": "Lo que va en el contrato"
+      },
+      "confianza": {
+        "title": "Antes de contratarnos",
+        "desc": "Qué pedirnos y verificar"
+      },
+      "faq": {
+        "title": "Preguntas frecuentes",
+        "desc": "Precios, contrato y garantía"
+      },
+      "baradero": {
+        "title": "Baradero",
+        "desc": "Nuestra oficina, Anchorena 1294"
+      },
+      "argentina": {
+        "title": "Toda Argentina",
+        "desc": "A distancia, en todo el país"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "desc": "Escribinos directo"
+      },
+      "reunion": {
+        "title": "Agendar una reunión",
+        "desc": "Elegí día y horario"
+      },
+      "email": {
+        "title": "Email"
+      }
+    }
+  },
   "nav": {
     "soluciones": "Soluciones",
     "proyectos": "Proyectos",
