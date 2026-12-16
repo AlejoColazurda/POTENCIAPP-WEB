@@ -5,6 +5,102 @@
     "ogTitle": "PotenciApp | Software that gets signed, delivered and guaranteed.",
     "ogDescription": "Apps, e-commerce, systems, cybersecurity and cloud infrastructure. Contract, fixed price, invoicing and a written warranty."
   },
+  "megaMenu": {
+    "servicesLabel": "Services",
+    "companyLabel": "Company",
+    "allServices": "See all services",
+    "unsure": "Not sure where to start?",
+    "featuredLabel": "Live project",
+    "promise": "Contract, fixed price and invoice. All in writing.",
+    "promiseCta": "What to ask us before hiring",
+    "groups": {
+      "desarrollo": "Development",
+      "ventas": "Sales and social",
+      "tecnologia": "Technology and security",
+      "trabajo": "How we work",
+      "donde": "Where we are",
+      "contacto": "Contact"
+    },
+    "services": {
+      "sitios": {
+        "title": "Websites",
+        "desc": "That bring you customers"
+      },
+      "ecommerce": {
+        "title": "Online stores",
+        "desc": "Custom or on your platform"
+      },
+      "apps": {
+        "title": "Mobile apps",
+        "desc": "iOS and Android, published"
+      },
+      "sistemas": {
+        "title": "Custom systems",
+        "desc": "Sales, stock and operations"
+      },
+      "redes": {
+        "title": "Community management",
+        "desc": "Your social media, fixed price"
+      },
+      "marketing": {
+        "title": "Meta Ads and Google Ads",
+        "desc": "Ads with clear reporting"
+      },
+      "mercadolibre": {
+        "title": "Mercado Libre",
+        "desc": "Account, listings and ads"
+      },
+      "ia": {
+        "title": "AI and automation",
+        "desc": "Less manual work"
+      },
+      "ciberseguridad": {
+        "title": "Cybersecurity",
+        "desc": "Audits, access and backups"
+      },
+      "infraestructura": {
+        "title": "Infrastructure and cloud",
+        "desc": "Servers, AWS and Docker"
+      },
+      "consultoria": {
+        "title": "Architecture and consulting",
+        "desc": "What to build and how"
+      }
+    },
+    "company": {
+      "proceso": {
+        "title": "Process",
+        "desc": "The steps of every project"
+      },
+      "garantia": {
+        "title": "Warranty",
+        "desc": "What goes in the contract"
+      },
+      "confianza": {
+        "title": "Before hiring us",
+        "desc": "What to ask and verify"
+      },
+      "faq": {
+        "title": "FAQ",
+        "desc": "Pricing, contract and warranty"
+      },
+      "baradero": {
+        "title": "Baradero",
+        "desc": "Our office in Argentina"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "desc": "Message us directly"
+      },
+      "reunion": {
+        "title": "Book a meeting",
+        "desc": "Pick a day and time"
+      },
+      "email": {
+        "title": "Email"
+      }
+    }
+  },
   "nav": {
     "soluciones": "Solutions",
     "proyectos": "Projects",

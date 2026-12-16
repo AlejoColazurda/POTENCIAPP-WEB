@@ -5,6 +5,102 @@
     "ogTitle": "PotenciApp | Un logiciel qui se signe, se livre et se garantit.",
     "ogDescription": "Apps, e-commerce, systèmes, cybersécurité et infrastructure cloud. Contrat, prix ferme, facturation et garantie écrite."
   },
+  "megaMenu": {
+    "servicesLabel": "Services",
+    "companyLabel": "Entreprise",
+    "allServices": "Voir tous les services",
+    "unsure": "Vous ne savez pas par où commencer ?",
+    "featuredLabel": "Projet en ligne",
+    "promise": "Contrat, prix fixe et facture. Tout par écrit.",
+    "promiseCta": "Quoi exiger avant de nous engager",
+    "groups": {
+      "desarrollo": "Développement",
+      "ventas": "Ventes et réseaux",
+      "tecnologia": "Technologie et sécurité",
+      "trabajo": "Notre méthode",
+      "donde": "Où nous trouver",
+      "contacto": "Contact"
+    },
+    "services": {
+      "sitios": {
+        "title": "Sites web",
+        "desc": "Qui vous amènent des clients"
+      },
+      "ecommerce": {
+        "title": "Boutiques en ligne",
+        "desc": "Sur mesure ou sur votre plateforme"
+      },
+      "apps": {
+        "title": "Apps mobiles",
+        "desc": "iOS et Android, publiées"
+      },
+      "sistemas": {
+        "title": "Systèmes sur mesure",
+        "desc": "Ventes, stock et gestion"
+      },
+      "redes": {
+        "title": "Community management",
+        "desc": "Vos réseaux, à prix fixe"
+      },
+      "marketing": {
+        "title": "Meta Ads et Google Ads",
+        "desc": "Des rapports clairs"
+      },
+      "mercadolibre": {
+        "title": "Mercado Libre",
+        "desc": "Compte, annonces et publicités"
+      },
+      "ia": {
+        "title": "IA et automatisations",
+        "desc": "Moins de tâches manuelles"
+      },
+      "ciberseguridad": {
+        "title": "Cybersécurité",
+        "desc": "Audits, accès et sauvegardes"
+      },
+      "infraestructura": {
+        "title": "Infrastructure et cloud",
+        "desc": "Serveurs, AWS et Docker"
+      },
+      "consultoria": {
+        "title": "Architecture et conseil",
+        "desc": "Quoi construire et comment"
+      }
+    },
+    "company": {
+      "proceso": {
+        "title": "Processus",
+        "desc": "Les étapes de chaque projet"
+      },
+      "garantia": {
+        "title": "Garantie",
+        "desc": "Ce que dit le contrat"
+      },
+      "confianza": {
+        "title": "Avant de nous engager",
+        "desc": "Quoi demander et vérifier"
+      },
+      "faq": {
+        "title": "Questions fréquentes",
+        "desc": "Tarifs, contrat et garantie"
+      },
+      "baradero": {
+        "title": "Baradero",
+        "desc": "Notre bureau en Argentine"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "desc": "Écrivez-nous directement"
+      },
+      "reunion": {
+        "title": "Prendre rendez-vous",
+        "desc": "Choisissez le jour et l’heure"
+      },
+      "email": {
+        "title": "E-mail"
+      }
+    }
+  },
   "nav": {
     "soluciones": "Solutions",
     "proyectos": "Projets",
