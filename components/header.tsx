@@ -111,7 +111,7 @@ export function Header() {
           openPanel || isMobileMenuOpen
             ? "bg-gray-950 border-b border-gray-800"
             : isScrolled
-              ? "bg-gray-950/80 backdrop-blur-xl border-b border-gray-800"
+              ? "bg-gray-950/95 backdrop-blur-xl border-b border-gray-800"
               : "bg-transparent border-b border-transparent",
         )}
       >

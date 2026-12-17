@@ -121,216 +121,134 @@
     "confianza": "Antes de contratarnos",
     "baradero": "Baradero"
   },
-  "hero": {
-    "statusBadge": "Tomando proyectos · 2026",
-    "partnerBadge": "Contrato · Precio cerrado · Garantía",
-    "outline": "POTENCIAMOS",
-    "h2_line1": "Tu software, con",
-    "subheading": "Apps, e-commerce y sistemas a medida para empresas y comercios. Firmamos <bold>alcance, hitos y fechas</bold> antes de escribir una línea de código, y respaldamos lo que entregamos por escrito.",
-    "ctaPrimary": "Pedir propuesta",
-    "ctaSecondary": "Ver proyectos en vivo",
-    "metrics": {
-      "m1": {
-        "value": "+40",
-        "label": "proyectos entregados"
-      },
-      "m2": {
-        "value": "100%",
-        "label": "proyectos con contrato firmado"
-      },
-      "m3": {
-        "value": "iOS + Android",
-        "label": "apps publicadas con cuentas verificadas"
-      }
+  "home": {
+    "hero": {
+      "title": "Contanos el problema.<br></br>Nosotros nos ocupamos de la <v>solución.</v>",
+      "text": "Tecnología y marketing para que tu empresa venda más y trabaje mejor.",
+      "projects": "Ver proyectos"
     },
-    "rotating": [
-      "contrato.",
-      "precio cerrado.",
-      "garantía.",
-      "factura."
-    ],
-    "showcase": {
-      "before": "Antes",
-      "beforeItems": [
-        "Planillas sueltas",
-        "Pedidos por WhatsApp",
-        "Papel y cuaderno",
-        "Datos dispersos"
+    "problema": {
+      "title": "¿Te suena?",
+      "items": [
+        "Todo está en planillas sueltas.",
+        "Los pedidos se pierden en WhatsApp.",
+        "Se van horas en tareas repetidas.",
+        "Los clientes no te encuentran."
       ],
-      "badge": "EN VIVO",
-      "m1": "Diseño",
-      "m2": "Desarrollo",
-      "m3": "Deploy",
-      "m4": "Garantía activa",
-      "caption": "Software hecho exactamente para tu negocio."
+      "answer": "Tiene solución."
     },
-    "trustChips": [
-      "Sin costo hasta la propuesta",
-      "La propuesta, por escrito",
-      "Precio cerrado",
-      "Factura legal",
-      "Garantía por escrito"
-    ]
-  },
-  "value": {
-    "eyebrow": "Cómo trabajamos",
-    "title": "Contratar software no debería ser un acto de fe.",
-    "accent": "Por eso lo ponemos por escrito.",
-    "body": "Cada proyecto arranca con un contrato que fija alcance, hitos y fechas, y con un precio cerrado que no se mueve. Facturamos legalmente, tenés un canal directo con quien construye y respaldamos lo que entregamos con una garantía por escrito. Nada de eso es un favor: es la base."
-  },
-  "services": {
-    "eyebrow": "Soluciones",
-    "title": "Desarrollamos desde cero. Y potenciamos lo que ya tenés.",
-    "subtitle": "Nuestro fuerte es el software a medida: apps, sistemas y tiendas que no dependen de ninguna plataforma. Sumamos marketing, Mercado Libre, IA y seguridad para que tu negocio venda más.",
-    "verMas": "Ver más",
-    "cards": {
-      "apps": {
-        "eyebrow": "01 · Producto",
-        "title": "Aplicaciones a medida",
-        "desc": "Apps móviles y web apps pensadas para tu operación real. Publicadas en App Store y Google Play con cuentas verificadas.",
-        "chips": [
-          "iOS",
-          "Android",
-          "React Native",
-          "Next.js",
-          "App Store",
-          "Google Play"
-        ]
-      },
-      "ia": {
-        "eyebrow": "02 · IA",
-        "title": "IA aplicada",
-        "desc": "Agentes que automatizan procesos reales: atención, ventas, análisis. Modelos open + APIs propietarias."
-      },
-      "ecommerce": {
-        "eyebrow": "03 · Venta online",
-        "title": "Tiendas online",
-        "desc": "Desarrollamos tu tienda desde cero, a medida: catálogo, Mercado Pago, envíos y dominio propio, sin límites de plataforma. Si preferís, la armamos en Tiendanube, Empretienda, Shopify o WooCommerce.",
-        "chips": [
-          "A medida",
-          "Tiendanube",
-          "Empretienda",
-          "Shopify",
-          "WooCommerce"
-        ]
-      },
-      "mercadolibre": {
-        "eyebrow": "04 · Marketplace",
-        "title": "Mercado Libre",
-        "desc": "Armamos y ordenamos tu cuenta de vendedor, optimizamos tus publicaciones y gestionamos tus campañas de Mercado Libre Ads para que vendas más.",
-        "chips": [
-          "Cuenta de vendedor",
-          "Publicaciones",
-          "Mercado Libre Ads",
-          "Reputación"
-        ]
-      },
-      "marketing": {
-        "eyebrow": "05 · Crecimiento",
-        "title": "Anuncios que venden",
-        "desc": "Meta Ads, Google Ads y Mercado Libre Ads desde cuentas publicitarias verificadas. Gestión mensual, medición de conversiones y reportes claros de cada peso invertido.",
-        "chips": [
-          "Meta Ads",
-          "Google Ads",
-          "Mercado Libre Ads",
-          "Conversiones"
-        ]
-      },
-      "redes": {
-        "eyebrow": "06 · Redes",
-        "title": "Community manager",
-        "desc": "Nos ocupamos de las redes de tu empresa o emprendimiento: planificación, contenido y publicación. Servicio mensual con precio fijo."
-      },
-      "sitios": {
-        "eyebrow": "07 · Web",
-        "title": "Sitios web",
-        "desc": "Diseñamos tu sitio desde cero o renovamos el que ya tenés, esté en WordPress, Wix o hecho a medida: diseño, velocidad, SEO, textos y WhatsApp."
-      },
-      "sistemas": {
-        "eyebrow": "08 · Backoffice",
-        "title": "Sistemas internos",
-        "desc": "ERPs, CRMs y dashboards a medida. Reemplazá 5 planillas y 3 SaaS por una herramienta tuya."
-      },
-      "automatizaciones": {
-        "eyebrow": "09 · Operación",
-        "title": "Automatizaciones",
-        "desc": "Flujos que conectan lo que ya usás. n8n, Zapier, custom workers — sin tocar tu stack."
-      },
-      "ciberseguridad": {
-        "eyebrow": "10 · Seguridad",
-        "title": "Ciberseguridad",
-        "desc": "Auditamos, endurecemos y protegemos lo que ya tenés online: accesos, datos, backups y certificados.",
-        "chips": [
-          "Auditorías",
-          "OWASP",
-          "Hardening",
-          "Backups",
-          "SSL"
-        ]
-      },
-      "infraestructura": {
-        "eyebrow": "11 · Infraestructura",
-        "title": "Infraestructura y cloud",
-        "desc": "Arquitectura de software, servidores, redes y despliegues. Montamos, monitoreamos y mantenemos tu infraestructura completa.",
-        "chips": [
-          "Docker",
-          "AWS",
-          "VPS",
-          "CI/CD",
-          "Redes",
-          "Mantenimiento"
-        ]
-      },
-      "consultoria": {
-        "eyebrow": "12 · Estrategia",
-        "title": "Arquitectura y consultoría",
-        "desc": "¿Construir, comprar o tercerizar? Auditamos tu stack, diseñamos la arquitectura y dejamos un roadmap aplicable en 2 semanas."
+    "ganas": {
+      "title": "Esto es lo que ganás.",
+      "items": {
+        "ventas": {
+          "title": "Más ventas",
+          "text": "Te encuentran, eligen y compran."
+        },
+        "tiempo": {
+          "title": "Más tiempo",
+          "text": "Lo repetitivo se hace solo."
+        },
+        "control": {
+          "title": "Más control",
+          "text": "Stock, pedidos y números en un solo lugar."
+        },
+        "calma": {
+          "title": "Más calma",
+          "text": "Precio, fechas y garantía por escrito."
+        }
       }
     },
-    "platformsTitle": "¿Ya usás una plataforma? También trabajamos con ella.",
-    "platformsSubtitle": "Nuestro fuerte es desarrollar a medida, desde cero. Pero si tu negocio ya está en una plataforma, lo mejoramos ahí, sin obligarte a migrar.",
-    "platforms": [
-      "Tiendanube",
-      "Empretienda",
-      "Shopify",
-      "WooCommerce",
-      "WordPress",
-      "Mercado Libre",
-      "Wix",
-      "Mercado Pago",
-      "Meta Ads",
-      "Google Ads",
-      "Mercado Libre Ads"
-    ]
-  },
-  "stores": {
-    "eyebrow": "Apps nativas",
-    "title": "Publicamos tu app en",
-    "accent": "App Store y Google Play.",
-    "subtitle": "Cuentas de desarrollador verificadas, revisión de tienda aprobada y releases gestionados por nosotros. Vos ves tu app publicada; nosotros nos comemos el proceso.",
-    "verified": "Cuenta verificada",
-    "appStoreTop": "Disponible en el",
-    "appStoreName": "App Store",
-    "playStoreTop": "Disponible en",
-    "playStoreName": "Google Play",
-    "points": [
-      {
-        "title": "Cuentas verificadas",
-        "desc": "Apple Developer Program y Google Play Console a nombre tuyo o nuestro."
-      },
-      {
-        "title": "Review aprobada",
-        "desc": "Preparamos fichas, capturas, privacidad y todo lo que piden las tiendas."
-      },
-      {
-        "title": "Releases gestionados",
-        "desc": "Builds firmados, versionado, TestFlight / testing interno y updates."
-      },
-      {
-        "title": "iOS + Android",
-        "desc": "Una sola base React Native. Dos tiendas. Misma experiencia."
+    "servicios": {
+      "title": "Todo esto podemos hacer por vos.",
+      "items": {
+        "tiendas": {
+          "title": "Tiendas online",
+          "text": "Vendé las 24 horas."
+        },
+        "apps": {
+          "title": "Apps",
+          "text": "Tu empresa en el celular de tus clientes."
+        },
+        "sistemas": {
+          "title": "Sistemas de gestión",
+          "text": "Chau, planillas."
+        },
+        "ia": {
+          "title": "Automatización e IA",
+          "text": "Menos trabajo manual."
+        },
+        "publicidad": {
+          "title": "Publicidad y redes",
+          "text": "Que te vean y te elijan."
+        },
+        "seguridad": {
+          "title": "Seguridad y servidores",
+          "text": "Tu información, protegida."
+        }
       }
-    ]
+    },
+    "promesa": {
+      "title": "No te vendemos un servicio. <v>Resolvemos tu problema.</v>",
+      "text": "Primero entendemos qué te frena. Después ponemos a trabajar todas las herramientas que tenemos a nuestro alcance hasta darte la solución."
+    },
+    "proyectos": {
+      "title": "Proyectos reales, funcionando hoy.",
+      "count": "+40",
+      "countLabel": "proyectos entregados",
+      "items": {
+        "gisbert": "Web y cotizador para fábrica",
+        "losincreibles": "Sistema para distribuidora",
+        "castro": "Web para muebles a medida",
+        "lachola": "Tienda de ropa online",
+        "maxikiosco": "Pedidos online a toda hora",
+        "mistersandwich": "Menú y pedidos online"
+      }
+    },
+    "escrito": {
+      "title": "Todo por <v>escrito.</v>",
+      "text": "Para que contratarnos no sea un acto de fe.",
+      "items": {
+        "contrato": {
+          "title": "Contrato firmado",
+          "text": "Qué hacemos y en qué fecha, antes de empezar."
+        },
+        "precio": {
+          "title": "Precio cerrado",
+          "text": "El número que aceptás no se mueve."
+        },
+        "garantia": {
+          "title": "Garantía",
+          "text": "Lo que falle se corrige sin cargo, por el plazo del contrato."
+        },
+        "factura": {
+          "title": "Factura",
+          "text": "En cada pago, de quien firma el contrato."
+        }
+      }
+    },
+    "empezar": {
+      "title": "Empezar es simple.",
+      "steps": [
+        {
+          "title": "Hablamos",
+          "text": "Nos contás qué necesitás. Sin costo."
+        },
+        {
+          "title": "Te lo pasamos por escrito",
+          "text": "Qué hacemos, cuándo y a qué precio."
+        },
+        {
+          "title": "Lo hacemos realidad",
+          "text": "Lo entregamos funcionando y con garantía."
+        }
+      ]
+    },
+    "contacto": {
+      "title": "Coordinemos una reunión.",
+      "scan": "Escaneá el código y mandanos el mensaje que ya está escrito.",
+      "text": "Sin costo ni compromiso. En tu empresa o por videollamada.",
+      "qrAlt": "Código QR para escribirnos por WhatsApp"
+    }
   },
   "portfolio": {
     "eyebrow": "Portfolio",
@@ -413,91 +331,6 @@
     },
     "ctaLine": "¿Querés algo así para tu negocio?",
     "ctaButton": "Pedir propuesta"
-  },
-  "band": [
-    "Software a medida",
-    "Mercado Libre",
-    "Marketing digital",
-    "Tiendas online",
-    "Apps iOS y Android",
-    "Ciberseguridad",
-    "IA aplicada"
-  ],
-  "garantia": {
-    "eyebrow": "Garantía y respaldo",
-    "title": "Lo que firmamos,",
-    "accent": "lo cumplimos por escrito.",
-    "subtitle": "Cuatro compromisos que van en el contrato, no en una landing. Si alguno no se cumple, tenés un papel para reclamarlo.",
-    "cta": "Pedir propuesta",
-    "items": {
-      "contrato": {
-        "tag": "Firmado antes de arrancar",
-        "title": "Contrato con alcance, hitos y fechas",
-        "desc": "Antes de empezar firmás un documento que dice exactamente qué se entrega, en cuántas etapas y con qué fecha cada una. Sin zonas grises ni interpretaciones."
-      },
-      "precio": {
-        "tag": "Sin facturación por hora",
-        "title": "Precio cerrado, sin horas sorpresa",
-        "desc": "El número que aceptás es el número que pagás. Si pedís algo fuera del alcance, se cotiza aparte y por escrito antes de tocarlo."
-      },
-      "garantia": {
-        "tag": "En el contrato",
-        "title": "Garantía post-entrega por escrito",
-        "desc": "Cualquier falla de lo que entregamos se corrige sin cargo durante el período de garantía que fija el contrato. No es cortesía: está firmado."
-      },
-      "respaldo": {
-        "tag": "Factura + canal directo",
-        "title": "Factura legal por cada pago",
-        "desc": "Facturamos legalmente cada pago y durante el proyecto hablás con quien está construyendo, no con una casilla genérica. Tenés comprobante, interlocutor y a quién reclamarle."
-      }
-    }
-  },
-  "proceso": {
-    "eyebrow": "Cómo trabajamos",
-    "title": "Tres etapas, todas con fecha.",
-    "subtitle": "Un proceso pensado para que en cada momento sepas qué se está haciendo, cuándo se entrega y cuánto cuesta. Sin informes de avance que no dicen nada.",
-    "steps": {
-      "s1": {
-        "num": "01",
-        "title": "Diagnóstico y propuesta",
-        "desc": "Una llamada para entender tu operación. Salís con una propuesta escrita: alcance, etapas, fechas y precio cerrado.",
-        "tag": "SIN COSTO"
-      },
-      "s2": {
-        "num": "02",
-        "title": "Contrato y construcción",
-        "desc": "Se firma y se arranca. Cada etapa cierra con algo funcionando que podés abrir y probar vos mismo.",
-        "tag": "POR ETAPAS CON FECHA"
-      },
-      "s3": {
-        "num": "03",
-        "title": "Entrega y garantía",
-        "desc": "Deploy a producción, entrega de accesos y capacitación a tu equipo. Desde ahí corre la garantía que firmamos.",
-        "tag": "GARANTÍA POR ESCRITO"
-      }
-    }
-  },
-  "porque": {
-    "eyebrow": "Por qué PotenciApp",
-    "title": "Cualquiera te promete.",
-    "accent": "Nosotros te lo firmamos.",
-    "otros": "Lo que suele pasar",
-    "nosotros": "Lo que pasa con nosotros",
-    "otrosItems": [
-      "Presupuesto por mensaje, sin contrato ni fechas",
-      "El precio se mueve a mitad del proyecto",
-      "Trabajan sin factura y sin respaldo legal",
-      "Entregan y desaparecen: los bugs los pagás vos",
-      "Para ver trabajos previos, capturas de pantalla"
-    ],
-    "nosotrosItems": [
-      "Contrato firmado con alcance, hitos y fechas",
-      "Precio cerrado; los cambios se cotizan aparte y por escrito",
-      "Factura legal por cada pago, emitida por quien firma el contrato",
-      "Garantía post-entrega por escrito sobre lo que hicimos",
-      "Proyectos online que podés abrir y probar antes de firmar"
-    ],
-    "stats": []
   },
   "servicePicker": {
     "open": "Consultar por un servicio en WhatsApp",
@@ -767,11 +600,6 @@
     "emptyCatalogBody": "Cuando publiquemos, van a aparecer acá. Mientras, pedí una propuesta.",
     "storyEnabled": "false"
   },
-  "blogTeaser": {
-    "eyebrow": "Blog",
-    "title": "Notas que podés aplicar.",
-    "cta": "Ver el blog"
-  },
   "status": {
     "notFoundEyebrow": "Página no encontrada",
     "notFoundTitle": "Esta página no existe (o se mudó).",
@@ -784,21 +612,6 @@
     "blog": "Ver el blog",
     "contact": "Escribinos por WhatsApp",
     "waMessage": "Hola PotenciApp, encontré una página que no funciona en el sitio."
-  },
-  "editorial": {
-    "titleLines": [
-      "Software",
-      "a medida,",
-      "desde cero."
-    ],
-    "studio": "Estudio de software a medida",
-    "place": "Baradero, Argentina — Remoto",
-    "fig": "Fig.",
-    "clause": "Cláusula",
-    "signClient": "Firma del cliente",
-    "signStudio": "Por PotenciApp",
-    "scrollCue": "Desplazá",
-    "index": "Índice"
   },
   "confianza": {
     "metaTitle": "Antes de contratarnos: contrato, CUIT, garantía y referencias | PotenciApp",
