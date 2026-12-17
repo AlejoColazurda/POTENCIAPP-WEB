@@ -104,7 +104,7 @@ export function ServicePicker() {
         aria-expanded={open}
         aria-controls="service-picker"
         className={cn(
-          "fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-[70] flex h-14 w-14 items-center justify-center rounded-full bg-brand-green text-black shadow-[0_8px_32px_rgba(34,242,58,0.45)] transition-all duration-300 hover:scale-105 active:scale-95",
+          "fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-[70] flex h-14 w-14 items-center justify-center rounded-full bg-brand-green text-black border-2 border-gray-950 shadow-[0_8px_32px_rgba(34,242,58,0.45)] transition-all duration-300 hover:scale-105 active:scale-95",
           nudge && "animate-glow-pulse",
         )}
       >
