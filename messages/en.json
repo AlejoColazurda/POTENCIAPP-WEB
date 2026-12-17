@@ -117,216 +117,134 @@
     "confianza": "Before hiring us",
     "baradero": "Baradero"
   },
-  "hero": {
-    "statusBadge": "Taking on projects · 2026",
-    "partnerBadge": "Contract · Fixed price · Warranty",
-    "outline": "WE BOOST",
-    "h2_line1": "Your software, with",
-    "subheading": "Custom apps, e-commerce and systems for companies and retailers. We sign off on <bold>scope, milestones and dates</bold> before writing a line of code, and we back what we deliver in writing.",
-    "ctaPrimary": "Request a proposal",
-    "ctaSecondary": "See live projects",
-    "metrics": {
-      "m1": {
-        "value": "+40",
-        "label": "projects delivered"
-      },
-      "m2": {
-        "value": "100%",
-        "label": "projects under a signed contract"
-      },
-      "m3": {
-        "value": "iOS + Android",
-        "label": "apps published from verified accounts"
-      }
+  "home": {
+    "hero": {
+      "title": "Tell us the problem.<br></br>We'll take care of the <v>solution.</v>",
+      "text": "Technology and marketing so your company sells more and works better.",
+      "projects": "See projects"
     },
-    "rotating": [
-      "a contract.",
-      "a fixed price.",
-      "a warranty.",
-      "an invoice."
-    ],
-    "showcase": {
-      "before": "Before",
-      "beforeItems": [
-        "Scattered spreadsheets",
-        "Orders over WhatsApp",
-        "Pen and paper",
-        "Data everywhere"
+    "problema": {
+      "title": "Sound familiar?",
+      "items": [
+        "Everything lives in scattered spreadsheets.",
+        "Orders get lost in WhatsApp.",
+        "Hours go into repetitive tasks.",
+        "Customers can't find you."
       ],
-      "badge": "LIVE",
-      "m1": "Design",
-      "m2": "Development",
-      "m3": "Deploy",
-      "m4": "Warranty active",
-      "caption": "Software built exactly for your business."
+      "answer": "There's a solution."
     },
-    "trustChips": [
-      "No cost until the proposal",
-      "The proposal, in writing",
-      "Fixed price",
-      "Legal invoicing",
-      "Written warranty"
-    ]
-  },
-  "value": {
-    "eyebrow": "How we work",
-    "title": "Hiring a software team shouldn't be an act of faith.",
-    "accent": "So we put it in writing.",
-    "body": "Every project starts with a contract that fixes scope, milestones and dates, and a fixed price that does not move. We invoice legally, you get a direct line to whoever is building, and we back what we deliver with a written warranty. None of that is a favor: it is the baseline."
-  },
-  "services": {
-    "eyebrow": "Solutions",
-    "title": "We build from scratch. And boost what you already have.",
-    "subtitle": "Custom software is our core: apps, systems and stores that don't depend on any platform. On top of that, marketing, Mercado Libre, AI and security so your business sells more.",
-    "verMas": "Learn more",
-    "cards": {
-      "apps": {
-        "eyebrow": "01 · Product",
-        "title": "Custom applications",
-        "desc": "Mobile and web apps built for your real operation. Published on the App Store and Google Play under verified accounts.",
-        "chips": [
-          "iOS",
-          "Android",
-          "React Native",
-          "Next.js",
-          "App Store",
-          "Google Play"
-        ]
-      },
-      "ia": {
-        "eyebrow": "02 · AI",
-        "title": "Applied AI",
-        "desc": "Agents that automate real processes: support, sales, analysis. Open models + proprietary APIs."
-      },
-      "ecommerce": {
-        "eyebrow": "03 · Online sales",
-        "title": "Online stores",
-        "desc": "We build your store from scratch, custom: catalog, Mercado Pago, shipping and your own domain, with no platform limits. If you prefer, we set it up on Tiendanube, Empretienda, Shopify or WooCommerce.",
-        "chips": [
-          "Custom",
-          "Tiendanube",
-          "Empretienda",
-          "Shopify",
-          "WooCommerce"
-        ]
-      },
-      "mercadolibre": {
-        "eyebrow": "04 · Marketplace",
-        "title": "Mercado Libre",
-        "desc": "We set up and organize your seller account, optimize your listings and run your Mercado Libre Ads campaigns so you sell more.",
-        "chips": [
-          "Seller account",
-          "Listings",
-          "Mercado Libre Ads",
-          "Reputation"
-        ]
-      },
-      "marketing": {
-        "eyebrow": "05 · Growth",
-        "title": "Ads that sell",
-        "desc": "Meta Ads, Google Ads and Mercado Libre Ads from verified ad accounts. Monthly management, conversion tracking and clear reporting on every dollar spent.",
-        "chips": [
-          "Meta Ads",
-          "Google Ads",
-          "Mercado Libre Ads",
-          "Conversions"
-        ]
-      },
-      "redes": {
-        "eyebrow": "06 · Social",
-        "title": "Community management",
-        "desc": "We run the social media of your company or small business: planning, content and publishing. A monthly service at a fixed price."
-      },
-      "sitios": {
-        "eyebrow": "07 · Web",
-        "title": "Websites",
-        "desc": "We design your site from scratch or refresh the one you have, whether it is on WordPress, Wix or custom-built: design, speed, SEO, copy and WhatsApp."
-      },
-      "sistemas": {
-        "eyebrow": "08 · Backoffice",
-        "title": "Internal systems",
-        "desc": "Custom ERPs, CRMs and dashboards. Replace 5 spreadsheets and 3 SaaS tools with one tool of your own."
-      },
-      "automatizaciones": {
-        "eyebrow": "09 · Operations",
-        "title": "Automations",
-        "desc": "Flows that connect what you already use. n8n, Zapier, custom workers — without touching your stack."
-      },
-      "ciberseguridad": {
-        "eyebrow": "10 · Security",
-        "title": "Cybersecurity",
-        "desc": "We audit, harden and protect what you already run online: access, data, backups and certificates.",
-        "chips": [
-          "Audits",
-          "OWASP",
-          "Hardening",
-          "Backups",
-          "SSL"
-        ]
-      },
-      "infraestructura": {
-        "eyebrow": "11 · Infrastructure",
-        "title": "Infrastructure & cloud",
-        "desc": "Software architecture, servers, networks and deployments. We set up, monitor and maintain your full infrastructure.",
-        "chips": [
-          "Docker",
-          "AWS",
-          "VPS",
-          "CI/CD",
-          "Networking",
-          "Maintenance"
-        ]
-      },
-      "consultoria": {
-        "eyebrow": "12 · Strategy",
-        "title": "Architecture & consulting",
-        "desc": "Build, buy or outsource? We audit your stack, design the architecture and leave an actionable roadmap in 2 weeks."
+    "ganas": {
+      "title": "Here's what you gain.",
+      "items": {
+        "ventas": {
+          "title": "More sales",
+          "text": "People find you, choose and buy."
+        },
+        "tiempo": {
+          "title": "More time",
+          "text": "Repetitive work gets done on its own."
+        },
+        "control": {
+          "title": "More control",
+          "text": "Stock, orders and numbers in one place."
+        },
+        "calma": {
+          "title": "More calm",
+          "text": "Price, dates and warranty in writing."
+        }
       }
     },
-    "platformsTitle": "Already on a platform? We work with it too.",
-    "platformsSubtitle": "Our core is custom development from scratch. But if your business already runs on a platform, we improve it there, without forcing you to migrate.",
-    "platforms": [
-      "Tiendanube",
-      "Empretienda",
-      "Shopify",
-      "WooCommerce",
-      "WordPress",
-      "Mercado Libre",
-      "Wix",
-      "Mercado Pago",
-      "Meta Ads",
-      "Google Ads",
-      "Mercado Libre Ads"
-    ]
-  },
-  "stores": {
-    "eyebrow": "Native apps",
-    "title": "We ship your app to",
-    "accent": "the App Store and Google Play.",
-    "subtitle": "Verified developer accounts, approved store review and releases managed by us. You see your app live; we absorb the process.",
-    "verified": "Verified account",
-    "appStoreTop": "Download on the",
-    "appStoreName": "App Store",
-    "playStoreTop": "Get it on",
-    "playStoreName": "Google Play",
-    "points": [
-      {
-        "title": "Verified accounts",
-        "desc": "Apple Developer Program and Google Play Console, under your name or ours."
-      },
-      {
-        "title": "Review approved",
-        "desc": "We prepare listings, screenshots, privacy forms and everything stores ask for."
-      },
-      {
-        "title": "Managed releases",
-        "desc": "Signed builds, versioning, TestFlight / internal testing and updates."
-      },
-      {
-        "title": "iOS + Android",
-        "desc": "One React Native codebase. Two stores. Same experience."
+    "servicios": {
+      "title": "All of this we can do for you.",
+      "items": {
+        "tiendas": {
+          "title": "Online stores",
+          "text": "Sell 24 hours a day."
+        },
+        "apps": {
+          "title": "Apps",
+          "text": "Your company on your customers' phones."
+        },
+        "sistemas": {
+          "title": "Management systems",
+          "text": "Goodbye, spreadsheets."
+        },
+        "ia": {
+          "title": "Automation and AI",
+          "text": "Less manual work."
+        },
+        "publicidad": {
+          "title": "Ads and social media",
+          "text": "Get seen and get chosen."
+        },
+        "seguridad": {
+          "title": "Security and servers",
+          "text": "Your information, protected."
+        }
       }
-    ]
+    },
+    "promesa": {
+      "title": "We don't sell you a service. <v>We solve your problem.</v>",
+      "text": "First we understand what's holding you back. Then we put every tool within our reach to work until you have the solution."
+    },
+    "proyectos": {
+      "title": "Real projects, running today.",
+      "count": "+40",
+      "countLabel": "projects delivered",
+      "items": {
+        "gisbert": "Website and quote builder for a factory",
+        "losincreibles": "System for a distributor",
+        "castro": "Website for custom furniture",
+        "lachola": "Online clothing store",
+        "maxikiosco": "Online orders around the clock",
+        "mistersandwich": "Online menu and orders"
+      }
+    },
+    "escrito": {
+      "title": "Everything in <v>writing.</v>",
+      "text": "So hiring us isn't a leap of faith.",
+      "items": {
+        "contrato": {
+          "title": "Signed contract",
+          "text": "What we do and by what date, before we start."
+        },
+        "precio": {
+          "title": "Fixed price",
+          "text": "The number you accept doesn't move."
+        },
+        "garantia": {
+          "title": "Warranty",
+          "text": "Whatever fails is fixed at no charge, for the term set in the contract."
+        },
+        "factura": {
+          "title": "Invoice",
+          "text": "For every payment, from whoever signs the contract."
+        }
+      }
+    },
+    "empezar": {
+      "title": "Getting started is simple.",
+      "steps": [
+        {
+          "title": "We talk",
+          "text": "You tell us what you need. At no cost."
+        },
+        {
+          "title": "We put it in writing",
+          "text": "What we do, when and at what price."
+        },
+        {
+          "title": "We make it happen",
+          "text": "Delivered working and with a warranty."
+        }
+      ]
+    },
+    "contacto": {
+      "title": "Let's set up a meeting.",
+      "scan": "Scan the code and send us the message that's already written.",
+      "text": "No cost, no commitment. At your company or by video call.",
+      "qrAlt": "QR code to message us on WhatsApp"
+    }
   },
   "portfolio": {
     "eyebrow": "Portfolio",
@@ -409,91 +327,6 @@
     },
     "ctaLine": "Want something like this for your business?",
     "ctaButton": "Request a proposal"
-  },
-  "band": [
-    "Custom software",
-    "Mercado Libre",
-    "Digital marketing",
-    "Online stores",
-    "iOS & Android apps",
-    "Cybersecurity",
-    "Applied AI"
-  ],
-  "garantia": {
-    "eyebrow": "Warranty and backing",
-    "title": "What we sign,",
-    "accent": "we honour in writing.",
-    "subtitle": "Four commitments that live in the contract, not on a landing page. If one isn't met, you have a document to hold us to.",
-    "cta": "Request a proposal",
-    "items": {
-      "contrato": {
-        "tag": "Signed before we start",
-        "title": "Contract with scope, milestones and dates",
-        "desc": "Before anything begins you sign a document stating exactly what gets delivered, in how many stages, and on what date each one lands. No grey areas."
-      },
-      "precio": {
-        "tag": "No hourly billing",
-        "title": "Fixed price, no surprise hours",
-        "desc": "The number you approve is the number you pay. If you ask for something outside the scope, it gets quoted separately and in writing before anyone touches it."
-      },
-      "garantia": {
-        "tag": "In the contract",
-        "title": "Written post-delivery warranty",
-        "desc": "Any fault in what we deliver is fixed free of charge during the warranty period set in the contract. Not a courtesy: it is signed."
-      },
-      "respaldo": {
-        "tag": "Invoice + direct line",
-        "title": "A legal invoice for every payment",
-        "desc": "We invoice every payment legally, and during the project you talk to whoever is building, not a generic inbox. You have a receipt, a contact and someone to hold accountable."
-      }
-    }
-  },
-  "proceso": {
-    "eyebrow": "How we work",
-    "title": "Three stages, every one with a date.",
-    "subtitle": "A process built so you always know what is being done, when it ships and what it costs. No progress reports that say nothing.",
-    "steps": {
-      "s1": {
-        "num": "01",
-        "title": "Diagnosis and proposal",
-        "desc": "One call to understand your operation. You leave with a written proposal: scope, stages, dates and a fixed price.",
-        "tag": "NO COST"
-      },
-      "s2": {
-        "num": "02",
-        "title": "Contract and build",
-        "desc": "Signed, then started. Every stage closes with something working that you can open and try yourself.",
-        "tag": "DATED STAGES"
-      },
-      "s3": {
-        "num": "03",
-        "title": "Delivery and warranty",
-        "desc": "Production deploy, handover of access and training for your team. From there the warranty we signed runs.",
-        "tag": "WRITTEN WARRANTY"
-      }
-    }
-  },
-  "porque": {
-    "eyebrow": "Why PotenciApp",
-    "title": "Anyone can promise.",
-    "accent": "We sign it.",
-    "otros": "What usually happens",
-    "nosotros": "What happens with us",
-    "otrosItems": [
-      "A quote over chat, with no contract and no dates",
-      "The price shifts halfway through the project",
-      "They work with no invoice and no legal backing",
-      "They deliver and vanish — the bugs are on you",
-      "To see past work, you get screenshots"
-    ],
-    "nosotrosItems": [
-      "A signed contract with scope, milestones and dates",
-      "Fixed price; changes are quoted separately and in writing",
-      "A legal invoice for every payment, issued by whoever signs the contract",
-      "Written post-delivery warranty on what we built",
-      "Live projects you can open and test before you sign"
-    ],
-    "stats": []
   },
   "servicePicker": {
     "open": "Ask about a service on WhatsApp",
@@ -763,11 +596,6 @@
     "emptyCatalogBody": "When we publish, they will show up here. Meanwhile, request a proposal.",
     "storyEnabled": "false"
   },
-  "blogTeaser": {
-    "eyebrow": "Blog",
-    "title": "Notes you can apply.",
-    "cta": "View the blog"
-  },
   "status": {
     "notFoundEyebrow": "Page not found",
     "notFoundTitle": "This page doesn't exist (or it moved).",
@@ -780,21 +608,6 @@
     "blog": "Visit the blog",
     "contact": "Message us on WhatsApp",
     "waMessage": "Hi PotenciApp, I found a page that isn't working on the site."
-  },
-  "editorial": {
-    "titleLines": [
-      "Custom",
-      "software,",
-      "from scratch."
-    ],
-    "studio": "Custom software studio",
-    "place": "Baradero, Argentina — Remote",
-    "fig": "Fig.",
-    "clause": "Clause",
-    "signClient": "Client signature",
-    "signStudio": "For PotenciApp",
-    "scrollCue": "Scroll",
-    "index": "Index"
   },
   "confianza": {
     "metaTitle": "Before hiring us: contract, tax ID, warranty and references | PotenciApp",
