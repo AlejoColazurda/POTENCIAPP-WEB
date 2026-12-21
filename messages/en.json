@@ -197,7 +197,10 @@
         "castro": "Website for custom furniture",
         "lachola": "Online clothing store",
         "maxikiosco": "Online orders around the clock",
-        "mistersandwich": "Online menu and orders"
+        "mistersandwich": "Online menu and orders",
+        "celitatua": "Website and quote tool for a tattoo artist",
+        "entrecanes": "Website and booking for a dog school",
+        "smiles": "Website and appointments for a dental clinic"
       }
     },
     "escrito": {
@@ -298,6 +301,16 @@
         "title": "Mister Sandwich",
         "category": "Food · Online ordering",
         "desc": "Sandwich shop with online menu, daily deals, cart and WhatsApp ordering, with live opening hours."
+      },
+      "celitatua": {
+        "title": "Celi Tatúa",
+        "category": "Tattoo artist · Portfolio + quote tool",
+        "desc": "Website for a tattoo artist from Baradero: work by style, online quotes and a schedule across three cities."
+      },
+      "smiles": {
+        "title": "Smiles del Sur",
+        "category": "Dental and aesthetic clinic · Online booking",
+        "desc": "Dental and aesthetic center: services, online appointments and a virtual assistant for questions."
       },
       "jazcal": {
         "title": "Jazcal",

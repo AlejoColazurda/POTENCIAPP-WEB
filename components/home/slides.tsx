@@ -233,7 +233,11 @@ export async function PromiseSlide() {
   )
 }
 
-const FEATURED: ProjectKey[] = ["gisbert", "losincreibles", "castro", "lachola", "maxikiosco", "mistersandwich"]
+const FEATURED: ProjectKey[] = [
+  "gisbert", "losincreibles", "lachola",
+  "celitatua", "entrecanes", "smiles",
+  "castro", "maxikiosco", "mistersandwich",
+]
 
 export async function ProjectsSlide() {
   const t = await getTranslations("home.proyectos")
@@ -256,7 +260,7 @@ export async function ProjectsSlide() {
           {projects.map((p) => {
             const name = tPortfolio(`${p.key}.title`)
             return (
-              <li key={p.key}>
+              <li key={p.key} className="last:odd:col-span-2 lg:last:odd:col-span-1">
                 <a
                   href={p.url}
                   target="_blank"

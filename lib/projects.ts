@@ -4,6 +4,7 @@ const DEMOS_INDEX = "https://demo.potenciapp.com"
 export type ProjectKey =
   | "maxikiosco" | "lachola" | "newbaby" | "gisbert"
   | "castro" | "entrecanes" | "losincreibles" | "mistersandwich"
+  | "celitatua" | "smiles"
   | "jazcal" | "sportivo" | "lmt" | "hidradock" | "fussinato"
 
 export type Project = {
@@ -85,6 +86,22 @@ export const PROJECTS: Project[] = [
     live: true,
     handle: "mistersandwich.com.ar",
     tags: ["Delivery", "E-commerce", "WhatsApp API"],
+  },
+  {
+    key: "celitatua",
+    url: "https://celitatua.com.ar",
+    image: "/demos/celitatua.webp",
+    live: true,
+    handle: "celitatua.com.ar",
+    tags: ["Portfolio", "Cotizador", "WhatsApp API"],
+  },
+  {
+    key: "smiles",
+    url: "https://smilesdelsur.com",
+    image: "/demos/smiles.webp",
+    live: true,
+    handle: "smilesdelsur.com",
+    tags: ["Turnos", "Asistente IA", "WhatsApp API"],
   },
   {
     key: "jazcal",

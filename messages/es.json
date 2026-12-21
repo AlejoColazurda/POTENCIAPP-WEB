@@ -201,7 +201,10 @@
         "castro": "Web para muebles a medida",
         "lachola": "Tienda de ropa online",
         "maxikiosco": "Pedidos online a toda hora",
-        "mistersandwich": "Menú y pedidos online"
+        "mistersandwich": "Menú y pedidos online",
+        "celitatua": "Web y cotizador para tatuadora",
+        "entrecanes": "Web y reservas para escuela canina",
+        "smiles": "Web y turnos para odontología"
       }
     },
     "escrito": {
@@ -302,6 +305,16 @@
         "title": "Mister Sandwich",
         "category": "Gastronomía · Pedidos online",
         "desc": "Rotisería con menú online, promos del día, carrito y pedidos por WhatsApp, con horarios de apertura en vivo."
+      },
+      "celitatua": {
+        "title": "Celi Tatúa",
+        "category": "Tatuajes · Portfolio + cotizador",
+        "desc": "Web de una tatuadora de Baradero: trabajos por estilo, cotizador online y agenda en tres ciudades."
+      },
+      "smiles": {
+        "title": "Smiles del Sur",
+        "category": "Odontología y estética · Turnos online",
+        "desc": "Centro odontológico y estético: servicios, turnos online y asistente virtual para consultas."
       },
       "jazcal": {
         "title": "Jazcal",
