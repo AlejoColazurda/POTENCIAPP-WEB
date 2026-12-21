@@ -523,8 +523,6 @@
     "topics": "Temas:",
     "onlySpanish": "Este artigo está em espanhol.",
     "ctaBadge": "Com contrato e garantia",
-    "ctaTitle": "Quer que a gente implemente isso com contrato?",
-    "ctaBody": "Escopo fechado, preço por escrito e garantia sobre o que entregamos.",
     "whatsapp": "Falar no WhatsApp",
     "waMessage": "Olá PotenciApp, li «{title}» e quero uma proposta.",
     "keepExploring": "Mais artigos",
@@ -599,7 +597,30 @@
     },
     "emptyCatalogTitle": "Ainda não há notas publicadas",
     "emptyCatalogBody": "Quando publicarmos, elas aparecem aqui. Enquanto isso, peça uma proposta.",
-    "storyEnabled": "false"
+    "storyEnabled": "false",
+    "related": "Continue lendo",
+    "ctas": {
+      "software": {
+        "inline": "Está avaliando um orçamento ou um projeto? Conte para a gente e dizemos o que faríamos.",
+        "title": "Quer que a gente implemente isso com contrato?",
+        "body": "Escopo fechado, preço por escrito e garantia sobre o que entregamos."
+      },
+      "security": {
+        "inline": "Está acontecendo com você agora ou quer evitar? Escreva para a gente e vemos juntos.",
+        "title": "Vamos revisar a segurança do seu negócio?",
+        "body": "Olhamos acessos, contas, cobranças e backups, e deixamos por escrito o que corrigir primeiro."
+      },
+      "stores": {
+        "inline": "Sua loja ou sua conta do Mercado Livre vende menos do que deveria? Conte para a gente e damos uma olhada.",
+        "title": "Quer vender mais com sua loja online?",
+        "body": "Criamos do zero ou melhoramos a que você já tem, com preço por escrito antes de começar."
+      },
+      "marketing": {
+        "inline": "Quer que mais clientes encontrem você? Conte sobre o seu negócio e dizemos por onde começar.",
+        "title": "Quer que seus clientes encontrem você?",
+        "body": "Trabalhamos seu site, seu perfil no Google, suas redes e seus anúncios, e mostramos o que foi feito com cada valor investido."
+      }
+    }
   },
   "status": {
     "notFoundEyebrow": "Página não encontrada",

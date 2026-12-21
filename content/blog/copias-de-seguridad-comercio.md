@@ -1,7 +1,7 @@
 ---
 title: "Copias de seguridad: qué tiene que estar respaldado en tu comercio (y cómo)"
 description: Un celular robado, una computadora que no prende o un virus que bloquea los archivos. Qué datos de tu negocio no podés perder, la regla 3-2-1 explicada sin tecnicismos y cómo comprobar que la copia sirve.
-date: 2026-12-01
+date: 2026-12-21
 tag: Datos
 cover: /blog/covers/copias-de-seguridad-comercio.jpg
 category: security

@@ -1,7 +1,7 @@
 ---
 title: "Cómo lograr que ChatGPT y Google recomienden tu negocio"
 description: Cada vez más gente le pregunta a una inteligencia artificial "quién me hace esto en mi ciudad". Qué miran esos asistentes para recomendar a alguien, qué nos pasó cuando nos buscamos a nosotros mismos y qué hicimos después.
-date: 2026-12-01
+date: 2026-12-21
 tag: Inteligencia artificial
 cover: /blog/covers/que-chatgpt-recomiende-tu-negocio.jpg
 category: marketing

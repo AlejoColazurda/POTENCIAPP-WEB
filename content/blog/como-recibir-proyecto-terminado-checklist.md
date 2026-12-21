@@ -1,7 +1,7 @@
 ---
 title: "Cómo recibir un proyecto terminado: la checklist antes del último pago"
 description: El programador dice "está listo". Antes de pagar lo que falta, probá esto. Qué revisar en una web, una tienda o una app, qué te tienen que entregar y cómo dejar por escrito lo que quedó pendiente.
-date: 2026-11-28
+date: 2026-12-21
 tag: Contratar software
 cover: /blog/covers/como-recibir-proyecto-terminado-checklist.jpg
 category: software

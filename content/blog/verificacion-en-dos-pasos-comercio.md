@@ -1,7 +1,7 @@
 ---
 title: "Verificación en dos pasos: cómo activarla en WhatsApp, Gmail, Instagram y Mercado Pago"
 description: Es la medida que más robos de cuentas evita y lleva diez minutos. Dónde se activa en cada app que usa tu comercio, qué método elegir y qué hacer para no quedarte afuera vos.
-date: 2026-11-25
+date: 2026-12-21
 tag: Cuentas
 cover: /blog/covers/verificacion-en-dos-pasos-comercio.jpg
 category: security

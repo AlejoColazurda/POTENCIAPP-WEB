@@ -89,7 +89,7 @@ ${zonaPages}
 - https://losincreibles.com.ar
 - https://mistersandwich.com.ar
 
-## Blog de ciberseguridad para comercios
+## Blog para comercios y pymes: contratar software, seguridad, tiendas online y visibilidad
 
 ${posts}
 

@@ -63,6 +63,57 @@ export function generateBlogPostingJsonLd(post: BlogPost) {
   }
 }
 
+export function generateBreadcrumbJsonLd(post: BlogPost, blogName: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: blogName, item: blogIndexUrl(post.locale) },
+      { "@type": "ListItem", position: 2, name: post.title, item: blogPostUrl(post.slug, post.locale) },
+    ],
+  }
+}
+
+/** "## Preguntas frecuentes" (and its translations) followed by "### question" blocks. */
+const FAQ_HEADING = /^## (Preguntas frecuentes|Frequently asked questions|Perguntas frequentes|Questions fréquentes)\s*$/m
+
+const plainText = (md: string) =>
+  md
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/[*`]/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+
+/**
+ * FAQPage built from the questions the article already shows, so the markup
+ * never says anything the reader cannot see. Null when there is no FAQ section.
+ */
+export function generateFaqJsonLd(post: BlogPost) {
+  const start = post.content.match(FAQ_HEADING)
+  if (!start || start.index === undefined) return null
+  const section = post.content.slice(start.index + start[0].length).split(/^## /m)[0]
+  const questions = section
+    .split(/^### /m)
+    .slice(1)
+    .map((block) => {
+      const [question, ...answer] = block.split("\n")
+      return { question: plainText(question), answer: plainText(answer.join("\n")) }
+    })
+    .filter((q) => q.question && q.answer)
+  if (questions.length === 0) return null
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    inLanguage: post.locale,
+    mainEntity: questions.map((q) => ({
+      "@type": "Question",
+      name: q.question,
+      acceptedAnswer: { "@type": "Answer", text: q.answer },
+    })),
+  }
+}
+
 export function generateBlogIndexJsonLd(locale: string, name: string, description: string) {
   return {
     "@context": "https://schema.org",

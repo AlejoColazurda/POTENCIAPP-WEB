@@ -1,7 +1,7 @@
 ---
 title: "Tu dominio .com.ar a tu nombre: cómo registrarlo en NIC Argentina y no perderlo"
 description: El dominio es la dirección de tu web y de tus emails. Cómo registrarlo vos, cómo revisar a nombre de quién está el que ya tenés, cómo conectarlo con tu hosting y el error que hace que miles de negocios lo pierdan cada año.
-date: 2026-11-28
+date: 2026-12-21
 tag: Proveedores
 cover: /blog/covers/dominio-com-ar-a-tu-nombre-nic-argentina.jpg
 category: software

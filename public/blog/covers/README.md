@@ -32,4 +32,6 @@ Fotos de [Pexels](https://www.pexels.com) (licencia libre, uso comercial, sin at
 | que-chatgpt-recomiende-tu-negocio.jpg | https://www.pexels.com/photo/7188681/ |
 | copias-de-seguridad-comercio.jpg | https://www.pexels.com/photo/3915760/ |
 
+Las portadas de la tanda del 2026-12-21 son ilustraciones propias (fondo de marca más íconos de lucide), sin fotos de terceros.
+
 Los artículos sin portada (`cover:` en el .md o "Imagen de portada" en /admin) muestran una portada con la marca, generada por `components/blog/cover.tsx`.

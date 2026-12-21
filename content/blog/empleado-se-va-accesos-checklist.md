@@ -1,7 +1,7 @@
 ---
 title: "Se fue un empleado: la lista de accesos que tenés que dar de baja el mismo día"
 description: El email, el WhatsApp del negocio, la tienda, Mercado Pago, las redes y hasta el código de la alarma. Una checklist para cerrar todas las puertas sin olvidarte ninguna, aunque la despedida sea en buenos términos.
-date: 2026-11-28
+date: 2026-12-21
 tag: Cuentas
 cover: /blog/covers/empleado-se-va-accesos-checklist.jpg
 category: security

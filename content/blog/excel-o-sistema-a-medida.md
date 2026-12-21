@@ -1,7 +1,7 @@
 ---
 title: "¿Excel o un sistema? 7 señales de que la planilla ya te quedó chica"
 description: La planilla es la mejor herramienta para arrancar, y muchas veces alcanza para siempre. Cómo darte cuenta de que dejó de alcanzar, y por qué el paso siguiente no siempre es un sistema a medida.
-date: 2026-11-25
+date: 2026-12-21
 tag: Gestión
 cover: /blog/covers/excel-o-sistema-a-medida.jpg
 category: software

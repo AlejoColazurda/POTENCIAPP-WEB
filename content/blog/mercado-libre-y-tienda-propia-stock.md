@@ -1,7 +1,7 @@
 ---
 title: "Vender en Mercado Libre y en tu tienda online sin desordenar el stock"
 description: Dos vidrieras, un solo depósito. Cómo evitar vender lo que no tenés, qué precio poner en cada canal y por qué una cancelación en Mercado Libre te cuesta más de lo que parece.
-date: 2026-11-28
+date: 2026-12-21
 tag: E-commerce
 cover: /blog/covers/mercado-libre-y-tienda-propia-stock.jpg
 category: stores

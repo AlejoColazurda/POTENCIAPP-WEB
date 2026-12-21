@@ -527,8 +527,6 @@
     "topics": "Temas:",
     "onlySpanish": "Este artículo está en español.",
     "ctaBadge": "Con contrato y garantía",
-    "ctaTitle": "¿Querés que lo implementemos con contrato?",
-    "ctaBody": "Alcance cerrado, precio por escrito y garantía sobre lo que entregamos.",
     "whatsapp": "Hablar por WhatsApp",
     "waMessage": "Hola PotenciApp, leí «{title}» y quiero una propuesta.",
     "keepExploring": "Más artículos",
@@ -603,7 +601,30 @@
     },
     "emptyCatalogTitle": "Todavía no hay notas publicadas",
     "emptyCatalogBody": "Cuando publiquemos, van a aparecer acá. Mientras, pedí una propuesta.",
-    "storyEnabled": "false"
+    "storyEnabled": "false",
+    "related": "Seguí leyendo",
+    "ctas": {
+      "software": {
+        "inline": "¿Tenés un presupuesto o un proyecto dando vueltas? Contanos y te decimos qué haríamos.",
+        "title": "¿Querés que lo implementemos con contrato?",
+        "body": "Alcance cerrado, precio por escrito y garantía sobre lo que entregamos."
+      },
+      "security": {
+        "inline": "¿Te está pasando ahora o querés evitarlo? Escribinos y lo vemos con vos.",
+        "title": "¿Revisamos la seguridad de tu negocio?",
+        "body": "Miramos accesos, cuentas, cobros y copias de seguridad, y te dejamos por escrito qué corregir primero."
+      },
+      "stores": {
+        "inline": "¿Tu tienda o tu cuenta de Mercado Libre vende menos de lo que debería? Contanos y la miramos.",
+        "title": "¿Querés vender más con tu tienda online?",
+        "body": "La armamos desde cero o mejoramos la que ya tenés, con precio por escrito antes de empezar."
+      },
+      "marketing": {
+        "inline": "¿Querés que más clientes te encuentren? Contanos de tu negocio y te decimos por dónde empezar.",
+        "title": "¿Querés que tus clientes te encuentren?",
+        "body": "Trabajamos tu web, tu perfil de Google, tus redes y tus anuncios, y te mostramos qué se hizo con cada peso."
+      }
+    }
   },
   "status": {
     "notFoundEyebrow": "Página no encontrada",

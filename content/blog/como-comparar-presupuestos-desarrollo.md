@@ -1,7 +1,7 @@
 ---
 title: "Cómo comparar tres presupuestos de desarrollo sin que te engañe el número final"
 description: Uno sale el doble que otro y los dos dicen "tienda online". Cómo poner los presupuestos en la misma vara, qué preguntar antes de elegir y una tabla para compararlos de verdad.
-date: 2026-12-01
+date: 2026-12-21
 tag: Contratar software
 cover: /blog/covers/como-comparar-presupuestos-desarrollo.jpg
 category: software

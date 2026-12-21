@@ -1,7 +1,7 @@
 ---
 title: "Cómo aparecer en Google Maps: el perfil de empresa de Google, paso a paso"
 description: Es gratis, se arma en una tarde y es lo primero que ve alguien que busca "cerca de mí". Cómo crearlo, verificarlo, completarlo bien y conseguir reseñas sin romper ninguna regla.
-date: 2026-11-25
+date: 2026-12-21
 tag: Google Maps
 cover: /blog/covers/google-business-profile-aparecer-en-maps.jpg
 category: marketing

@@ -74,7 +74,8 @@ export default async function BlogPage({ params }: BlogPageProps) {
             <p className="max-w-2xl text-base leading-relaxed text-[#B8B8B8] sm:text-lg">{t("heroSubtitle")}</p>
           </div>
 
-          <BlogIndex initialPosts={posts} locale={locale} />
+          {/* Cards don't use the body; sending it would weigh the page down. */}
+          <BlogIndex initialPosts={posts.map((post) => ({ ...post, content: "" }))} locale={locale} />
         </div>
       </main>
 

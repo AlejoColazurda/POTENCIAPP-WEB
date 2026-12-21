@@ -1,7 +1,7 @@
 ---
 title: "¿Precio cerrado o por hora? Cuál te conviene al contratar un desarrollo"
 description: Con precio cerrado sabés cuánto vas a pagar; por hora pagás lo que realmente se trabaja. Cómo funciona cada modelo, quién corre el riesgo en cada uno y cuándo conviene cuál.
-date: 2026-12-01
+date: 2026-12-21
 tag: Contratar software
 cover: /blog/covers/precio-cerrado-o-por-hora.jpg
 category: software

@@ -1,7 +1,7 @@
 ---
 title: "Tu tienda online no vende: 10 cosas para revisar antes de culpar a la publicidad"
 description: Antes de poner más plata en anuncios, fijate si la tienda está lista para vender. Diez causas comunes, cómo detectarlas en una tarde y qué arreglar primero.
-date: 2026-12-01
+date: 2026-12-21
 tag: E-commerce
 cover: /blog/covers/tienda-online-no-vende-causas.jpg
 category: stores

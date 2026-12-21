@@ -77,8 +77,7 @@ function parseInline(text: string): React.ReactNode {
         <a
           key={index}
           href={url}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...(/^https?:/i.test(url) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           className="text-[#22F23A] underline decoration-[#22F23A]/40 hover:decoration-[#22F23A] transition-colors font-medium"
         >
           {label}
@@ -194,7 +193,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
           return (
             <blockquote
               key={blockIndex}
-              className="relative p-5 my-6 rounded-2xl bg-[#111111]/90 border-l-4 border-l-[#22F23A] border-y border-r border-[#1A1A1A] text-gray-200 italic font-medium leading-relaxed shadow-lg"
+              className="relative p-5 my-6 rounded-2xl bg-[#111111]/90 border-l-4 border-l-[#22F23A] border-y border-r border-[#1A1A1A] whitespace-pre-line text-gray-200 italic font-medium leading-relaxed shadow-lg"
             >
               <div className="absolute top-2 right-4 text-4xl text-[#22F23A]/10 font-serif select-none pointer-events-none">
                 “

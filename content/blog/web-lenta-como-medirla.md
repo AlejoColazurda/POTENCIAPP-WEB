@@ -1,7 +1,7 @@
 ---
 title: "Tu web es lenta: cómo medirla gratis y qué arreglar primero"
 description: Una página que tarda en cargar pierde clientes antes de que vean lo que vendés. Cómo medir la velocidad con herramientas gratuitas de Google, cómo leer el resultado sin ser técnico y cuáles son las causas más comunes.
-date: 2026-11-28
+date: 2026-12-21
 tag: Sitios web
 cover: /blog/covers/web-lenta-como-medirla.jpg
 category: marketing

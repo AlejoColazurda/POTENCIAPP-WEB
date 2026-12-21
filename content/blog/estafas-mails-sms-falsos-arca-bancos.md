@@ -1,7 +1,7 @@
 ---
 title: "Mails y SMS falsos de ARCA y de bancos: cómo reconocerlos antes de hacer clic"
 description: Una deuda que no tenés, una clave que "vence hoy", una cuenta "bloqueada". Cómo funcionan los mensajes falsos que les llegan a los comercios, las señales para detectarlos y qué hacer si ya hiciste clic.
-date: 2026-11-25
+date: 2026-12-21
 tag: Estafas
 cover: /blog/covers/estafas-mails-sms-falsos-arca-bancos.jpg
 category: security

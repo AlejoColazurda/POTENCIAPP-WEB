@@ -1,7 +1,7 @@
 ---
 title: "Tiendanube, Empretienda o Shopify: cuál conviene para un comercio argentino"
 description: Las tres sirven para vender online, pero no cobran igual, no se integran igual con Mercado Pago ni con los envíos, y no todas te convienen si facturás en pesos. Una comparación honesta para decidir.
-date: 2026-11-25
+date: 2026-12-21
 tag: E-commerce
 cover: /blog/covers/tiendanube-empretienda-shopify-cual-elegir.jpg
 category: stores
