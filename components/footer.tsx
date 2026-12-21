@@ -62,6 +62,7 @@ export function Footer() {
       links: [
         { label: t("terms"), href: "/legal#terminos" },
         { label: t("privacy"), href: "/legal#privacidad" },
+        { label: t("dataDeletion"), href: "/eliminacion-de-datos" },
       ],
     },
   ]
