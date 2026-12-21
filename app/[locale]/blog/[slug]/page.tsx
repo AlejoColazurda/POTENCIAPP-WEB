@@ -4,13 +4,15 @@ import { getTranslations, setRequestLocale } from "next-intl/server"
 import { Calendar, Clock } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { getAllPosts, getPostBySlug } from "@/lib/blog/service"
-import { blogPostOgImage, generateBlogPostingJsonLd } from "@/lib/blog/seo"
+import { getAllPosts, getPostBySlug, getRelatedPosts } from "@/lib/blog/service"
+import { blogPostOgImage, generateBlogPostingJsonLd, generateBreadcrumbJsonLd, generateFaqJsonLd } from "@/lib/blog/seo"
+import { ctaKey, splitForInlineCta } from "@/lib/blog/cta"
 import { blogPostUrl, formatBlogDate } from "@/lib/blog/urls"
 import { whatsAppUrl } from "@/lib/site"
 import { SocialShareBar } from "@/components/blog/social-share-bar"
 import { MarkdownContent } from "@/components/blog/markdown-content"
 import { BlogCover } from "@/components/blog/cover"
+import { BlogCard } from "@/components/blog/blog-card"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
@@ -43,8 +45,13 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     return { title: `${t("notFound")} | PotenciApp` }
   }
 
-  const canonical = blogPostUrl(post.slug, "es")
-  const languages = Object.fromEntries(routing.locales.map((l) => [l, blogPostUrl(post.slug, l)]))
+  // Every translated version is its own canonical, so Google indexes each
+  // language. Only a page that falls back to the Spanish text (post.locale is
+  // "es" there) points at the Spanish URL: it is a real duplicate.
+  const canonical = blogPostUrl(post.slug, post.locale)
+  const languages = Object.fromEntries(
+    (post.availableLocales ?? ["es"]).map((l) => [l, blogPostUrl(post.slug, l)]),
+  )
   const og = blogPostOgImage(post.coverImage, post.title)
 
   return {
@@ -87,12 +94,20 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   const t = await getTranslations("blogUi")
-  const jsonLd = generateBlogPostingJsonLd(post)
+  const jsonLd = [
+    generateBlogPostingJsonLd(post),
+    generateBreadcrumbJsonLd(post, t("eyebrow")),
+    generateFaqJsonLd(post),
+  ].filter(Boolean)
+  const related = await getRelatedPosts(post.slug, post.category, locale, 3)
+  const cta = ctaKey(post.category)
+  const waUrl = whatsAppUrl(t("waMessage", { title: post.title }))
+  const [firstHalf, secondHalf] = splitForInlineCta(post.content)
   const authorName = post.author.name?.trim() || t("roleTeam")
 
   return (
     <div className="flex min-h-screen flex-col justify-between bg-[#0A0A0A] text-[#F5F5F5] selection:bg-[#22F23A] selection:text-black">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       <Header />
 
@@ -152,7 +167,22 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {post.summary}
           </p>
 
-          <MarkdownContent content={post.content} className="text-[#B8B8B8]" />
+          <MarkdownContent content={firstHalf} className="text-[#B8B8B8]" />
+
+          {secondHalf ? (
+            <>
+              <aside className="flex flex-col gap-4 rounded-2xl border border-[#22F23A]/30 bg-[#22F23A]/5 p-5 sm:flex-row sm:items-center sm:justify-between">
+                <p className="text-base font-semibold text-[#F5F5F5]">{t(`ctas.${cta}.inline`)}</p>
+                <Button asChild className="min-h-11 shrink-0 bg-[#22F23A] text-black hover:bg-[#1AD832]">
+                  <a href={waUrl} target="_blank" rel="noopener noreferrer">
+                    <WhatsAppIcon className="h-4 w-4" />
+                    {t("whatsapp")}
+                  </a>
+                </Button>
+              </aside>
+              <MarkdownContent content={secondHalf} className="text-[#B8B8B8]" />
+            </>
+          ) : null}
 
           {post.tags.length > 0 ? (
             <div className="flex flex-wrap items-center gap-2 border-t border-[#1A1A1A] pt-6">
@@ -172,12 +202,12 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <Card className="border-[#1A1A1A] bg-[#111111]">
             <CardContent className="space-y-4 p-6 sm:p-8">
               <Badge className="border-transparent bg-[#22F23A] text-black">{t("ctaBadge")}</Badge>
-              <h2 className="font-display text-xl font-bold text-[#F5F5F5] sm:text-2xl">{t("ctaTitle")}</h2>
-              <p className="max-w-xl text-sm text-[#B8B8B8]">{t("ctaBody")}</p>
+              <h2 className="font-display text-xl font-bold text-[#F5F5F5] sm:text-2xl">{t(`ctas.${cta}.title`)}</h2>
+              <p className="max-w-xl text-sm text-[#B8B8B8]">{t(`ctas.${cta}.body`)}</p>
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Button asChild className="min-h-11 bg-[#22F23A] text-black hover:bg-[#1AD832]">
                   <a
-                    href={whatsAppUrl(t("waMessage", { title: post.title }))}
+                    href={waUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -192,6 +222,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </CardContent>
           </Card>
         </article>
+
+        {related.length > 0 ? (
+          <section aria-labelledby="related-posts" className="mx-auto mt-16 max-w-[1280px]">
+            <h2 id="related-posts" className="mb-6 font-display text-2xl font-bold text-[#F5F5F5]">
+              {t("related")}
+            </h2>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {related.map((r) => (
+                <BlogCard key={r.slug} post={{ ...r, content: "" }} />
+              ))}
+            </div>
+          </section>
+        ) : null}
       </main>
 
       <Footer />

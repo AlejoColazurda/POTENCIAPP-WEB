@@ -264,5 +264,9 @@ export async function getRelatedPosts(
   locale?: string,
   limit = 2,
 ): Promise<BlogPost[]> {
-  return (await getAllPosts({ locale: asLocale(locale), category })).filter((p) => p.slug !== currentSlug).slice(0, limit)
+  // The next ones in a ring, not always the newest: this way every article of
+  // the category gets links from others, which is how crawlers find it.
+  const posts = await getAllPosts({ locale: asLocale(locale), category })
+  const at = posts.findIndex((p) => p.slug === currentSlug)
+  return [...posts.slice(at + 1), ...posts.slice(0, Math.max(at, 0))].slice(0, limit)
 }

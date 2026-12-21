@@ -313,10 +313,10 @@ export function ExpandedArticleModal({ post, onClose }: ExpandedArticleModalProp
                   {t("ctaBadge")}
                 </span>
                 <h3 className="text-xl sm:text-3xl font-black text-white font-display">
-                  {t("ctaTitle")}
+                  {t("ctas.software.title")}
                 </h3>
                 <p className="text-sm text-gray-400 max-w-xl">
-                  {t("ctaBody")}
+                  {t("ctas.software.body")}
                 </p>
                 <div className="flex flex-wrap items-center gap-3 pt-2">
                   <a

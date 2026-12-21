@@ -523,8 +523,6 @@
     "topics": "Thèmes :",
     "onlySpanish": "Cet article est en espagnol.",
     "ctaBadge": "Sous contrat et garantie",
-    "ctaTitle": "Vous voulez qu’on l’implémente sous contrat ?",
-    "ctaBody": "Périmètre fermé, prix écrit et garantie sur ce que nous livrons.",
     "whatsapp": "Parler sur WhatsApp",
     "waMessage": "Bonjour PotenciApp, j’ai lu « {title} » et je veux une proposition.",
     "keepExploring": "Plus d’articles",
@@ -591,11 +589,38 @@
       "stores": {
         "label": "Boutiques",
         "short": "Boutiques"
+      },
+      "marketing": {
+        "label": "Visibilité",
+        "short": "Visibilité"
       }
     },
     "emptyCatalogTitle": "Aucune note publiée pour le moment",
     "emptyCatalogBody": "Elles apparaîtront ici dès publication. En attendant, demandez une proposition.",
-    "storyEnabled": "false"
+    "storyEnabled": "false",
+    "related": "À lire aussi",
+    "ctas": {
+      "software": {
+        "inline": "Vous hésitez sur un devis ou un projet ? Parlez-nous-en et nous vous dirons ce que nous ferions.",
+        "title": "Vous voulez qu’on l’implémente sous contrat ?",
+        "body": "Périmètre fermé, prix écrit et garantie sur ce que nous livrons."
+      },
+      "security": {
+        "inline": "Cela vous arrive en ce moment ou vous voulez l’éviter ? Écrivez-nous et regardons cela ensemble.",
+        "title": "Et si on vérifiait la sécurité de votre commerce ?",
+        "body": "Nous examinons les accès, les comptes, les encaissements et les sauvegardes, et vous remettons par écrit ce qu’il faut corriger en premier."
+      },
+      "stores": {
+        "inline": "Votre boutique ou votre compte Mercado Libre vend moins qu’il ne devrait ? Parlez-nous-en et nous y jetterons un œil.",
+        "title": "Vous voulez vendre plus avec votre boutique en ligne ?",
+        "body": "Nous la créons de zéro ou améliorons celle que vous avez, avec un prix écrit avant de commencer."
+      },
+      "marketing": {
+        "inline": "Vous voulez que plus de clients vous trouvent ? Parlez-nous de votre activité et nous vous dirons par où commencer.",
+        "title": "Vous voulez que vos clients vous trouvent ?",
+        "body": "Nous travaillons votre site, votre fiche Google, vos réseaux et vos publicités, et vous montrons ce qui a été fait avec votre budget."
+      }
+    }
   },
   "status": {
     "notFoundEyebrow": "Page introuvable",

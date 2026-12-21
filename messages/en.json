@@ -523,8 +523,6 @@
     "topics": "Topics:",
     "onlySpanish": "This article is in Spanish.",
     "ctaBadge": "Under contract and warranty",
-    "ctaTitle": "Want us to implement this under contract?",
-    "ctaBody": "Closed scope, written price and a warranty on what we deliver.",
     "whatsapp": "Chat on WhatsApp",
     "waMessage": "Hi PotenciApp — I read “{title}” and I want a proposal.",
     "keepExploring": "More articles",
@@ -591,11 +589,38 @@
       "stores": {
         "label": "Stores",
         "short": "Stores"
+      },
+      "marketing": {
+        "label": "Visibility",
+        "short": "Visibility"
       }
     },
     "emptyCatalogTitle": "No notes published yet",
     "emptyCatalogBody": "When we publish, they will show up here. Meanwhile, request a proposal.",
-    "storyEnabled": "false"
+    "storyEnabled": "false",
+    "related": "Keep reading",
+    "ctas": {
+      "software": {
+        "inline": "Weighing a quote or a project? Tell us about it and we'll say what we would do.",
+        "title": "Want us to implement this under contract?",
+        "body": "Closed scope, written price and a warranty on what we deliver."
+      },
+      "security": {
+        "inline": "Is this happening to you now, or do you want to prevent it? Write to us and we'll look at it together.",
+        "title": "Shall we review your business's security?",
+        "body": "We check access, accounts, payments and backups, and give you a written list of what to fix first."
+      },
+      "stores": {
+        "inline": "Is your store or your Mercado Libre account selling less than it should? Tell us and we'll take a look.",
+        "title": "Want to sell more with your online store?",
+        "body": "We build it from scratch or improve the one you have, with a written price before we start."
+      },
+      "marketing": {
+        "inline": "Want more customers to find you? Tell us about your business and we'll say where to start.",
+        "title": "Want your customers to find you?",
+        "body": "We work on your website, Google profile, social media and ads, and show you what was done with your budget."
+      }
+    }
   },
   "status": {
     "notFoundEyebrow": "Page not found",

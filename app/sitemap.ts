@@ -6,15 +6,28 @@ import { blogIndexUrl, blogPostUrl } from "@/lib/blog/urls"
 import { SERVICIOS, SERVICIOS_PATH, servicioPath } from "@/lib/servicios"
 import { ARGENTINA_PATH, ZONAS, zonaPath } from "@/lib/zonas"
 
-function publishedFileSlugs(): string[] {
+/** The date the canonical of the translated articles was fixed: all of them changed then. */
+const CANONICAL_FIX = "2026-12-21"
+
+/**
+ * Markdown articles with the languages they really exist in. A language
+ * without a translation shows the Spanish text with the Spanish canonical, so
+ * it must not be listed here.
+ */
+function publishedFilePosts(): { slug: string; lastModified: Date; locales: string[] }[] {
   const dir = path.join(process.cwd(), "content", "blog")
   if (!fs.existsSync(dir)) return []
-  const slugs = new Set<string>()
-  for (const file of fs.readdirSync(dir)) {
-    const match = file.match(/^([a-z0-9]+(?:-[a-z0-9]+)*)(?:\.(en|pt|fr))?\.md$/)
-    if (match) slugs.add(match[1])
-  }
-  return [...slugs]
+  const files = new Set(fs.readdirSync(dir))
+  return [...files].flatMap((file) => {
+    const slug = file.match(/^([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/)?.[1]
+    if (!slug) return []
+    const date = fs.readFileSync(path.join(dir, file), "utf8").match(/^date:\s*"?(\d{4}-\d{2}-\d{2})/m)?.[1]
+    return {
+      slug,
+      lastModified: new Date(date && date > CANONICAL_FIX ? date : CANONICAL_FIX),
+      locales: locales.filter((l) => l === defaultLocale || files.has(`${slug}.${l}.md`)),
+    }
+  })
 }
 
 /**
@@ -67,12 +80,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ])
 
-  const posts: MetadataRoute.Sitemap = publishedFileSlugs().flatMap((slug) =>
-    locales.map((locale) => ({
-      url: blogPostUrl(slug, locale),
-      lastModified,
+  const posts: MetadataRoute.Sitemap = publishedFilePosts().flatMap((post) =>
+    post.locales.map((locale) => ({
+      url: blogPostUrl(post.slug, locale),
+      lastModified: post.lastModified,
       changeFrequency: "yearly" as const,
       priority: 0.6,
+      alternates: {
+        languages: Object.fromEntries([
+          ...post.locales.map((l) => [l, blogPostUrl(post.slug, l)]),
+          ["x-default", blogPostUrl(post.slug, defaultLocale)],
+        ]),
+      },
     })),
   )
 
