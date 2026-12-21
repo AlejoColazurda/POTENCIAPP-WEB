@@ -197,7 +197,10 @@
         "castro": "Site de meubles sur mesure",
         "lachola": "Boutique de vêtements en ligne",
         "maxikiosco": "Commandes en ligne à toute heure",
-        "mistersandwich": "Menu et commandes en ligne"
+        "mistersandwich": "Menu et commandes en ligne",
+        "celitatua": "Site et devis en ligne pour une tatoueuse",
+        "entrecanes": "Site et réservations pour une école canine",
+        "smiles": "Site et rendez-vous pour un cabinet dentaire"
       }
     },
     "escrito": {
@@ -298,6 +301,16 @@
         "title": "Mister Sandwich",
         "category": "Restauration · Commande en ligne",
         "desc": "Sandwicherie avec menu en ligne, promos du jour, panier et commande par WhatsApp, avec horaires en direct."
+      },
+      "celitatua": {
+        "title": "Celi Tatúa",
+        "category": "Tatouage · Portfolio + devis en ligne",
+        "desc": "Site d'une tatoueuse de Baradero : réalisations par style, devis en ligne et agenda dans trois villes."
+      },
+      "smiles": {
+        "title": "Smiles del Sur",
+        "category": "Dentaire et esthétique · Rendez-vous en ligne",
+        "desc": "Centre dentaire et esthétique : services, rendez-vous en ligne et assistant virtuel pour les questions."
       },
       "jazcal": {
         "title": "Jazcal",

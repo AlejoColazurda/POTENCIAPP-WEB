@@ -88,6 +88,8 @@ ${zonaPages}
 - https://entrecanes.com.ar
 - https://losincreibles.com.ar
 - https://mistersandwich.com.ar
+- https://celitatua.com.ar
+- https://smilesdelsur.com
 
 ## Blog para comercios y pymes: contratar software, seguridad, tiendas online y visibilidad
 
