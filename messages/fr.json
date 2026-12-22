@@ -200,7 +200,10 @@
         "mistersandwich": "Menu et commandes en ligne",
         "celitatua": "Site et devis en ligne pour une tatoueuse",
         "entrecanes": "Site et réservations pour une école canine",
-        "smiles": "Site et rendez-vous pour un cabinet dentaire"
+        "smiles": "Site et rendez-vous pour un cabinet dentaire",
+        "kairo": "Site et réservations pour un barbier",
+        "hidradock": "Site pour une entreprise de terrassement",
+        "newbaby": "Boutique en ligne de vêtements enfants"
       }
     },
     "escrito": {
@@ -329,13 +332,18 @@
       },
       "hidradock": {
         "title": "Hidra Dock",
-        "category": "Terrassement",
-        "desc": "Excavation, nivellement et défrichage : site de services avec photos de chantier et contact direct."
+        "category": "Terrassement · Site d'entreprise",
+        "desc": "Terrassement, chemins ruraux et modules habitables : services, photos de chantier et demande de devis par WhatsApp."
       },
       "fussinato": {
         "title": "Muebles & Deco Fussinato",
         "category": "Showroom · Mobilier & déco",
         "desc": "Collections, ambiances réelles, inspiration et demandes directes par WhatsApp."
+      },
+      "kairo": {
+        "title": "Kairo Studio Barbería",
+        "category": "Barbier · Réservation en ligne",
+        "desc": "Barbier de Baradero : réservation en ligne par barbier et par service, club de fidélité à tampons et espace pour l'équipe."
       }
     },
     "ctaLine": "Vous voulez la même chose pour votre entreprise ?",

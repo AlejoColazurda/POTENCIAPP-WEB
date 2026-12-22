@@ -204,7 +204,10 @@
         "mistersandwich": "Menú y pedidos online",
         "celitatua": "Web y cotizador para tatuadora",
         "entrecanes": "Web y reservas para escuela canina",
-        "smiles": "Web y turnos para odontología"
+        "smiles": "Web y turnos para odontología",
+        "kairo": "Web y turnos para barbería",
+        "hidradock": "Web para movimiento de suelos",
+        "newbaby": "Tienda de ropa infantil"
       }
     },
     "escrito": {
@@ -333,13 +336,18 @@
       },
       "hidradock": {
         "title": "Hidra Dock",
-        "category": "Movimiento de suelos",
-        "desc": "Excavación, nivelación y limpieza de terrenos: web de servicios con fotos de obra y contacto directo."
+        "category": "Movimiento de suelos · Web corporativa",
+        "desc": "Movimiento de suelos, caminos rurales y módulos habitables: servicios, fotos de obra y pedido de presupuesto por WhatsApp."
       },
       "fussinato": {
         "title": "Muebles & Deco Fussinato",
         "category": "Showroom · Muebles y deco",
         "desc": "Colecciones, ambientes reales, inspiración y consultas directas por WhatsApp."
+      },
+      "kairo": {
+        "title": "Kairo Studio Barbería",
+        "category": "Barbería · Turnos online",
+        "desc": "Barbería de Baradero: turnos online por barbero y servicio, club de socios con sellos y panel para el equipo."
       }
     },
     "ctaLine": "¿Querés algo así para tu negocio?",

@@ -82,7 +82,7 @@ export const SERVICIOS: Servicio[] = [
       { title: "Empresas que venden a empresas", desc: "Que necesitan un sitio serio, con catálogo o cotizador, para pasar el filtro de un área de compras." },
       { title: "Negocios con una web vieja", desc: "Que tienen un sitio lento, desactualizado o que no pueden editar." },
     ],
-    projects: ["celitatua", "smiles", "entrecanes", "castro", "gisbert"],
+    projects: ["celitatua", "smiles", "entrecanes", "kairo", "hidradock", "castro", "gisbert"],
     faq: [
       {
         q: "¿Cuánto cuesta una página web?",
