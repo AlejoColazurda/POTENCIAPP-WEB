@@ -50,7 +50,7 @@ const DOCS: Record<LegalLang, Record<LegalDocKey, LegalDoc>> = {
   es: {
     privacidad: {
       title: "Política de privacidad",
-      updated: "Última actualización: 21 de diciembre de 2026",
+      updated: "Última actualización: 22 de diciembre de 2026",
       intro: `Esta política explica qué datos trata PotenciApp (${IDENTITY_ES}) cuando una empresa usa nuestra plataforma para gestionar WhatsApp, y cuando alguien visita potenciapp.com o nos contacta.`,
       blocks: [
         {
@@ -222,7 +222,7 @@ const DOCS: Record<LegalLang, Record<LegalDocKey, LegalDoc>> = {
   en: {
     privacidad: {
       title: "Privacy policy",
-      updated: "Last updated: December 21, 2026",
+      updated: "Last updated: December 22, 2026",
       intro: `This policy explains what data PotenciApp (${IDENTITY_EN}) processes when a business uses our platform to manage WhatsApp, and when someone visits potenciapp.com or contacts us.`,
       blocks: [
         {
