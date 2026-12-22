@@ -50,7 +50,7 @@ const DOCS: Record<LegalLang, Record<LegalDocKey, LegalDoc>> = {
   es: {
     privacidad: {
       title: "Política de privacidad",
-      updated: "Última actualización: 21 de diciembre de 2026",
+      updated: "Última actualización: 22 de diciembre de 2026",
       intro: `Esta política explica qué datos trata PotenciApp (${IDENTITY_ES}) cuando una empresa usa nuestra plataforma para gestionar WhatsApp, y cuando alguien visita potenciapp.com o nos contacta.`,
       blocks: [
         {
@@ -91,7 +91,6 @@ const DOCS: Record<LegalLang, Record<LegalDocKey, LegalDoc>> = {
             "• Vercel: alojamiento de la aplicación.",
             "• Anthropic: modelo de inteligencia artificial, solo cuando la empresa activa el asistente; recibe el contenido necesario para redactar la respuesta.",
             "• Groq: transcripción a texto de los mensajes de voz; recibe el audio.",
-            "• Google (Gemini): respaldo para transcribir los mensajes de voz; recibe el audio.",
             "Estos proveedores pueden alojar datos fuera de la Argentina, principalmente en Estados Unidos. También compartimos datos con autoridades cuando una ley o una orden judicial lo exige.",
           ],
         },
@@ -223,7 +222,7 @@ const DOCS: Record<LegalLang, Record<LegalDocKey, LegalDoc>> = {
   en: {
     privacidad: {
       title: "Privacy policy",
-      updated: "Last updated: December 21, 2026",
+      updated: "Last updated: December 22, 2026",
       intro: `This policy explains what data PotenciApp (${IDENTITY_EN}) processes when a business uses our platform to manage WhatsApp, and when someone visits potenciapp.com or contacts us.`,
       blocks: [
         {
@@ -264,7 +263,6 @@ const DOCS: Record<LegalLang, Record<LegalDocKey, LegalDoc>> = {
             "• Vercel: application hosting.",
             "• Anthropic: AI model, only when the business enables the assistant; it receives the content needed to draft the reply.",
             "• Groq: transcription of voice messages into text; it receives the audio.",
-            "• Google (Gemini): backup for transcribing voice messages; it receives the audio.",
             "These providers may store data outside Argentina, mainly in the United States. We also share data with authorities when a law or court order requires it.",
           ],
         },
