@@ -90,6 +90,8 @@ ${zonaPages}
 - https://mistersandwich.com.ar
 - https://celitatua.com.ar
 - https://smilesdelsur.com
+- https://www.barberiakairo.com.ar
+- https://www.hidradock.com.ar
 
 ## Blog para comercios y pymes: contratar software, seguridad, tiendas online y visibilidad
 

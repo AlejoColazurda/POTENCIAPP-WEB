@@ -200,7 +200,10 @@
         "mistersandwich": "Cardápio e pedidos online",
         "celitatua": "Site e orçamento online para tatuadora",
         "entrecanes": "Site e agendamento para escola canina",
-        "smiles": "Site e agendamento para clínica odontológica"
+        "smiles": "Site e agendamento para clínica odontológica",
+        "kairo": "Site e agendamento para barbearia",
+        "hidradock": "Site para empresa de terraplenagem",
+        "newbaby": "Loja online de roupa infantil"
       }
     },
     "escrito": {
@@ -329,13 +332,18 @@
       },
       "hidradock": {
         "title": "Hidra Dock",
-        "category": "Movimento de solos",
-        "desc": "Escavação, nivelamento e limpeza de terrenos: site de serviços com fotos de obra e contato direto."
+        "category": "Terraplenagem · Site corporativo",
+        "desc": "Terraplenagem, estradas rurais e módulos habitáveis: serviços, fotos de obra e pedido de orçamento pelo WhatsApp."
       },
       "fussinato": {
         "title": "Muebles & Deco Fussinato",
         "category": "Showroom · Móveis e decoração",
         "desc": "Coleções, ambientes reais, inspiração e consultas diretas por WhatsApp."
+      },
+      "kairo": {
+        "title": "Kairo Studio Barbería",
+        "category": "Barbearia · Agendamento online",
+        "desc": "Barbearia de Baradero: agendamento online por barbeiro e serviço, clube de fidelidade com selos e painel para a equipe."
       }
     },
     "ctaLine": "Quer algo assim para o seu negócio?",

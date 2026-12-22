@@ -200,7 +200,10 @@
         "mistersandwich": "Online menu and orders",
         "celitatua": "Website and quote tool for a tattoo artist",
         "entrecanes": "Website and booking for a dog school",
-        "smiles": "Website and appointments for a dental clinic"
+        "smiles": "Website and appointments for a dental clinic",
+        "kairo": "Website and booking for a barbershop",
+        "hidradock": "Website for an earthworks company",
+        "newbaby": "Online kidswear store"
       }
     },
     "escrito": {
@@ -329,13 +332,18 @@
       },
       "hidradock": {
         "title": "Hidra Dock",
-        "category": "Earthworks",
-        "desc": "Excavation, leveling and land clearing: services site with jobsite photos and direct contact."
+        "category": "Earthworks · Company website",
+        "desc": "Earthworks, rural roads and modular units: services, jobsite photos and quote requests over WhatsApp."
       },
       "fussinato": {
         "title": "Muebles & Deco Fussinato",
         "category": "Showroom · Furniture & decor",
         "desc": "Collections, real room setups, inspiration and direct WhatsApp inquiries."
+      },
+      "kairo": {
+        "title": "Kairo Studio Barbería",
+        "category": "Barbershop · Online booking",
+        "desc": "Barbershop in Baradero: online booking by barber and service, a loyalty club with stamps and a staff panel."
       }
     },
     "ctaLine": "Want something like this for your business?",

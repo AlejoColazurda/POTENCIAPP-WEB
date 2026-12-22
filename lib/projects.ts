@@ -4,8 +4,8 @@ const DEMOS_INDEX = "https://demo.potenciapp.com"
 export type ProjectKey =
   | "maxikiosco" | "lachola" | "newbaby" | "gisbert"
   | "castro" | "entrecanes" | "losincreibles" | "mistersandwich"
-  | "celitatua" | "smiles"
-  | "jazcal" | "sportivo" | "lmt" | "hidradock" | "fussinato"
+  | "celitatua" | "smiles" | "kairo" | "hidradock"
+  | "jazcal" | "sportivo" | "lmt" | "fussinato"
 
 export type Project = {
   key: ProjectKey
@@ -42,7 +42,7 @@ export const PROJECTS: Project[] = [
   {
     key: "newbaby",
     url: "https://www.newbaby.com.ar",
-    image: "/demos/newbaby.webp",
+    image: "/demos/newbaby-2.webp",
     live: true,
     handle: "newbaby.com.ar",
     tags: ["E-commerce", "Mercado Pago", "Stock API"],
@@ -104,6 +104,22 @@ export const PROJECTS: Project[] = [
     tags: ["Turnos", "Asistente IA", "WhatsApp API"],
   },
   {
+    key: "kairo",
+    url: "https://www.barberiakairo.com.ar",
+    image: "/demos/kairo.webp",
+    live: true,
+    handle: "barberiakairo.com.ar",
+    tags: ["Turnos", "Club de socios", "Panel"],
+  },
+  {
+    key: "hidradock",
+    url: "https://www.hidradock.com.ar",
+    image: "/demos/hidradock-web.webp",
+    live: true,
+    handle: "hidradock.com.ar",
+    tags: ["Corporativa", "Gallery", "WhatsApp API"],
+  },
+  {
     key: "jazcal",
     url: `${DEMOS_INDEX}/web/jazcal-software/`,
     image: "/demos/jazcal.webp",
@@ -123,13 +139,6 @@ export const PROJECTS: Project[] = [
     image: "/demos/lmt.webp",
     handle: "DEMO",
     tags: ["Landing", "SEO", "WhatsApp API"],
-  },
-  {
-    key: "hidradock",
-    url: `${DEMOS_INDEX}/web/hidradock/`,
-    image: "/demos/hidradock.webp",
-    handle: "DEMO",
-    tags: ["Landing", "Gallery", "WhatsApp API"],
   },
   {
     key: "fussinato",

@@ -236,6 +236,7 @@ export async function PromiseSlide() {
 const FEATURED: ProjectKey[] = [
   "gisbert", "losincreibles", "lachola",
   "celitatua", "entrecanes", "smiles",
+  "kairo", "hidradock", "newbaby",
   "castro", "maxikiosco", "mistersandwich",
 ]
 
