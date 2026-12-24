@@ -10,16 +10,19 @@ author: Equipo PotenciApp
 
 **La respuesta corta:** a cinco días de Navidad, una de las cadenas de supermercados más grandes del país avisó que dejaba de vender por internet para proteger sus sistemas. Si le pasa a Coto, le puede pasar a cualquiera. La diferencia está en qué tenés preparado para ese día: un respaldo, un plan para seguir vendiendo y un mensaje para tus clientes.
 
+**Actualización del 23 de diciembre a la noche:** la web de Coto muestra productos y ya no vimos el aviso de suspensión. No probamos una compra ni encontramos un anuncio oficial de que haya vuelto a vender.
+
 ## Qué se sabe hasta ahora
 
 - **La tienda dejó de funcionar durante el fin de semana del 19 y 20 de diciembre.** El domingo a la noche, la empresa avisó en su web y en X que suspendía las compras online, según [La Nación](https://www.lanacion.com.ar/tecnologia/coto-suspende-sus-ventas-online-por-un-posible-ataque-informatico-nid21122026/).
 - **Coto habló de "actividades inusuales"** que podían afectar su seguridad informática. En ese aviso no usó la palabra ataque: así lo llamaron los medios.
 - **Las sucursales siguieron vendiendo** con normalidad, según la empresa.
-- **Otra cadena también tuvo problemas.** [Infobae](https://www.infobae.com/economia/2026/12/21/ciberataques-a-dos-importantes-cadenas-de-supermercados-dias-antes-de-navidad-webs-caidas-computadoras-afectadas-y-suspension-de-ventas/) contó, citando fuentes del sector, que alguien entró en una computadora de un frigorífico de La Anónima, sin impacto conocido en los locales.
+- **Los pedidos ya hechos se entregan según lo previsto,** informó Coto. Para consultas habilitó un teléfono, que publicó [Bloomberg Línea](https://www.bloomberglinea.com/latinoamerica/argentina/coto-digital-sigue-sin-funcionar-por-incidente-de-seguridad-que-pasa-con-los-pedidos-y-como-reclamar-si-no-llegan/).
+- **La Anónima también tuvo un incidente.** La empresa le confirmó a [La Nación](https://www.lanacion.com.ar/tecnologia/que-se-sabe-de-los-supuestos-ciberataques-a-los-supermercados-coto-y-la-anonima-en-la-argentina-nid22122026/) un intento de ataque a algunas de sus computadoras, detectado el viernes 18. Dijo que aisló los equipos y que no afectó a los locales ni a su tienda online. No se sabe que los dos casos estén relacionados.
 
 ## Qué no se sabe
 
-Al 21 de diciembre, cuando se publicaron esas notas, Coto no había dicho si hubo datos de clientes comprometidos, qué pasó exactamente ni cuándo volvía la tienda. Si ves una cadena de WhatsApp que asegura que "robaron todas las tarjetas", nadie lo confirmó.
+En las notas publicadas hasta el 22 de diciembre, Coto no había dicho si hubo datos de clientes comprometidos ni qué pasó exactamente. Tampoco había dado una fecha para volver a vender. Si ves una cadena de WhatsApp que asegura que "robaron todas las tarjetas", nadie lo confirmó.
 
 ## Lo que Coto hizo bien
 
@@ -67,7 +70,7 @@ La empresa informó actividades inusuales y suspendió las compras online por pr
 
 ### Compré en Coto Digital, ¿qué hago?
 
-Seguí los canales oficiales de la empresa para saber de tu pedido. Por precaución, revisá los movimientos de tu tarjeta, cambiá la contraseña si la usás en otros sitios y desconfiá de quien te escriba diciendo que es de Coto.
+Coto informó que los pedidos ya hechos se entregan según lo previsto. Si el tuyo no llega, consultá por sus canales oficiales. Por precaución, revisá los movimientos de tu tarjeta, cambiá la contraseña si la usás en otros sitios y desconfiá de quien te escriba diciendo que es de Coto.
 
 ### ¿Tiendanube o Shopify me protegen de esto?
 

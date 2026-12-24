@@ -5,16 +5,19 @@ description: Coto, une chaîne de supermarchés argentine, a suspendu ses ventes
 
 **La réponse courte :** à cinq jours de Noël, l'une des plus grandes chaînes de supermarchés d'Argentine a annoncé qu'elle cessait de vendre sur internet pour protéger ses systèmes. Si cela arrive à Coto, cela peut arriver à n'importe qui. La différence tient à ce que vous avez préparé pour ce jour-là : une sauvegarde, un plan pour continuer à vendre et un message pour vos clients.
 
+**Mise à jour du 23 décembre au soir :** le site de Coto affiche des produits et nous n'y avons plus vu l'avis de suspension. Nous n'avons pas testé d'achat et nous n'avons trouvé aucune annonce officielle de reprise des ventes.
+
 ## Ce que l'on sait pour l'instant
 
 - **La boutique a cessé de fonctionner pendant le week-end des 19 et 20 décembre.** Le dimanche soir, l'entreprise a annoncé sur son site et sur X qu'elle suspendait les achats en ligne, selon [La Nación](https://www.lanacion.com.ar/tecnologia/coto-suspende-sus-ventas-online-por-un-posible-ataque-informatico-nid21122026/).
 - **Coto a parlé d'« activités inhabituelles »** susceptibles d'affecter sa sécurité informatique. Dans ce communiqué, elle n'a pas employé le mot attaque : ce sont les médias qui l'ont appelée ainsi.
 - **Les magasins ont continué à vendre** normalement, selon l'entreprise.
-- **Une autre chaîne a aussi eu des problèmes.** [Infobae](https://www.infobae.com/economia/2026/12/21/ciberataques-a-dos-importantes-cadenas-de-supermercados-dias-antes-de-navidad-webs-caidas-computadoras-afectadas-y-suspension-de-ventas/) a rapporté, en citant des sources du secteur, que quelqu'un s'était introduit dans un ordinateur d'une usine de viande de La Anónima (une autre chaîne de supermarchés argentine), sans impact connu sur les magasins.
+- **Les commandes déjà passées seront livrées comme prévu,** a indiqué Coto. Pour les questions, elle a ouvert une ligne téléphonique, publiée par [Bloomberg Línea](https://www.bloomberglinea.com/latinoamerica/argentina/coto-digital-sigue-sin-funcionar-por-incidente-de-seguridad-que-pasa-con-los-pedidos-y-como-reclamar-si-no-llegan/).
+- **La Anónima, une autre chaîne de supermarchés argentine, a aussi eu un incident.** L'entreprise a confirmé à [La Nación](https://www.lanacion.com.ar/tecnologia/que-se-sabe-de-los-supuestos-ciberataques-a-los-supermercados-coto-y-la-anonima-en-la-argentina-nid22122026/) une tentative d'attaque contre certains de ses ordinateurs, détectée le vendredi 18. Elle dit avoir isolé les équipements, sans conséquence pour ses magasins ni pour sa boutique en ligne. Aucun lien entre les deux affaires n'est connu.
 
 ## Ce que l'on ne sait pas
 
-Au 21 décembre, date de publication de ces articles, Coto n'avait pas dit si des données de clients avaient été compromises, ni ce qui s'était passé exactement, ni quand la boutique reviendrait. Si vous voyez passer une chaîne WhatsApp qui assure que « toutes les cartes ont été volées », personne ne l'a confirmé.
+Dans les articles publiés jusqu'au 22 décembre, Coto n'avait pas dit si des données de clients avaient été compromises, ni ce qui s'était passé exactement. Elle n'avait pas non plus donné de date de reprise des ventes. Si vous voyez passer une chaîne WhatsApp qui assure que « toutes les cartes ont été volées », personne ne l'a confirmé.
 
 ## Ce que Coto a bien fait
 
@@ -62,7 +65,7 @@ L'entreprise a signalé des activités inhabituelles et a suspendu les achats en
 
 ### J'ai acheté sur Coto Digital, que dois-je faire ?
 
-Suivez les canaux officiels de l'entreprise pour savoir où en est votre commande. Par précaution, vérifiez les opérations de votre carte, changez votre mot de passe si vous l'utilisez sur d'autres sites et méfiez-vous de quiconque vous écrit en disant être de Coto.
+Coto a indiqué que les commandes déjà passées seraient livrées comme prévu. Si la vôtre n'arrive pas, renseignez-vous auprès de ses canaux officiels. Par précaution, vérifiez les opérations de votre carte, changez votre mot de passe si vous l'utilisez sur d'autres sites et méfiez-vous de quiconque vous écrit en disant être de Coto.
 
 ### Tiendanube ou Shopify me protègent-ils de cela ?
 
