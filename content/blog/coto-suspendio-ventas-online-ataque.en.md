@@ -5,16 +5,19 @@ description: Coto, an Argentine supermarket chain, suspended online shopping day
 
 **The short answer:** five days before Christmas, one of the largest supermarket chains in Argentina announced that it would stop selling online to protect its systems. If it can happen to Coto, it can happen to anyone. The difference is what you have ready for that day: a backup, a plan to keep selling and a message for your customers.
 
+**Update, night of December 23:** Coto's website is showing products and we no longer saw the suspension notice. We didn't test a purchase, and we found no official announcement that it's selling again.
+
 ## What's known so far
 
 - **The online store stopped working over the weekend of December 19 and 20.** On Sunday night, the company announced on its website and on X that it was suspending online purchases, according to [La Nación](https://www.lanacion.com.ar/tecnologia/coto-suspende-sus-ventas-online-por-un-posible-ataque-informatico-nid21122026/).
 - **Coto spoke of "unusual activity"** that could affect its IT security. It didn't use the word attack in that notice: that's what the media called it.
 - **The physical stores kept selling** as normal, according to the company.
-- **Another chain also had problems.** [Infobae](https://www.infobae.com/economia/2026/12/21/ciberataques-a-dos-importantes-cadenas-de-supermercados-dias-antes-de-navidad-webs-caidas-computadoras-afectadas-y-suspension-de-ventas/) reported, citing industry sources, that someone got into a computer at a meatpacking plant belonging to La Anónima, another Argentine supermarket chain, with no known impact on its stores.
+- **Orders already placed will be delivered as planned,** Coto said. It set up a phone line for questions, published by [Bloomberg Línea](https://www.bloomberglinea.com/latinoamerica/argentina/coto-digital-sigue-sin-funcionar-por-incidente-de-seguridad-que-pasa-con-los-pedidos-y-como-reclamar-si-no-llegan/).
+- **La Anónima, another Argentine supermarket chain, also had an incident.** The company confirmed to [La Nación](https://www.lanacion.com.ar/tecnologia/que-se-sabe-de-los-supuestos-ciberataques-a-los-supermercados-coto-y-la-anonima-en-la-argentina-nid22122026/) an attempted attack on some of its computers, detected on Friday, December 18. It said it isolated the equipment and that neither its stores nor its online store were affected. There's no known link between the two cases.
 
 ## What isn't known
 
-As of December 21, when those articles were published, Coto hadn't said whether any customer data was compromised, what exactly happened or when the online store would be back. If you see a WhatsApp chain message claiming that "they stole all the cards," nobody has confirmed it.
+In the articles published through December 22, Coto hadn't said whether any customer data was compromised or what exactly happened. It hadn't given a date for selling online again either. If you see a WhatsApp chain message claiming that "they stole all the cards," nobody has confirmed it.
 
 ## What Coto did right
 
@@ -62,7 +65,7 @@ The company reported unusual activity and suspended online purchases as a precau
 
 ### I bought something on Coto Digital, Coto's online store. What do I do?
 
-Follow the company's official channels for news about your order. As a precaution, check your card transactions, change your password if you use it on other sites and be wary of anyone who writes to you saying they're from Coto.
+Coto said that orders already placed will be delivered as planned. If yours doesn't arrive, ask through its official channels. As a precaution, check your card transactions, change your password if you use it on other sites and be wary of anyone who writes to you saying they're from Coto.
 
 ### Do Tiendanube or Shopify protect me from this?
 
