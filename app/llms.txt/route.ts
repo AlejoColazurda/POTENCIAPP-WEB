@@ -2,6 +2,7 @@ import { getAllPosts } from "@/lib/blog/service"
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site"
 import { BARADERO_PATH, COMPANY, TRUST_PATH } from "@/lib/company"
 import { SERVICIOS, servicioPath } from "@/lib/servicios"
+import { RECURSOS, RECURSOS_PATH, recursoPath } from "@/lib/recursos"
 import { ARGENTINA_PATH, ZONAS, zonaPath } from "@/lib/zonas"
 
 export const revalidate = 3600
@@ -32,6 +33,10 @@ export async function GET() {
     ...ZONAS.map((z) => `- [${z.name}](${SITE_URL}${zonaPath(z.slug)}): ${z.angle}`),
     `- [Todo el país](${SITE_URL}${ARGENTINA_PATH}): trabajo a distancia con negocios de cualquier provincia.`,
   ].join("\n")
+
+  const recursos = RECURSOS.map(
+    (r) => `- [${r.name}](${SITE_URL}${recursoPath(r.slug)}): ${r.summary} Gratis, sin registro.`,
+  ).join("\n")
 
   const body = `# PotenciApp
 
@@ -92,6 +97,10 @@ ${zonaPages}
 - https://smilesdelsur.com
 - https://www.barberiakairo.com.ar
 - https://www.hidradock.com.ar
+
+## Recursos gratis para comercios (${SITE_URL}${RECURSOS_PATH})
+
+${recursos}
 
 ## Blog para comercios y pymes: contratar software, seguridad, tiendas online y visibilidad
 

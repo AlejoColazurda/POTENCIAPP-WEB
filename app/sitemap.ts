@@ -4,6 +4,7 @@ import type { MetadataRoute } from "next"
 import { SITE_URL } from "@/lib/site"
 import { blogIndexUrl, blogPostUrl } from "@/lib/blog/urls"
 import { SERVICIOS, SERVICIOS_PATH, servicioPath } from "@/lib/servicios"
+import { RECURSOS, RECURSOS_PATH, recursoPath } from "@/lib/recursos"
 import { ARGENTINA_PATH, ZONAS, zonaPath } from "@/lib/zonas"
 
 /** The date the canonical of the translated articles was fixed: all of them changed then. */
@@ -101,6 +102,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}${SERVICIOS_PATH}`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     ...SERVICIOS.map((s) => ({
       url: `${SITE_URL}${servicioPath(s.slug)}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    { url: `${SITE_URL}${RECURSOS_PATH}`, lastModified, changeFrequency: "weekly", priority: 0.8 },
+    ...RECURSOS.map((r) => ({
+      url: `${SITE_URL}${recursoPath(r.slug)}`,
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,

@@ -36,12 +36,12 @@ async function refreshAdminSession(request: NextRequest) {
 // browse the site in another language (NEXT_LOCALE cookie) end up here.
 const LOCALIZED_ADMIN = new RegExp(`^/(?:${routing.locales.join("|")})(/admin(?:/.*)?)$`)
 
-// Spanish-only pages (national hub, services, towns). They must not follow
+// Spanish-only pages (national hub, services, towns, free resources). They must not follow
 // the visitor's language cookie or Accept-Language: /en/argentina does not
 // exist, so a redirect there would be a 404.
-const ES_ONLY = /^\/(?:argentina|servicios|zonas)(?:\/.*)?$/
+const ES_ONLY = /^\/(?:argentina|recursos|servicios|zonas)(?:\/.*)?$/
 const LOCALIZED_ES_ONLY = new RegExp(
-  `^/(?:${routing.locales.join("|")})(/(?:argentina|servicios|zonas)(?:/.*)?)$`,
+  `^/(?:${routing.locales.join("|")})(/(?:argentina|recursos|servicios|zonas)(?:/.*)?)$`,
 )
 
 export default function middleware(request: NextRequest) {
