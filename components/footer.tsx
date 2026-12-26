@@ -60,6 +60,7 @@ export function Footer() {
     {
       title: t("recursos"),
       links: [
+        ...(locale === "es" ? [{ label: "Recursos gratis", href: "/recursos" }] : []),
         { label: t("terms"), href: "/legal#terminos" },
         { label: t("privacy"), href: "/legal#privacidad" },
         { label: t("dataDeletion"), href: "/eliminacion-de-datos" },

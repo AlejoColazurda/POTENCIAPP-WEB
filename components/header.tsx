@@ -84,6 +84,8 @@ export function Header() {
         spy: ["garantia", "proceso", "faq"],
         paths: ["/antes-de-contratarnos", "/baradero", "/argentina", "/zonas"],
       },
+      // Free resources exist in Spanish only.
+      ...(locale === "es" ? [{ label: "Recursos", href: "/recursos" }] : []),
       ...PAGE_ITEMS.filter((item) => NAV_PAGE_LINKS[item.key]).map((item) => ({
         label: t(item.key),
         href: item.href,

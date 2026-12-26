@@ -49,7 +49,7 @@ Querés saber qué producto se vende más, qué cliente te debe hace más de 60 
 Antes de pagar un desarrollo, hay pasos intermedios que resuelven mucho por poca plata:
 
 - **Pasar a Google Sheets**, si todavía usás Excel en una sola computadora: todos trabajan sobre el mismo archivo, hay historial de versiones y podés compartir solo lectura.
-- **Ordenar la planilla**: una pestaña por cosa, validaciones para que no se carguen datos mal, celdas protegidas.
+- **Ordenar la planilla**: una pestaña por cosa, validaciones para que no se carguen datos mal, celdas protegidas. Si querés arrancar con una ya armada, descargá gratis nuestra [planilla de control de stock](/recursos/control-de-stock-excel).
 - **Formularios** para cargar pedidos o movimientos, en vez de escribir directo en la planilla.
 
 ## Si te pasan tres o más, mirá un sistema ya hecho
