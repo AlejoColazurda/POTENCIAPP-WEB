@@ -10,12 +10,13 @@
     "companyLabel": "Empresa",
     "allServices": "Ver todos os serviços",
     "unsure": "Não sabe por onde começar?",
-    "featuredLabel": "Projeto no ar",
+    "featuredLabel": "Projeto em destaque",
+    "featuredDesc": "Site e cotador para uma fábrica",
     "promise": "Contrato, preço fechado e fatura. Tudo por escrito.",
     "promiseCta": "O que exigir antes de contratar",
     "groups": {
       "desarrollo": "Desenvolvimento",
-      "ventas": "Vendas e redes",
+      "ventas": "Marketing e vendas",
       "tecnologia": "Tecnologia e segurança",
       "trabajo": "Como trabalhamos",
       "donde": "Onde estamos",
@@ -24,27 +25,27 @@
     "services": {
       "sitios": {
         "title": "Sites",
-        "desc": "Que trazem clientes"
+        "desc": "Para que encontrem você e entrem em contato"
       },
       "ecommerce": {
         "title": "Lojas online",
-        "desc": "Sob medida ou na sua plataforma"
+        "desc": "Sob medida ou na Shopify e outras"
       },
       "apps": {
         "title": "Apps móveis",
-        "desc": "iOS e Android, publicados"
+        "desc": "Para iPhone e Android"
       },
       "sistemas": {
         "title": "Sistemas sob medida",
-        "desc": "Vendas, estoque e gestão"
+        "desc": "Vendas, estoque e gestão em um só lugar"
       },
       "redes": {
-        "title": "Community manager",
-        "desc": "Suas redes, com preço fixo"
+        "title": "Redes sociais",
+        "desc": "Community manager com preço fixo"
       },
       "marketing": {
-        "title": "Meta Ads e Google Ads",
-        "desc": "Anúncios com relatórios claros"
+        "title": "Publicidade online",
+        "desc": "Meta Ads e Google Ads"
       },
       "mercadolibre": {
         "title": "Mercado Livre",
@@ -59,38 +60,38 @@
         "desc": "Auditorias, acessos e backups"
       },
       "infraestructura": {
-        "title": "Infraestrutura e cloud",
-        "desc": "Servidores, AWS e Docker"
+        "title": "Servidores e nuvem",
+        "desc": "Instalação, monitoramento e manutenção"
       },
       "consultoria": {
-        "title": "Arquitetura e consultoria",
-        "desc": "O que construir e como"
+        "title": "Consultoria técnica",
+        "desc": "O que construir e o que vale comprar"
       }
     },
     "company": {
       "proceso": {
-        "title": "Processo",
-        "desc": "As etapas de cada projeto"
+        "title": "Como é um projeto",
+        "desc": "Da primeira conversa à entrega"
       },
       "garantia": {
-        "title": "Garantia",
-        "desc": "O que vai no contrato"
+        "title": "Contrato e garantia",
+        "desc": "Preço fechado e 2 anos de garantia"
       },
       "confianza": {
         "title": "Antes de nos contratar",
-        "desc": "O que pedir e verificar"
+        "desc": "O que pedir e como verificar"
       },
       "faq": {
         "title": "Perguntas frequentes",
-        "desc": "Preços, contrato e garantia"
+        "desc": "Preços, fatura e forma de trabalho"
       },
       "baradero": {
-        "title": "Baradero",
-        "desc": "Nosso escritório na Argentina"
+        "title": "Escritório em Baradero",
+        "desc": "Anchorena 1294, Argentina"
       },
       "whatsapp": {
         "title": "WhatsApp",
-        "desc": "Fale direto conosco"
+        "desc": "+54 9 3329 613035"
       },
       "reunion": {
         "title": "Agendar uma reunião",
@@ -107,7 +108,7 @@
     "proceso": "Processo",
     "faq": "FAQ",
     "ctaShort": "Vamos conversar",
-    "ctaLong": "Pedir proposta",
+    "ctaLong": "Marcar reunião",
     "menu": "Menu",
     "close": "Fechar",
     "garantia": "Garantia",

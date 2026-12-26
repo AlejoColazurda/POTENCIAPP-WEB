@@ -8,7 +8,8 @@ import { Link, usePathname } from "@/i18n/navigation"
 import { routing } from "@/i18n/routing"
 import { BARADERO_PATH, TRUST_PATH } from "@/lib/company"
 import { SERVICE_PATHS, serviceRowId, type ServiceKey } from "@/lib/service-links"
-import { BOOKING_URL, CONTACT_EMAIL, WA_PHONE } from "@/lib/site"
+import { FEATURED_PROJECT } from "@/lib/projects"
+import { BOOKING_URL, CONTACT_EMAIL, whatsAppUrl } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 export type PanelId = "servicios" | "empresa"
@@ -32,6 +33,7 @@ export function homeSectionHref(pathname: string, locale: string, id: string) {
 /** Content of both panels, shared by the desktop panels and the mobile accordion. */
 function useMenuGroups(): Record<PanelId, MenuGroup[]> {
   const t = useTranslations("megaMenu")
+  const tContact = useTranslations("contact")
   const locale = useLocale()
   const pathname = usePathname()
   const section = (id: string) => homeSectionHref(pathname, locale, id)
@@ -79,7 +81,7 @@ function useMenuGroups(): Record<PanelId, MenuGroup[]> {
         key: "contacto",
         title: t("groups.contacto"),
         links: [
-          company("whatsapp", `https://wa.me/${WA_PHONE}`),
+          company("whatsapp", whatsAppUrl(tContact("waGreeting"))),
           company("reunion", BOOKING_URL),
           { key: "email", title: t("company.email.title"), desc: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
         ],
@@ -140,11 +142,11 @@ export function MegaPanelContent({ id, onNavigate }: { id: PanelId; onNavigate: 
 
   return (
     <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-      <div className="grid grid-cols-12 gap-x-8 py-10">
-        <div className="col-span-9 grid grid-cols-3 gap-x-6">
+      <div className="grid grid-cols-12 gap-x-10 py-10">
+        <div className="col-span-9 grid grid-cols-3 gap-x-8">
           {groups.map((group) => (
             <div key={group.key}>
-              <p className="ed-label border-b border-gray-800 pb-3 text-gray-400">{group.title}</p>
+              <p className="ed-label border-b border-gray-700 pb-3 text-gray-400">{group.title}</p>
               <ul className="mt-3 -mx-3">
                 {group.links.map((link) => (
                   <li key={link.key}>
@@ -152,25 +154,20 @@ export function MegaPanelContent({ id, onNavigate }: { id: PanelId; onNavigate: 
                       href={link.href}
                       onClick={onNavigate}
                       className={cn(
-                        "group/link block rounded-lg px-3 py-2.5 transition-colors hover:bg-gray-900",
+                        "group/link block px-3 py-2.5 transition-colors hover:bg-gray-800",
                         focusRing,
                       )}
                     >
                       <span
                         className={cn(
-                          "flex items-center gap-1.5 text-[15px] font-semibold transition-colors group-hover/link:text-brand-green",
+                          "block text-base font-semibold",
                           pathname === link.href ? "text-brand-green" : "text-gray-100",
                         )}
                       >
                         {link.title}
-                        <ArrowRight
-                          aria-hidden
-                          className="h-3.5 w-3.5 shrink-0 -translate-x-1 opacity-0 transition-all group-hover/link:translate-x-0 group-hover/link:opacity-100"
-                          strokeWidth={2.5}
-                        />
                       </span>
                       {link.desc && (
-                        <span className="mt-0.5 block text-[13px] leading-[1.4] text-gray-400">{link.desc}</span>
+                        <span className="mt-0.5 block text-sm leading-[1.4] text-gray-300">{link.desc}</span>
                       )}
                     </MenuAnchor>
                   </li>
@@ -183,35 +180,35 @@ export function MegaPanelContent({ id, onNavigate }: { id: PanelId; onNavigate: 
         <div className="col-span-3">
           {id === "servicios" ? (
             <a
-              href="https://maxikiosco247.com.ar"
+              href={FEATURED_PROJECT.url}
               target="_blank"
               rel="noopener noreferrer"
               onClick={onNavigate}
               className={cn(
-                "group/card block overflow-hidden rounded-xl border border-gray-800 bg-gray-900 transition-colors hover:border-gray-600",
+                "group/card block border border-gray-700 transition-colors hover:border-gray-400",
                 focusRing,
               )}
             >
               <span className="relative block aspect-[16/10] overflow-hidden">
                 <Image
-                  src="/demos/maxikiosco.webp"
+                  src={FEATURED_PROJECT.image}
                   alt=""
                   fill
                   sizes="300px"
-                  className="object-cover object-top transition-transform duration-500 group-hover/card:scale-[1.04]"
+                  className="object-cover object-top"
                 />
               </span>
               <span className="block p-4">
-                <span className="ed-label text-brand-green">{t("featuredLabel")}</span>
-                <span className="mt-1 flex items-center justify-between gap-2 text-[15px] font-semibold text-gray-100">
-                  {tPortfolio("items.maxikiosco.title")}
+                <span className="ed-label text-gray-400">{t("featuredLabel")}</span>
+                <span className="mt-1 flex items-center justify-between gap-2 text-base font-semibold text-gray-100">
+                  {tPortfolio(`items.${FEATURED_PROJECT.key}.title`)}
                   <ArrowUpRight
                     aria-hidden
                     className="h-4 w-4 shrink-0 text-gray-400 group-hover/card:text-brand-green"
                   />
                 </span>
-                <span className="mt-1 block text-[13px] leading-[1.4] text-gray-400">
-                  {tPortfolio("items.maxikiosco.category")}
+                <span className="mt-0.5 block text-sm leading-[1.4] text-gray-300">
+                  {t("featuredDesc")}
                 </span>
               </span>
             </a>
@@ -220,7 +217,7 @@ export function MegaPanelContent({ id, onNavigate }: { id: PanelId; onNavigate: 
               href={TRUST_PATH}
               onClick={onNavigate}
               className={cn(
-                "group/card flex h-full flex-col justify-between gap-8 rounded-xl border border-gray-800 bg-gray-900 p-5 transition-colors hover:border-gray-600",
+                "group/card flex h-full flex-col justify-between gap-8 border border-gray-700 p-6 transition-colors hover:border-gray-400",
                 focusRing,
               )}
             >
@@ -240,7 +237,7 @@ export function MegaPanelContent({ id, onNavigate }: { id: PanelId; onNavigate: 
       </div>
 
       {id === "servicios" && (
-        <div className="flex items-center justify-between gap-6 border-t border-gray-800 py-5 text-[14px]">
+        <div className="flex items-center justify-between gap-6 border-t border-gray-700 py-5 text-[15px]">
           <MenuAnchor
             href={allServices}
             onClick={onNavigate}
@@ -252,7 +249,7 @@ export function MegaPanelContent({ id, onNavigate }: { id: PanelId; onNavigate: 
             {t("allServices")}
             <ArrowRight aria-hidden className="h-4 w-4 transition-transform group-hover/all:translate-x-1" />
           </MenuAnchor>
-          <p className="text-gray-400">
+          <p className="text-gray-300">
             {t("unsure")}{" "}
             <a
               href={BOOKING_URL}
@@ -297,7 +294,7 @@ export function MobileMenuGroup({
         aria-controls={panelId}
         onClick={() => setOpen((v) => !v)}
         className={cn(
-          "flex min-h-12 w-full items-center justify-between py-3 text-left text-base font-medium text-gray-100",
+          "flex min-h-14 w-full items-center justify-between py-3 text-left text-[17px] font-semibold text-gray-100",
           focusRing,
         )}
       >
@@ -315,7 +312,7 @@ export function MobileMenuGroup({
                     href={link.href}
                     onClick={onNavigate}
                     className={cn(
-                      "flex min-h-11 items-center text-[15px] text-gray-300 hover:text-brand-green",
+                      "flex min-h-11 items-center text-base text-gray-100 hover:text-brand-green",
                       focusRing,
                     )}
                   >

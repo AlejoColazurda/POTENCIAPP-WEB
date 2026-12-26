@@ -127,7 +127,7 @@ export const SERVICIOS: Servicio[] = [
       { title: "Marcas de indumentaria, deco y regionales", desc: "Que necesitan buenas fotos, talles y variantes, y envíos a todo el país." },
       { title: "Negocios con local físico", desc: "Que quieren vender también fuera del horario del local." },
     ],
-    projects: ["maxikiosco", "lachola", "newbaby", "mistersandwich"],
+    projects: ["lachola", "newbaby", "mistersandwich", "maxikiosco"],
     faq: [
       {
         q: "¿Me conviene una tienda a medida o Tiendanube?",
@@ -139,7 +139,7 @@ export const SERVICIOS: Servicio[] = [
       },
       {
         q: "¿Puedo ver tiendas que hayan hecho?",
-        a: "Sí. Maxikiosco 24/7, La Chola, New Baby y Mister Sandwich están en vivo y vendiendo. Podés abrirlas y comprar como cualquier cliente.",
+        a: "Sí. La Chola, New Baby y Mister Sandwich están en vivo y vendiendo. Podés abrirlas y comprar como cualquier cliente.",
       },
       {
         q: "¿También pueden publicar mis productos en Mercado Libre?",
@@ -213,7 +213,7 @@ export const SERVICIOS: Servicio[] = [
       { title: "Empresas con personal en la calle", desc: "Que cargan datos, fotos y firmas sin papel." },
       { title: "Emprendedores con una idea de producto", desc: "Que necesitan una primera versión funcionando para validar." },
     ],
-    projects: ["maxikiosco", "losincreibles"],
+    projects: ["losincreibles", "maxikiosco"],
     faq: [
       {
         q: "¿La app queda a mi nombre en las tiendas?",

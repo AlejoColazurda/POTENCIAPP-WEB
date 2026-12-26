@@ -10,12 +10,13 @@
     "companyLabel": "Company",
     "allServices": "See all services",
     "unsure": "Not sure where to start?",
-    "featuredLabel": "Live project",
+    "featuredLabel": "Featured project",
+    "featuredDesc": "Website and quote builder for a factory",
     "promise": "Contract, fixed price and invoice. All in writing.",
     "promiseCta": "What to ask us before hiring",
     "groups": {
       "desarrollo": "Development",
-      "ventas": "Sales and social",
+      "ventas": "Marketing and sales",
       "tecnologia": "Technology and security",
       "trabajo": "How we work",
       "donde": "Where we are",
@@ -24,27 +25,27 @@
     "services": {
       "sitios": {
         "title": "Websites",
-        "desc": "That bring you customers"
+        "desc": "So customers find you and get in touch"
       },
       "ecommerce": {
         "title": "Online stores",
-        "desc": "Custom or on your platform"
+        "desc": "Custom, or on Shopify and others"
       },
       "apps": {
         "title": "Mobile apps",
-        "desc": "iOS and Android, published"
+        "desc": "For iPhone and Android"
       },
       "sistemas": {
         "title": "Custom systems",
-        "desc": "Sales, stock and operations"
+        "desc": "Sales, stock and operations in one place"
       },
       "redes": {
-        "title": "Community management",
-        "desc": "Your social media, fixed price"
+        "title": "Social media",
+        "desc": "Community management at a fixed price"
       },
       "marketing": {
-        "title": "Meta Ads and Google Ads",
-        "desc": "Ads with clear reporting"
+        "title": "Online advertising",
+        "desc": "Meta Ads and Google Ads"
       },
       "mercadolibre": {
         "title": "Mercado Libre",
@@ -56,41 +57,41 @@
       },
       "ciberseguridad": {
         "title": "Cybersecurity",
-        "desc": "Audits, access and backups"
+        "desc": "Audits, access control and backups"
       },
       "infraestructura": {
-        "title": "Infrastructure and cloud",
-        "desc": "Servers, AWS and Docker"
+        "title": "Servers and cloud",
+        "desc": "Setup, monitoring and maintenance"
       },
       "consultoria": {
-        "title": "Architecture and consulting",
-        "desc": "What to build and how"
+        "title": "Technical consulting",
+        "desc": "What to build and what to buy"
       }
     },
     "company": {
       "proceso": {
-        "title": "Process",
-        "desc": "The steps of every project"
+        "title": "How a project works",
+        "desc": "From the first call to delivery"
       },
       "garantia": {
-        "title": "Warranty",
-        "desc": "What goes in the contract"
+        "title": "Contract and warranty",
+        "desc": "Fixed price and a 2-year warranty"
       },
       "confianza": {
         "title": "Before hiring us",
-        "desc": "What to ask and verify"
+        "desc": "What to ask and how to verify it"
       },
       "faq": {
         "title": "FAQ",
-        "desc": "Pricing, contract and warranty"
+        "desc": "Pricing, invoicing and how we work"
       },
       "baradero": {
-        "title": "Baradero",
-        "desc": "Our office in Argentina"
+        "title": "Baradero office",
+        "desc": "Anchorena 1294, Argentina"
       },
       "whatsapp": {
         "title": "WhatsApp",
-        "desc": "Message us directly"
+        "desc": "+54 9 3329 613035"
       },
       "reunion": {
         "title": "Book a meeting",
@@ -107,7 +108,7 @@
     "proceso": "Process",
     "faq": "FAQ",
     "ctaShort": "Let's talk",
-    "ctaLong": "Request a proposal",
+    "ctaLong": "Set up a meeting",
     "menu": "Menu",
     "close": "Close",
     "garantia": "Warranty",

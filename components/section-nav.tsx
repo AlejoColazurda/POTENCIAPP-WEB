@@ -30,8 +30,9 @@ const CLOSE_DELAY = 200
  * Desktop nav: plain links plus triggers that open a full-width panel
  * (disclosure pattern: a button with aria-expanded, not role="menu").
  * Mouse opens on hover; touch and keyboard toggle on click; Escape, leaving
- * or tabbing out closes. A single pill slides under the current item
- * (scroll-spy on the home page).
+ * or tabbing out closes. A single green rule slides along the bottom edge of
+ * the bar: it marks the open panel, or else the current item (scroll-spy on
+ * the home page).
  *
  * Hash hrefs stay plain <a> so they replace the hash instead of stacking
  * (`/#faq#contacto`). Page hrefs use next-intl Link for locale prefixes.
@@ -48,7 +49,7 @@ export function SectionNav({
   const pathname = usePathname()
   const [spied, setSpied] = useState(-1)
   const listRef = useRef<HTMLUListElement>(null)
-  const [pill, setPill] = useState<{ left: number; width: number } | null>(null)
+  const [rule, setRule] = useState<{ left: number; width: number } | null>(null)
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const hoverOpenedAt = useRef(-Infinity)
 
@@ -89,11 +90,13 @@ export function SectionNav({
     ),
   )
   const active = pageIndex !== -1 ? pageIndex : spied
+  const openIndex = open ? items.findIndex((it) => it.panel === open) : -1
+  const marked = openIndex !== -1 ? openIndex : active
 
   useLayoutEffect(() => {
-    const li = listRef.current?.querySelectorAll<HTMLElement>(":scope > li:not([data-pill])")[active]
-    setPill(li ? { left: li.offsetLeft, width: li.offsetWidth } : null)
-  }, [active, items])
+    const li = listRef.current?.querySelectorAll<HTMLElement>(":scope > li:not([data-rule])")[marked]
+    setRule(li ? { left: li.offsetLeft, width: li.offsetWidth } : null)
+  }, [marked, items])
 
   useEffect(() => () => clearTimeout(timer.current), [])
 
@@ -130,19 +133,19 @@ export function SectionNav({
   }
 
   return (
-    <ul ref={listRef} className="relative flex items-center gap-1">
+    <ul ref={listRef} className="relative flex h-20 items-stretch gap-6 xl:gap-8">
       <li
         aria-hidden="true"
         role="presentation"
-        data-pill
-        className="pointer-events-none absolute inset-y-0 rounded-full bg-brand-green/10 ring-1 ring-brand-green/40 transition-[left,width,opacity] duration-300 ease-out"
-        style={{ left: pill?.left ?? 0, width: pill?.width ?? 0, opacity: pill ? 1 : 0 }}
+        data-rule
+        className="pointer-events-none absolute -bottom-px h-0.5 bg-brand-green transition-[left,width,opacity] duration-300 ease-out motion-reduce:transition-none"
+        style={{ left: rule?.left ?? 0, width: rule?.width ?? 0, opacity: rule ? 1 : 0 }}
       />
       {items.map((item, i) => {
         const isOpen = item.panel !== undefined && open === item.panel
         const className = cn(
-          "relative flex min-h-11 items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green",
-          i === active ? "text-brand-green" : isOpen ? "text-gray-100" : "text-gray-300 hover:text-gray-100",
+          "relative flex h-full items-center gap-1 whitespace-nowrap text-[15px] font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-green",
+          i === marked ? "text-white" : "text-gray-100/80 hover:text-white",
         )
 
         if (item.panel) {
@@ -173,13 +176,13 @@ export function SectionNav({
                   className={cn("h-4 w-4 transition-transform duration-200", isOpen && "rotate-180")}
                 />
               </button>
-              {/* Fixed, not absolute: the list is the pill's positioning context.
+              {/* Fixed, not absolute: the list is the rule's positioning context.
                   The header starts at the viewport's origin, so this lands under
                   it whether or not its backdrop-filter is on. */}
               <div
                 id={panelId}
                 className={cn(
-                  "fixed inset-x-0 top-20 max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-b border-gray-800 bg-gray-950 shadow-[0_32px_64px_-24px_rgba(0,0,0,0.9)]",
+                  "fixed inset-x-0 top-20 max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-y border-gray-700 bg-gray-950 shadow-[0_32px_64px_-24px_rgba(0,0,0,0.9)]",
                   "transition-[opacity,translate,visibility] duration-200 ease-out motion-reduce:transition-none",
                   isOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0",
                 )}

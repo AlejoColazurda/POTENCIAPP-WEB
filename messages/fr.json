@@ -10,12 +10,13 @@
     "companyLabel": "Entreprise",
     "allServices": "Voir tous les services",
     "unsure": "Vous ne savez pas par où commencer ?",
-    "featuredLabel": "Projet en ligne",
+    "featuredLabel": "Projet à la une",
+    "featuredDesc": "Site et configurateur pour une usine",
     "promise": "Contrat, prix fixe et facture. Tout par écrit.",
     "promiseCta": "Quoi exiger avant de nous engager",
     "groups": {
       "desarrollo": "Développement",
-      "ventas": "Ventes et réseaux",
+      "ventas": "Marketing et ventes",
       "tecnologia": "Technologie et sécurité",
       "trabajo": "Notre méthode",
       "donde": "Où nous trouver",
@@ -24,27 +25,27 @@
     "services": {
       "sitios": {
         "title": "Sites web",
-        "desc": "Qui vous amènent des clients"
+        "desc": "Pour qu’on vous trouve et vous contacte"
       },
       "ecommerce": {
         "title": "Boutiques en ligne",
-        "desc": "Sur mesure ou sur votre plateforme"
+        "desc": "Sur mesure, ou sur Shopify et autres"
       },
       "apps": {
         "title": "Apps mobiles",
-        "desc": "iOS et Android, publiées"
+        "desc": "Pour iPhone et Android"
       },
       "sistemas": {
         "title": "Systèmes sur mesure",
-        "desc": "Ventes, stock et gestion"
+        "desc": "Ventes, stock et gestion au même endroit"
       },
       "redes": {
-        "title": "Community management",
-        "desc": "Vos réseaux, à prix fixe"
+        "title": "Réseaux sociaux",
+        "desc": "Community management à prix fixe"
       },
       "marketing": {
-        "title": "Meta Ads et Google Ads",
-        "desc": "Des rapports clairs"
+        "title": "Publicité en ligne",
+        "desc": "Meta Ads et Google Ads"
       },
       "mercadolibre": {
         "title": "Mercado Libre",
@@ -59,38 +60,38 @@
         "desc": "Audits, accès et sauvegardes"
       },
       "infraestructura": {
-        "title": "Infrastructure et cloud",
-        "desc": "Serveurs, AWS et Docker"
+        "title": "Serveurs et cloud",
+        "desc": "Installation, suivi et maintenance"
       },
       "consultoria": {
-        "title": "Architecture et conseil",
-        "desc": "Quoi construire et comment"
+        "title": "Conseil technique",
+        "desc": "Quoi construire et quoi acheter"
       }
     },
     "company": {
       "proceso": {
-        "title": "Processus",
-        "desc": "Les étapes de chaque projet"
+        "title": "Déroulement d’un projet",
+        "desc": "Du premier échange à la livraison"
       },
       "garantia": {
-        "title": "Garantie",
-        "desc": "Ce que dit le contrat"
+        "title": "Contrat et garantie",
+        "desc": "Prix fixe et 2 ans de garantie"
       },
       "confianza": {
         "title": "Avant de nous engager",
-        "desc": "Quoi demander et vérifier"
+        "desc": "Quoi demander et comment vérifier"
       },
       "faq": {
         "title": "Questions fréquentes",
-        "desc": "Tarifs, contrat et garantie"
+        "desc": "Tarifs, facturation et méthode"
       },
       "baradero": {
-        "title": "Baradero",
-        "desc": "Notre bureau en Argentine"
+        "title": "Bureau à Baradero",
+        "desc": "Anchorena 1294, Argentine"
       },
       "whatsapp": {
         "title": "WhatsApp",
-        "desc": "Écrivez-nous directement"
+        "desc": "+54 9 3329 613035"
       },
       "reunion": {
         "title": "Prendre rendez-vous",
@@ -107,7 +108,7 @@
     "proceso": "Processus",
     "faq": "FAQ",
     "ctaShort": "Parlons-en",
-    "ctaLong": "Demander une proposition",
+    "ctaLong": "Organiser une réunion",
     "menu": "Menu",
     "close": "Fermer",
     "garantia": "Garantie",

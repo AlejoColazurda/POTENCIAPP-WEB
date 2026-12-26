@@ -10,12 +10,13 @@
     "companyLabel": "Empresa",
     "allServices": "Ver todos los servicios",
     "unsure": "¿No sabés por dónde empezar?",
-    "featuredLabel": "Proyecto en vivo",
+    "featuredLabel": "Proyecto destacado",
+    "featuredDesc": "Web y cotizador para una fábrica",
     "promise": "Contrato, precio cerrado y factura. Todo por escrito.",
     "promiseCta": "Qué exigirnos antes de contratar",
     "groups": {
       "desarrollo": "Desarrollo",
-      "ventas": "Ventas y redes",
+      "ventas": "Marketing y ventas",
       "tecnologia": "Tecnología y seguridad",
       "trabajo": "Cómo trabajamos",
       "donde": "Dónde estamos",
@@ -24,27 +25,27 @@
     "services": {
       "sitios": {
         "title": "Páginas web",
-        "desc": "Que te consiguen clientes"
+        "desc": "Para que te encuentren y te escriban"
       },
       "ecommerce": {
         "title": "Tiendas online",
-        "desc": "A medida o en tu plataforma"
+        "desc": "A medida o en Tiendanube y otras"
       },
       "apps": {
         "title": "Apps móviles",
-        "desc": "iOS y Android, publicadas"
+        "desc": "Para iPhone y Android"
       },
       "sistemas": {
         "title": "Sistemas a medida",
-        "desc": "Ventas, stock y gestión"
+        "desc": "Ventas, stock y gestión en un solo lugar"
       },
       "redes": {
-        "title": "Community manager",
-        "desc": "Tus redes, con precio fijo"
+        "title": "Redes sociales",
+        "desc": "Community manager con precio fijo"
       },
       "marketing": {
-        "title": "Meta Ads y Google Ads",
-        "desc": "Anuncios medidos peso por peso"
+        "title": "Publicidad online",
+        "desc": "Meta Ads y Google Ads"
       },
       "mercadolibre": {
         "title": "Mercado Libre",
@@ -56,45 +57,45 @@
       },
       "ciberseguridad": {
         "title": "Ciberseguridad",
-        "desc": "Auditorías, accesos y backups"
+        "desc": "Auditorías, accesos y copias de seguridad"
       },
       "infraestructura": {
-        "title": "Infraestructura y cloud",
-        "desc": "Servidores, AWS y Docker"
+        "title": "Servidores y nube",
+        "desc": "Instalación, monitoreo y mantenimiento"
       },
       "consultoria": {
-        "title": "Arquitectura y consultoría",
-        "desc": "Qué construir y cómo"
+        "title": "Consultoría técnica",
+        "desc": "Qué construir y qué conviene comprar"
       }
     },
     "company": {
       "proceso": {
-        "title": "Proceso",
-        "desc": "Los pasos de cada proyecto"
+        "title": "Cómo es un proyecto",
+        "desc": "De la primera charla a la entrega"
       },
       "garantia": {
-        "title": "Garantía",
-        "desc": "Lo que va en el contrato"
+        "title": "Contrato y garantía",
+        "desc": "Precio cerrado y 2 años de garantía"
       },
       "confianza": {
         "title": "Antes de contratarnos",
-        "desc": "Qué pedirnos y verificar"
+        "desc": "Qué pedirnos y cómo verificarlo"
       },
       "faq": {
         "title": "Preguntas frecuentes",
-        "desc": "Precios, contrato y garantía"
+        "desc": "Precios, factura y forma de trabajo"
       },
       "baradero": {
-        "title": "Baradero",
-        "desc": "Nuestra oficina, Anchorena 1294"
+        "title": "Oficina en Baradero",
+        "desc": "Anchorena 1294"
       },
       "argentina": {
-        "title": "Toda Argentina",
-        "desc": "A distancia, en todo el país"
+        "title": "Todo el país",
+        "desc": "Por WhatsApp y videollamada"
       },
       "whatsapp": {
         "title": "WhatsApp",
-        "desc": "Escribinos directo"
+        "desc": "+54 9 3329 613035"
       },
       "reunion": {
         "title": "Agendar una reunión",
@@ -111,7 +112,7 @@
     "proceso": "Proceso",
     "faq": "FAQ",
     "ctaShort": "Hablemos",
-    "ctaLong": "Pedir propuesta",
+    "ctaLong": "Coordinar reunión",
     "menu": "Menú",
     "close": "Cerrar",
     "garantia": "Garantía",
