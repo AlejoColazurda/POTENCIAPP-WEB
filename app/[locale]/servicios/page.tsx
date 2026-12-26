@@ -58,22 +58,22 @@ export default async function ServiciosPage({ params }: PageProps) {
       ))}
       <Header />
       <main className="pt-24 lg:pt-32">
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 pb-16 lg:pb-24">
+        <section className="mx-auto max-w-[1280px] px-4 md:px-8 pb-16 lg:pb-24">
           <Reveal immediate className="grid grid-cols-12 gap-x-6 gap-y-8">
-            <div className="ed-rise col-span-12 lg:col-span-3">
+            <div className="ed-rise col-span-12">
               <SectionIndex n="§" label="Servicios" />
               <Link href="/" className="mt-4 inline-block ed-label text-gray-400 transition-colors hover:text-brand-green">
                 ← Volver al inicio
               </Link>
             </div>
             <h1
-              className="ed-rise col-span-12 lg:col-span-9 font-ed-display font-medium text-[clamp(32px,4.8vw,80px)] leading-[0.98] tracking-[-0.04em]"
+              className="ed-rise col-span-12 lg:col-span-11 font-ed-display font-bold text-[clamp(2rem,4.2vw,3.75rem)] leading-[1.1] tracking-[-0.03em] text-balance"
               style={{ ["--i" as string]: 1 }}
             >
               Todo lo que tu negocio necesita para vender online. <span className="ed-mark">Con un solo equipo.</span>
             </h1>
             <p
-              className="ed-rise col-span-12 lg:col-span-7 lg:col-start-4 font-ed-sans text-lg lg:text-xl leading-[1.55] text-gray-300 max-w-[62ch]"
+              className="ed-rise col-span-12 font-ed-sans text-lg lg:text-xl leading-[1.55] text-gray-300 max-w-[62ch]"
               style={{ ["--i" as string]: 2 }}
             >
               Desarrollamos desde cero y también trabajamos sobre lo que ya tenés. Cada servicio se contrata con alcance,
@@ -82,13 +82,13 @@ export default async function ServiciosPage({ params }: PageProps) {
           </Reveal>
         </section>
         <section className="bg-gray-900 border-y border-gray-800">
-          <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-12 lg:py-16">
+          <div className="mx-auto max-w-[1280px] px-4 md:px-8 py-12 lg:py-16">
             <ul className="border-t border-gray-100/35">
               {SERVICIOS.map((s, i) => (
                 <li key={s.slug} className="border-b border-gray-800">
                   <Link href={servicioPath(s.slug)} className="group grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-2 py-7 items-baseline">
                     <span className="md:col-span-1 ed-label text-gray-400 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
-                    <h2 className="md:col-span-4 font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em] group-hover:underline decoration-brand-green decoration-[3px] underline-offset-[6px]">
+                    <h2 className="md:col-span-4 font-ed-display text-xl lg:text-2xl font-semibold tracking-[-0.02em] group-hover:underline decoration-brand-green decoration-[3px] underline-offset-[6px]">
                       {s.name}
                     </h2>
                     <p className="md:col-span-6 font-ed-sans text-[16px] leading-[1.55] text-gray-300">{s.metaDescription}</p>

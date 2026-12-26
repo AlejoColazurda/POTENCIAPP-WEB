@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "PotenciApp | Software, cibersegurança e infraestrutura com contrato e garantia",
-    "description": "Software, lojas online e marketing para o seu negócio vender mais: apps iOS e Android, sistemas, lojas sob medida, na Tiendanube, Empretienda e Mercado Livre, anúncios no Meta Ads, Google Ads e Mercado Livre Ads, IA e cibersegurança. Contrato, preço fechado, nota fiscal e garantia.",
-    "ogTitle": "PotenciApp | Software que se assina, se entrega e se garante.",
-    "ogDescription": "Apps, e-commerce, sistemas, cibersegurança e infraestrutura cloud. Contrato, preço fechado, nota fiscal e garantia por escrito."
+    "title": "PotenciApp | Sites, lojas online, apps e sistemas sob medida",
+    "description": "Sites, lojas online, apps, sistemas e publicidade para sua empresa vender mais e trabalhar melhor. Contrato, preço fechado, nota fiscal e 2 anos de garantia.",
+    "ogTitle": "PotenciApp | Sites, lojas online, apps e sistemas sob medida",
+    "ogDescription": "Sites, lojas online, apps, sistemas e publicidade para sua empresa vender mais e trabalhar melhor. Contrato, preço fechado, nota fiscal e 2 anos de garantia."
   },
   "megaMenu": {
     "servicesLabel": "Serviços",
@@ -121,8 +121,13 @@
   "home": {
     "hero": {
       "title": "Conte o problema.<br></br>Nós cuidamos da <v>solução.</v>",
-      "text": "Tecnologia e marketing para sua empresa vender mais e trabalhar melhor.",
-      "projects": "Ver projetos"
+      "text": "Sites, lojas online, apps, sistemas e publicidade para sua empresa vender mais e trabalhar melhor.",
+      "projects": "Ver projetos",
+      "proof": [
+        "+40 projetos entregues",
+        "Preço fechado",
+        "2 anos de garantia"
+      ]
     },
     "problema": {
       "title": "Parece familiar?",
@@ -190,6 +195,7 @@
     },
     "proyectos": {
       "title": "Projetos reais, funcionando hoje.",
+      "text": "Estão no ar agora mesmo. Abra, navegue e veja como funcionam.",
       "count": "+40",
       "countLabel": "projetos entregues",
       "items": {
@@ -220,8 +226,8 @@
           "text": "O número que você aceita não muda."
         },
         "garantia": {
-          "title": "Garantia",
-          "text": "O que falhar é corrigido sem custo, pelo prazo do contrato."
+          "title": "2 anos de garantia",
+          "text": "Se algo que desenvolvemos falhar, corrigimos sem custo."
         },
         "factura": {
           "title": "Nota fiscal",
@@ -383,7 +389,7 @@
       },
       {
         "q": "O que a garantia cobre?",
-        "a": "Qualquer erro ou falha no que entregamos: corrigimos sem custo durante o período de garantia fixado no contrato. Não cobre funcionalidades novas nem mudanças de escopo, que são orçadas à parte."
+        "a": "Qualquer erro ou falha no que desenvolvemos: corrigimos sem custo durante 2 anos, e o prazo consta no contrato. Não cobre funcionalidades novas nem mudanças de escopo, que são orçadas à parte."
       },
       {
         "q": "Vocês emitem nota fiscal?",
@@ -415,7 +421,7 @@
       },
       {
         "q": "Trabalham com negócios pequenos ou só com empresas?",
-        "a": "Com os dois. No portfólio há desde um quiosque 24/7 e lojas de roupa até uma fábrica com 40 anos de história. O critério não é o tamanho: é ter um problema claro para resolver."
+        "a": "Com os dois. No portfólio há desde uma barbearia e lojas de roupa até uma fábrica com 40 anos de história. O critério não é o tamanho: é ter um problema claro para resolver."
       }
     ]
   },
@@ -436,7 +442,7 @@
     "ctaBookingHint": "Escolha dia e horário na nossa agenda"
   },
   "footer": {
-    "tagline": "Software sob medida para empresas e comércios: apps, e-commerce e sistemas internos. Com contrato, preço fechado, nota fiscal e garantia por escrito.",
+    "tagline": "Sites, lojas online, apps, sistemas e publicidade para empresas e comércios. Com contrato, preço fechado, nota fiscal e garantia por escrito.",
     "operamos": "Operamos de",
     "operamosValue": "Baradero, Buenos Aires · Remoto · Clientes no exterior",
     "soluciones": "Soluções",

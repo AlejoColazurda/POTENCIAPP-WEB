@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "PotenciApp | Logiciel, cybersécurité et infrastructure avec contrat et garantie",
-    "description": "Logiciel, boutiques en ligne et marketing pour que votre entreprise vende plus : apps iOS et Android, systèmes, boutiques sur mesure, Tiendanube, Empretienda et Mercado Libre, publicités Meta Ads, Google Ads et Mercado Libre Ads, IA et cybersécurité. Contrat, prix ferme, facturation et garantie.",
-    "ogTitle": "PotenciApp | Un logiciel qui se signe, se livre et se garantit.",
-    "ogDescription": "Apps, e-commerce, systèmes, cybersécurité et infrastructure cloud. Contrat, prix ferme, facturation et garantie écrite."
+    "title": "PotenciApp | Sites web, boutiques en ligne, apps et systèmes sur mesure",
+    "description": "Sites web, boutiques en ligne, apps, systèmes et publicité pour que votre entreprise vende plus. Contrat, prix ferme, facturation et garantie de 2 ans.",
+    "ogTitle": "PotenciApp | Sites web, boutiques en ligne, apps et systèmes sur mesure",
+    "ogDescription": "Sites web, boutiques en ligne, apps, systèmes et publicité pour que votre entreprise vende plus. Contrat, prix ferme, facturation et garantie de 2 ans."
   },
   "megaMenu": {
     "servicesLabel": "Services",
@@ -121,8 +121,13 @@
   "home": {
     "hero": {
       "title": "Parlez-nous du problème.<br></br>Nous nous occupons de la <v>solution.</v>",
-      "text": "Technologie et marketing pour que votre entreprise vende plus et travaille mieux.",
-      "projects": "Voir les projets"
+      "text": "Sites web, boutiques en ligne, apps, systèmes et publicité pour que votre entreprise vende plus et travaille mieux.",
+      "projects": "Voir les projets",
+      "proof": [
+        "+40 projets livrés",
+        "Prix ferme",
+        "Garantie de 2 ans"
+      ]
     },
     "problema": {
       "title": "Ça vous parle ?",
@@ -190,6 +195,7 @@
     },
     "proyectos": {
       "title": "Des projets réels, en service aujourd'hui.",
+      "text": "Ils sont en ligne en ce moment. Ouvrez-les, parcourez-les et voyez comment ils fonctionnent.",
       "count": "+40",
       "countLabel": "projets livrés",
       "items": {
@@ -220,8 +226,8 @@
           "text": "Le montant que vous acceptez ne bouge pas."
         },
         "garantia": {
-          "title": "Garantie",
-          "text": "Toute panne est corrigée sans frais, pendant la durée fixée au contrat."
+          "title": "Garantie de 2 ans",
+          "text": "Si ce que nous avons développé tombe en panne, nous le corrigeons sans frais."
         },
         "factura": {
           "title": "Facture",
@@ -383,7 +389,7 @@
       },
       {
         "q": "Que couvre la garantie ?",
-        "a": "Toute erreur ou défaut de ce que nous avons livré : nous le corrigeons sans frais pendant la période de garantie fixée au contrat. Elle ne couvre ni les nouvelles fonctionnalités ni les changements de périmètre, devisés à part."
+        "a": "Toute erreur ou défaut de ce que nous avons développé : nous le corrigeons sans frais pendant 2 ans, et la durée figure au contrat. Elle ne couvre ni les nouvelles fonctionnalités ni les changements de périmètre, devisés à part."
       },
       {
         "q": "Émettez-vous des factures ?",
@@ -415,7 +421,7 @@
       },
       {
         "q": "Travaillez-vous avec les petites entreprises ou seulement les grandes ?",
-        "a": "Les deux. Le portfolio va d'un kiosque 24/7 et de boutiques de vêtements à une usine avec 40 ans d'histoire. Le critère n'est pas la taille : c'est un problème clair à résoudre."
+        "a": "Les deux. Le portfolio va d'un salon de barbier et de boutiques de vêtements à une usine avec 40 ans d'histoire. Le critère n'est pas la taille : c'est un problème clair à résoudre."
       }
     ]
   },
@@ -436,7 +442,7 @@
     "ctaBookingHint": "Choisissez un jour et une heure dans notre agenda"
   },
   "footer": {
-    "tagline": "Logiciel sur mesure pour entreprises et commerces : apps, e-commerce et systèmes internes. Avec contrat, prix ferme, facturation et garantie écrite.",
+    "tagline": "Sites web, boutiques en ligne, apps, systèmes et publicité pour entreprises et commerces. Avec contrat, prix ferme, facturation et garantie écrite.",
     "operamos": "Nous opérons depuis",
     "operamosValue": "Baradero, Buenos Aires · À distance · Clients à l'étranger",
     "soluciones": "Solutions",

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "PotenciApp | Software, cybersecurity and infrastructure with contract and warranty",
-    "description": "Software, online stores and marketing so your business sells more: iOS and Android apps, systems, custom stores, Tiendanube, Empretienda and Mercado Libre, Meta Ads, Google Ads and Mercado Libre Ads, AI and cybersecurity. Contract, fixed price, invoicing and warranty.",
-    "ogTitle": "PotenciApp | Software that gets signed, delivered and guaranteed.",
-    "ogDescription": "Apps, e-commerce, systems, cybersecurity and cloud infrastructure. Contract, fixed price, invoicing and a written warranty."
+    "title": "PotenciApp | Websites, online stores, apps and custom systems",
+    "description": "Websites, online stores, apps, systems and advertising so your company sells more and works better. Contract, fixed price, invoicing and a 2-year warranty.",
+    "ogTitle": "PotenciApp | Websites, online stores, apps and custom systems",
+    "ogDescription": "Websites, online stores, apps, systems and advertising so your company sells more and works better. Contract, fixed price, invoicing and a 2-year warranty."
   },
   "megaMenu": {
     "servicesLabel": "Services",
@@ -121,8 +121,13 @@
   "home": {
     "hero": {
       "title": "Tell us the problem.<br></br>We'll take care of the <v>solution.</v>",
-      "text": "Technology and marketing so your company sells more and works better.",
-      "projects": "See projects"
+      "text": "Websites, online stores, apps, systems and advertising so your company sells more and works better.",
+      "projects": "See projects",
+      "proof": [
+        "40+ projects delivered",
+        "Fixed price",
+        "2-year warranty"
+      ]
     },
     "problema": {
       "title": "Sound familiar?",
@@ -190,6 +195,7 @@
     },
     "proyectos": {
       "title": "Real projects, running today.",
+      "text": "They are online right now. Open them, look around and see how they work.",
       "count": "+40",
       "countLabel": "projects delivered",
       "items": {
@@ -220,8 +226,8 @@
           "text": "The number you accept doesn't move."
         },
         "garantia": {
-          "title": "Warranty",
-          "text": "Whatever fails is fixed at no charge, for the term set in the contract."
+          "title": "2-year warranty",
+          "text": "If something we built fails, we fix it at no charge."
         },
         "factura": {
           "title": "Invoice",
@@ -383,7 +389,7 @@
       },
       {
         "q": "What does the warranty cover?",
-        "a": "Any error or fault in what we delivered: we fix it free of charge during the warranty period set in the contract. It does not cover new features or scope changes, which are quoted separately."
+        "a": "Any error or fault in what we built: we fix it free of charge for 2 years, and the term is stated in the contract. It does not cover new features or scope changes, which are quoted separately."
       },
       {
         "q": "Do you issue invoices?",
@@ -415,7 +421,7 @@
       },
       {
         "q": "Do you work with small businesses or only companies?",
-        "a": "Both. The portfolio ranges from a 24/7 convenience store and clothing shops to a factory with 40 years of history. The criterion isn't size: it's a clear problem worth solving."
+        "a": "Both. The portfolio ranges from a barbershop and clothing stores to a factory with 40 years of history. The criterion isn't size: it's a clear problem worth solving."
       }
     ]
   },
@@ -436,7 +442,7 @@
     "ctaBookingHint": "Pick a day and time on our calendar"
   },
   "footer": {
-    "tagline": "Custom software for companies and retailers: apps, e-commerce and internal systems. With a contract, fixed price, invoicing and a written warranty.",
+    "tagline": "Websites, online stores, apps, systems and advertising for companies and retailers. With a contract, fixed price, invoicing and a written warranty.",
     "operamos": "We operate from",
     "operamosValue": "Baradero, Buenos Aires · Remote · Clients abroad",
     "soluciones": "Solutions",

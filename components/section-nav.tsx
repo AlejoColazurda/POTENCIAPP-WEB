@@ -200,7 +200,7 @@ export function SectionNav({
                 {item.label}
               </a>
             ) : (
-              <Link href={item.href} aria-current={i === pageIndex ? "page" : undefined} className={className}>
+              <Link href={item.href} prefetch={false} aria-current={i === pageIndex ? "page" : undefined} className={className}>
                 {item.label}
               </Link>
             )}

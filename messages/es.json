@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "PotenciApp | Software, ciberseguridad e infraestructura con contrato y garantía",
-    "description": "Software, tiendas online y marketing para que tu negocio venda más: apps iOS y Android, sistemas, tiendas a medida, en Tiendanube, Empretienda y Mercado Libre, anuncios en Meta Ads, Google Ads y Mercado Libre Ads, IA y ciberseguridad. Contrato, precio cerrado, factura y garantía.",
-    "ogTitle": "PotenciApp | Software que se firma, se entrega y se garantiza.",
-    "ogDescription": "Apps, e-commerce, sistemas, ciberseguridad e infraestructura cloud. Contrato, precio cerrado, factura y garantía por escrito."
+    "title": "PotenciApp | Páginas web, tiendas online, apps y sistemas a medida",
+    "description": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor. Contrato, precio cerrado, factura y 2 años de garantía.",
+    "ogTitle": "PotenciApp | Páginas web, tiendas online, apps y sistemas a medida",
+    "ogDescription": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor. Contrato, precio cerrado, factura y 2 años de garantía."
   },
   "megaMenu": {
     "servicesLabel": "Servicios",
@@ -125,8 +125,13 @@
   "home": {
     "hero": {
       "title": "Contanos el problema.<br></br>Nosotros nos ocupamos de la <v>solución.</v>",
-      "text": "Tecnología y marketing para que tu empresa venda más y trabaje mejor.",
-      "projects": "Ver proyectos"
+      "text": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor.",
+      "projects": "Ver proyectos",
+      "proof": [
+        "+40 proyectos entregados",
+        "Precio cerrado",
+        "2 años de garantía"
+      ]
     },
     "problema": {
       "title": "¿Te suena?",
@@ -194,6 +199,7 @@
     },
     "proyectos": {
       "title": "Proyectos reales, funcionando hoy.",
+      "text": "Están en línea ahora mismo. Abrilos, recorrelos y fijate cómo funcionan.",
       "count": "+40",
       "countLabel": "proyectos entregados",
       "items": {
@@ -224,8 +230,8 @@
           "text": "El número que aceptás no se mueve."
         },
         "garantia": {
-          "title": "Garantía",
-          "text": "Lo que falle se corrige sin cargo, por el plazo del contrato."
+          "title": "2 años de garantía",
+          "text": "Si algo de lo que desarrollamos falla, lo corregimos sin cargo."
         },
         "factura": {
           "title": "Factura",
@@ -387,7 +393,7 @@
       },
       {
         "q": "¿Qué cubre la garantía?",
-        "a": "Cualquier error o falla de lo que entregamos: lo corregimos sin cargo durante el período de garantía que fija el contrato. No cubre funcionalidades nuevas ni cambios de alcance, que se cotizan aparte."
+        "a": "Cualquier error o falla de lo que desarrollamos: lo corregimos sin cargo durante 2 años, y el plazo figura en el contrato. No cubre funcionalidades nuevas ni cambios de alcance, que se cotizan aparte."
       },
       {
         "q": "¿Emiten factura?",
@@ -419,7 +425,7 @@
       },
       {
         "q": "¿Trabajan con negocios chicos o solo con empresas?",
-        "a": "Con los dos. En el portfolio hay desde un kiosco 24/7 y tiendas de ropa hasta una fábrica con 40 años de historia. El criterio no es el tamaño: es que el proyecto tenga un problema claro para resolver."
+        "a": "Con los dos. En el portfolio hay desde una barbería y tiendas de ropa hasta una fábrica con 40 años de historia. El criterio no es el tamaño: es que el proyecto tenga un problema claro para resolver."
       }
     ]
   },
@@ -440,7 +446,7 @@
     "ctaBookingHint": "Elegí día y hora en nuestra agenda"
   },
   "footer": {
-    "tagline": "Software a medida para empresas y comercios: apps, e-commerce y sistemas internos. Con contrato, precio cerrado, factura y garantía por escrito.",
+    "tagline": "Páginas web, tiendas online, apps, sistemas y publicidad para empresas y comercios. Con contrato, precio cerrado, factura y garantía por escrito.",
     "operamos": "Operamos desde",
     "operamosValue": "Baradero, Buenos Aires · Remoto · Clientes en el exterior",
     "soluciones": "Soluciones",

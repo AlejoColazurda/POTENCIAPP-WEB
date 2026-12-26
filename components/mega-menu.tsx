@@ -124,7 +124,8 @@ export function MenuAnchor({
     )
   }
   return (
-    <Link href={href} className={className} onClick={onClick}>
+    // Menus stay mounted while closed: prefetching would load every page they list.
+    <Link href={href} prefetch={false} className={className} onClick={onClick}>
       {children}
     </Link>
   )

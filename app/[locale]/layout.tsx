@@ -1,14 +1,22 @@
 import type { Metadata, Viewport } from "next"
-import { Toaster } from "sonner"
 import { NextIntlClientProvider, hasLocale } from "next-intl"
 import { setRequestLocale, getMessages, getTranslations } from "next-intl/server"
 import { notFound } from "next/navigation"
 import { routing } from "@/i18n/routing"
 import { ServicePicker } from "@/components/service-picker"
 import { organizationJsonLd } from "@/lib/company"
-import { inter, jetbrainsMono, spaceGrotesk } from "../fonts/base"
+import { FEATURED_PROJECT } from "@/lib/projects"
 import { interTight, unbounded } from "../fonts/editorial"
 import "../globals.css"
+
+/**
+ * Namespaces read by client components (header, footer, picker, blog, error
+ * page). Everything else renders on the server; sending the whole file added
+ * ~25 KB to every page. A new client `useTranslations("x")` must be listed here.
+ */
+const CLIENT_NAMESPACES = [
+  "nav", "megaMenu", "servicePicker", "contact", "footer", "lang", "blog", "blogUi", "status",
+] as const
 
 const ORG_JSONLD = organizationJsonLd(
   "Empresa de desarrollo de software a medida y marketing digital: aplicaciones iOS y Android, sistemas y tiendas online desarrolladas desde cero, tiendas en Tiendanube, Empretienda, Shopify y WooCommerce, cuentas y anuncios en Mercado Libre, anuncios en Meta Ads, Google Ads y Mercado Libre Ads, sitios en WordPress y a medida, sistemas internos, IA aplicada, ciberseguridad, arquitectura de software e infraestructura cloud (Docker, AWS, VPS, redes, mantenimiento). Contrato con hitos y fechas, precio cerrado, factura y garantía por escrito.",
@@ -76,13 +84,18 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound()
 
   setRequestLocale(locale)
-  const messages = await getMessages()
+  const all = await getMessages()
+  const messages = {
+    ...Object.fromEntries(CLIENT_NAMESPACES.map((ns) => [ns, all[ns]])),
+    // The Servicios menu shows one project; it does not need the other fifteen.
+    portfolio: { items: { [FEATURED_PROJECT.key]: all.portfolio.items[FEATURED_PROJECT.key] } },
+  }
 
   return (
     <html
       lang={locale}
       suppressHydrationWarning
-      className={`dark ${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} ${unbounded.variable} ${interTight.variable}`}
+      className={`dark site ${unbounded.variable} ${interTight.variable}`}
     >
       <body
         suppressHydrationWarning
@@ -95,7 +108,6 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           {children}
           <ServicePicker />
-          <Toaster richColors theme="dark" position="top-center" />
         </NextIntlClientProvider>
       </body>
     </html>

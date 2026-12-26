@@ -1,15 +1,16 @@
-import { inter, jetbrainsMono, spaceGrotesk } from "./fonts/base"
+import { interTight, unbounded } from "./fonts/editorial"
 import { StatusPage, statusPrimary, statusSecondary } from "@/components/status-page"
 import "./globals.css"
 
 /**
  * Last-resort 404 for paths outside the localized site and the admin panel.
  * The root layout is a pass-through (html/body live in app/[locale]/layout),
- * so this page brings its own document. Spanish only: there is no locale here.
+ * so this page brings its own document. Same fonts as the site: Next preloads
+ * the ones used here on every route. Spanish only: there is no locale here.
  */
 export default function RootNotFound() {
   return (
-    <html lang="es" className={`dark ${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
+    <html lang="es" className={`dark site ${unbounded.variable} ${interTight.variable}`}>
       <body className="font-sans antialiased">
         <StatusPage
           code="404"
