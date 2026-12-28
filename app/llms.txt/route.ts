@@ -51,7 +51,8 @@ export async function GET() {
 - Marketing digital: anuncios en Meta Ads (Facebook e Instagram), Google Ads y Mercado Libre Ads.
 - Community manager: gestión de redes sociales para empresas y emprendimientos, servicio mensual con precio fijo.
 - Sitios web a medida y renovación de sitios en WordPress, Wix u otras plataformas.
-- IA aplicada y automatizaciones.
+- IA aplicada y automatizaciones: agentes de IA para WhatsApp, Telegram, Instagram y las demás redes sociales.
+- WhatsApp para empresas: bandeja compartida, varios números, asignación de chats, plantillas y asistente con IA opcional. PotenciApp es Tech Provider (proveedor de tecnología aprobado por Meta) de la WhatsApp Business Platform; es una empresa independiente, no es Meta Business Partner.
 - Ciberseguridad: auditorías, hardening, backups y certificados SSL.
 - Infraestructura y cloud: Docker, AWS, VPS, redes, CI/CD y mantenimiento.
 - Consultoría técnica y arquitectura de software.
