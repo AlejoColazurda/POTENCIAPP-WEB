@@ -1,7 +1,7 @@
 "use client"
 
 import React from "react"
-import { Check, Copy } from "lucide-react"
+import { Check, Copy, Download } from "lucide-react"
 import { useTranslations } from "next-intl"
 
 interface MarkdownContentProps {
@@ -73,6 +73,20 @@ function parseInline(text: string): React.ReactNode {
       const [, label, rawUrl] = linkMatch
       const url = safeUrl(rawUrl)
       if (!url) return <React.Fragment key={index}>{label}</React.Fragment>
+      // Our own files (/recursos/x.xlsx) are downloads, not pages.
+      if (/^\/recursos\/[\w-]+\.\w+$/.test(url)) {
+        return (
+          <a
+            key={index}
+            href={url}
+            download
+            className="my-1 mr-3 inline-flex items-center gap-2.5 bg-[#22F23A] px-5 py-3 text-base font-semibold text-black transition-colors hover:bg-[#4CFF61]"
+          >
+            <Download className="h-5 w-5 shrink-0" aria-hidden />
+            {label}
+          </a>
+        )
+      }
       return (
         <a
           key={index}
@@ -148,7 +162,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
 
         // 0. Image on its own line: ![alt](https://...) (the admin editor inserts these)
         const imageMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)
-        if (imageMatch && /^https:\/\//i.test(imageMatch[2])) {
+        if (imageMatch && /^(https:\/\/|\/(?!\/))/i.test(imageMatch[2])) {
           return (
             // eslint-disable-next-line @next/next/no-img-element
             <img

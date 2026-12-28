@@ -1,6 +1,6 @@
 import type { BlogCategory } from "./types"
 
-const CTA_KEYS = ["software", "security", "stores", "marketing"] as const
+const CTA_KEYS = ["software", "security", "stores", "marketing", "tools"] as const
 export type CtaKey = (typeof CTA_KEYS)[number]
 
 /** Which call to action (blogUi.ctas.*) goes with a category. */

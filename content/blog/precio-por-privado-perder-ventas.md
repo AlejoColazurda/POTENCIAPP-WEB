@@ -40,6 +40,8 @@ Lo peor es que no te enterás. Nadie te avisa que no preguntó.
 
 Para trabajos a medida, contá **de qué depende**: metros, materiales, plazos. Un cliente que entiende por qué varía confía más que uno que recibe un "te paso por privado".
 
+Y si lo que te frena es no estar seguro del número, hacé la cuenta con nuestra [calculadora de precio de venta](/recursos/calcular-precio-de-venta): te muestra cuánto te queda después de la comisión.
+
 ## Lo que dice la ley
 
 En Argentina hay normas de defensa del consumidor que piden informar el precio de manera clara a quien le ofrecés un producto. Cómo se aplican a tu caso, incluidas las redes, consultalo con tu contador o abogado. Mostrarlo es la opción que no te trae problemas.

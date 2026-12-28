@@ -44,6 +44,8 @@ type Source = Text & {
   cover: string
   authorName: string
   aiAssisted: boolean
+  /** Leads the blog index. Markdown posts only: `featured: true`. */
+  featured?: boolean
   publishedAt: string // ISO
   updatedAt?: string
   translations: Partial<Record<Locale, Text>>
@@ -82,6 +84,7 @@ function toPost(s: Source, locale: Locale): BlogPost {
     translated: locale === "es" || Boolean(translation),
     availableLocales: ["es", ...TRANSLATED_LOCALES.filter((l) => s.translations[l])],
     aiAssisted: s.aiAssisted,
+    featured: s.featured,
     storyCard: {
       headline: text.title.slice(0, 60),
       tagline: text.summary.slice(0, 110),
@@ -134,6 +137,7 @@ function fileSources(): Source[] {
       cover: data.cover ?? "",
       authorName: data.author ?? "",
       aiAssisted: false,
+      featured: data.featured === "true",
       publishedAt: `${data.date}T12:00:00.000Z`,
       translations: {},
     })
@@ -228,6 +232,8 @@ function asLocale(value: string | undefined): Locale {
 export async function getAllPosts(options?: BlogFilterOptions): Promise<BlogPost[]> {
   const locale = asLocale(options?.locale)
   let posts = (await allSources()).map((s) => toPost(s, locale))
+  // In other languages, articles that can be read in that language go first.
+  if (locale !== "es") posts.sort((a, b) => Number(b.translated) - Number(a.translated))
 
   if (options?.category && options.category !== "all") {
     posts = posts.filter((p) => p.category === options.category)

@@ -5,6 +5,8 @@ import { setRequestLocale } from "next-intl/server"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
+import { CalculadoraPrecio } from "@/components/recursos/calculadora-precio"
+import { GeneradorQr } from "@/components/recursos/generador-qr"
 import { Reveal, SectionIndex } from "@/components/editorial/reveal"
 import { Link } from "@/i18n/navigation"
 import { ORG_ID, faqJsonLd } from "@/lib/company"
@@ -30,7 +32,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return esOnlyMetadata({ path: recursoPath(r.slug), title: r.metaTitle, description: r.metaDescription })
 }
 
-/** One free resource: download first, then what it looks like and how to use it. */
+/** One free resource: the download or the tool first, then how to use it. */
 export default async function RecursoPage({ params }: PageProps) {
   const { locale, slug } = await params
   if (locale !== "es") notFound()
@@ -41,15 +43,21 @@ export default async function RecursoPage({ params }: PageProps) {
   const url = pageUrl(recursoPath(r.slug), "es")
   const workLd = {
     "@context": "https://schema.org",
-    "@type": "DigitalDocument",
+    ...(r.file
+      ? { "@type": "DigitalDocument", encodingFormat: r.file.mime }
+      : {
+          "@type": "WebApplication",
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "Web",
+          offers: { "@type": "Offer", price: 0, priceCurrency: "ARS" },
+        }),
     "@id": `${url}#recurso`,
     name: r.name,
     description: r.metaDescription,
     url,
     inLanguage: "es-AR",
     isAccessibleForFree: true,
-    encodingFormat: r.file.mime,
-    image: pageUrl(r.shots[0].src, "es"),
+    ...(r.shots ? { image: pageUrl(r.shots[0].src, "es") } : {}),
     publisher: { "@id": ORG_ID },
   }
   const crumbs = breadcrumbJsonLd([
@@ -58,7 +66,11 @@ export default async function RecursoPage({ params }: PageProps) {
     [r.name, recursoPath(r.slug)],
   ])
 
-  const download = (
+  // Sections change with the kind of resource, so they are numbered as they render.
+  let section = 0
+  const next = () => String(++section).padStart(2, "0")
+
+  const download = r.file && (
     <a
       href={r.file.href}
       download
@@ -102,44 +114,75 @@ export default async function RecursoPage({ params }: PageProps) {
             <div className="ed-rise col-span-12 lg:col-span-9 lg:col-start-4" style={{ ["--i" as string]: 3 }}>
               <div className="flex flex-col sm:flex-row flex-wrap gap-4">
                 {download}
-                <a
-                  href={r.example.href}
-                  download
-                  className="inline-flex items-center justify-center gap-3 border border-gray-700 px-5 py-4 font-ed-sans font-semibold text-gray-100 transition-colors hover:border-gray-100"
-                >
-                  {r.example.label}
-                </a>
+                {r.example && (
+                  <a
+                    href={r.example.href}
+                    download
+                    className="inline-flex items-center justify-center gap-3 border border-gray-700 px-5 py-4 font-ed-sans font-semibold text-gray-100 transition-colors hover:border-gray-100"
+                  >
+                    {r.example.label}
+                  </a>
+                )}
               </div>
-              <p className="mt-4 font-ed-sans text-[15px] text-gray-400">{r.note}</p>
+              <p className={`font-ed-sans text-[15px] text-gray-400 ${r.file ? "mt-4" : ""}`}>{r.note}</p>
             </div>
           </Reveal>
         </section>
 
-        {/* Real captures. On phones they scroll sideways, or the text would be unreadable. */}
-        <section className="bg-gray-900 border-y border-gray-800">
-          <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-14 lg:py-20">
-            <SectionIndex n="01" label="Cómo es por dentro" />
-            <div className="mt-10 space-y-14">
-              {r.shots.map((s) => (
-                <figure key={s.src}>
-                  <figcaption className="mb-4">
-                    <h2 className="font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em]">{s.title}</h2>
-                    <p className="mt-1 font-ed-sans text-[16px] leading-[1.55] text-gray-300 max-w-[64ch]">{s.desc}</p>
-                  </figcaption>
-                  <div className="overflow-x-auto border border-gray-800 bg-white" tabIndex={0} role="group" aria-label={s.title}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={s.src} width={s.width} height={s.height} alt={s.alt} loading="lazy" className="block h-auto w-full min-w-[820px]" />
-                  </div>
-                </figure>
-              ))}
+        {r.tool && (
+          <section className="bg-gray-900 border-y border-gray-800">
+            <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-12 lg:py-16">
+              {r.tool === "precio" ? <CalculadoraPrecio /> : <GeneradorQr />}
             </div>
-          </div>
-        </section>
+          </section>
+        )}
+
+        {r.explain && (
+          <section className="mx-auto max-w-[1440px] px-4 md:px-8 pt-16 lg:pt-24">
+            <div className="grid grid-cols-12 gap-x-6 gap-y-8">
+              <div className="col-span-12 lg:col-span-4">
+                <SectionIndex n={next()} label="La cuenta" />
+              </div>
+              <div className="col-span-12 lg:col-span-8">
+                <h2 className="font-ed-display text-2xl lg:text-4xl font-medium tracking-[-0.03em] leading-[1.1]">{r.explain.title}</h2>
+                <p className="mt-6 border border-gray-700 bg-gray-900 px-5 py-4 font-ed-sans text-[17px] lg:text-xl leading-[1.5]">
+                  {r.explain.formula}
+                </p>
+                {r.explain.body.map((p) => (
+                  <p key={p} className="mt-5 font-ed-sans text-[17px] leading-[1.65] text-gray-300 max-w-[68ch]">{p}</p>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Real captures. On phones they scroll sideways, or the text would be unreadable. */}
+        {r.shots && (
+          <section className="bg-gray-900 border-y border-gray-800">
+            <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-14 lg:py-20">
+              <SectionIndex n={next()} label="Cómo es por dentro" />
+              <div className="mt-10 space-y-14">
+                {r.shots.map((s) => (
+                  <figure key={s.src}>
+                    <figcaption className="mb-4">
+                      <h2 className="font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em]">{s.title}</h2>
+                      <p className="mt-1 font-ed-sans text-[16px] leading-[1.55] text-gray-300 max-w-[64ch]">{s.desc}</p>
+                    </figcaption>
+                    <div className="overflow-x-auto border border-gray-800 bg-white" tabIndex={0} role="group" aria-label={s.title}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={s.src} width={s.width} height={s.height} alt={s.alt} loading="lazy" className="block h-auto w-full min-w-[820px]" />
+                    </div>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
 
         <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
           <div className="grid grid-cols-12 gap-x-6 gap-y-10">
             <div className="col-span-12 lg:col-span-4 lg:sticky lg:top-28 self-start">
-              <SectionIndex n="02" label="Cómo usarla" />
+              <SectionIndex n={next()} label={r.tool === "precio" ? "Qué número va en cada lugar" : r.tool ? "Cómo usarlo" : "Cómo usarla"} />
             </div>
             <ol className="col-span-12 lg:col-span-8 border-t border-gray-100/35">
               {r.steps.map((s, i) => (
@@ -155,34 +198,36 @@ export default async function RecursoPage({ params }: PageProps) {
           </div>
         </section>
 
-        <section className="bg-gray-900 border-y border-gray-800">
-          <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
-            <SectionIndex n="03" label="Cuándo alcanza y cuándo no" />
-            <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
-              {[
-                { title: "Te alcanza si…", items: r.fits, Icon: Check, tone: "text-brand-green" },
-                { title: "Te va a quedar chica si…", items: r.notFits, Icon: X, tone: "text-gray-400" },
-              ].map(({ title, items, Icon, tone }) => (
-                <div key={title}>
-                  <h2 className="font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em]">{title}</h2>
-                  <ul className="mt-5 space-y-3">
-                    {items.map((t) => (
-                      <li key={t} className="flex gap-3 font-ed-sans text-[16px] leading-[1.55] text-gray-300">
-                        <Icon className={`mt-1 h-4 w-4 shrink-0 ${tone}`} aria-hidden />
-                        {t}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+        {r.fits && r.notFits && (
+          <section className="bg-gray-900 border-y border-gray-800">
+            <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
+              <SectionIndex n={next()} label="Cuándo alcanza y cuándo no" />
+              <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                {[
+                  { title: "Te alcanza si…", items: r.fits, Icon: Check, tone: "text-brand-green" },
+                  { title: "Te va a quedar chica si…", items: r.notFits, Icon: X, tone: "text-gray-400" },
+                ].map(({ title, items, Icon, tone }) => (
+                  <div key={title}>
+                    <h2 className="font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em]">{title}</h2>
+                    <ul className="mt-5 space-y-3">
+                      {items.map((t) => (
+                        <li key={t} className="flex gap-3 font-ed-sans text-[16px] leading-[1.55] text-gray-300">
+                          <Icon className={`mt-1 h-4 w-4 shrink-0 ${tone}`} aria-hidden />
+                          {t}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        )}
 
         <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
           <div className="grid grid-cols-12 gap-x-6 gap-y-10">
             <div className="col-span-12 lg:col-span-4 lg:sticky lg:top-28 self-start">
-              <SectionIndex n="04" label="Preguntas frecuentes" />
+              <SectionIndex n={next()} label="Preguntas frecuentes" />
             </div>
             <ol className="col-span-12 lg:col-span-8 border-t border-gray-100/35">
               {r.faq.map((f) => (
@@ -220,7 +265,7 @@ export default async function RecursoPage({ params }: PageProps) {
               </div>
             </div>
             <div>
-              <SectionIndex n="05" label="Para seguir leyendo" />
+              <SectionIndex n={next()} label="Para seguir leyendo" />
               <ul className="mt-6 border-t border-gray-100/35">
                 {r.related.map((l) => (
                   <li key={l.href} className="border-b border-gray-800">

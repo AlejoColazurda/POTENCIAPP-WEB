@@ -644,6 +644,10 @@
       "marketing": {
         "label": "Visibilidade",
         "short": "Visibilidade"
+      },
+      "tools": {
+        "label": "Ferramentas grátis",
+        "short": "Ferramentas"
       }
     },
     "emptyCatalogTitle": "Ainda não há notas publicadas",
@@ -670,6 +674,11 @@
         "inline": "Quer que mais clientes encontrem você? Conte sobre o seu negócio e dizemos por onde começar.",
         "title": "Quer que seus clientes encontrem você?",
         "body": "Trabalhamos seu site, seu perfil no Google, suas redes e seus anúncios, e mostramos o que foi feito com cada valor investido."
+      },
+      "tools": {
+        "inline": "A planilha ficou pequena ou você quer algo sob medida? Conte como você trabalha e dizemos se vale a pena.",
+        "title": "Precisa de algo que faça mais do que isso?",
+        "body": "Fazemos sistemas, lojas e automações com preço fechado. Se uma ferramenta grátis bastar, nós dizemos."
       }
     }
   },

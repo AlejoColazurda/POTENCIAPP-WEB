@@ -50,7 +50,7 @@ La lección es incómoda: en algunos rubros el cliente no se va porque seas caro
 
 ## Lo que no conviene hacer
 
-- **Pelear producto por producto en precio.** Elegí tres o cuatro artículos para competir fuerte y cuidá el margen en el resto.
+- **Pelear producto por producto en precio.** Elegí tres o cuatro artículos para competir fuerte y cuidá el margen en el resto. Con esta [calculadora](/recursos/calcular-precio-de-venta) ves cuánto te queda en cada uno.
 - **Vender lo mismo que ellos con la misma foto.** Si el cliente encuentra la imagen idéntica en Temu, perdiste.
 - **Hablar mal del que compra afuera.** Es tu cliente, y mañana puede volver.
 

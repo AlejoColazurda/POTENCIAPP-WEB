@@ -1,7 +1,7 @@
 import type { BlogCategory, CategoryInfo, PublicBlogCategory } from "./types"
 
 /** Categories shown as public pills. Empty ones stay hidden. */
-export const PUBLIC_BLOG_CATEGORIES: readonly PublicBlogCategory[] = ["software", "security", "stores", "marketing", "news"]
+export const PUBLIC_BLOG_CATEGORIES: readonly PublicBlogCategory[] = ["software", "security", "stores", "marketing", "tools", "news"]
 
 export const BLOG_CATEGORIES: Record<BlogCategory, CategoryInfo> = {
   software: {
@@ -31,6 +31,13 @@ export const BLOG_CATEGORIES: Record<BlogCategory, CategoryInfo> = {
     labelShort: "Visibilidad",
     description: "Cómo hacer que te encuentren: Google Maps, reseñas, buscadores y anuncios.",
     color: "#A855F7",
+  },
+  tools: {
+    id: "tools",
+    label: "Herramientas gratis",
+    labelShort: "Herramientas",
+    description: "Planillas y modelos para descargar, y programas gratis para tu negocio o para programar.",
+    color: "#F97316",
   },
   news: {
     id: "news",

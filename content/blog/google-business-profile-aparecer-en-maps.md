@@ -56,7 +56,7 @@ Un perfil a medio hacer aparece menos y convence menos. Esta lista es la que con
 
 Las estrellas son lo que más mira la gente antes de elegir. Para conseguirlas:
 
-- **Pedilas.** La mayoría de los clientes conformes no deja reseña porque no se le ocurre. Desde el perfil podés copiar un **link directo para dejar reseña**: mandalo por WhatsApp después de una venta o un trabajo terminado, o imprimilo como QR en el mostrador.
+- **Pedilas.** La mayoría de los clientes conformes no deja reseña porque no se le ocurre. Desde el perfil podés copiar un **link directo para dejar reseña**: mandalo por WhatsApp después de una venta o un trabajo terminado, o [imprimilo como QR](/recursos/generador-de-qr) en el mostrador.
 - **Respondé todas**, las buenas y las malas. A una mala, respondé con calma y con hechos. El que lee no es el que se quejó: es el próximo cliente.
 
 Y lo que **no** hay que hacer, porque Google lo prohíbe y puede borrar reseñas o suspender el perfil:
