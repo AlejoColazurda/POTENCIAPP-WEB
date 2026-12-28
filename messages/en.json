@@ -1,21 +1,22 @@
 {
   "meta": {
-    "title": "PotenciApp | Software, cybersecurity and infrastructure with contract and warranty",
-    "description": "Software, online stores and marketing so your business sells more: iOS and Android apps, systems, custom stores, Tiendanube, Empretienda and Mercado Libre, Meta Ads, Google Ads and Mercado Libre Ads, AI and cybersecurity. Contract, fixed price, invoicing and warranty.",
-    "ogTitle": "PotenciApp | Software that gets signed, delivered and guaranteed.",
-    "ogDescription": "Apps, e-commerce, systems, cybersecurity and cloud infrastructure. Contract, fixed price, invoicing and a written warranty."
+    "title": "PotenciApp | Websites, online stores, apps and custom systems",
+    "description": "Websites, online stores, apps, systems and advertising so your company sells more and works better. Contract, fixed price, invoicing and a 2-year warranty.",
+    "ogTitle": "PotenciApp | Websites, online stores, apps and custom systems",
+    "ogDescription": "Websites, online stores, apps, systems and advertising so your company sells more and works better. Contract, fixed price, invoicing and a 2-year warranty."
   },
   "megaMenu": {
     "servicesLabel": "Services",
     "companyLabel": "Company",
     "allServices": "See all services",
     "unsure": "Not sure where to start?",
-    "featuredLabel": "Live project",
+    "featuredLabel": "Featured project",
+    "featuredDesc": "Website and quote builder for a factory",
     "promise": "Contract, fixed price and invoice. All in writing.",
     "promiseCta": "What to ask us before hiring",
     "groups": {
       "desarrollo": "Development",
-      "ventas": "Sales and social",
+      "ventas": "Marketing and sales",
       "tecnologia": "Technology and security",
       "trabajo": "How we work",
       "donde": "Where we are",
@@ -24,27 +25,27 @@
     "services": {
       "sitios": {
         "title": "Websites",
-        "desc": "That bring you customers"
+        "desc": "So customers find you and get in touch"
       },
       "ecommerce": {
         "title": "Online stores",
-        "desc": "Custom or on your platform"
+        "desc": "Custom, or on Shopify and others"
       },
       "apps": {
         "title": "Mobile apps",
-        "desc": "iOS and Android, published"
+        "desc": "For iPhone and Android"
       },
       "sistemas": {
         "title": "Custom systems",
-        "desc": "Sales, stock and operations"
+        "desc": "Sales, stock and operations in one place"
       },
       "redes": {
-        "title": "Community management",
-        "desc": "Your social media, fixed price"
+        "title": "Social media",
+        "desc": "Community management at a fixed price"
       },
       "marketing": {
-        "title": "Meta Ads and Google Ads",
-        "desc": "Ads with clear reporting"
+        "title": "Online advertising",
+        "desc": "Meta Ads and Google Ads"
       },
       "mercadolibre": {
         "title": "Mercado Libre",
@@ -56,41 +57,41 @@
       },
       "ciberseguridad": {
         "title": "Cybersecurity",
-        "desc": "Audits, access and backups"
+        "desc": "Audits, access control and backups"
       },
       "infraestructura": {
-        "title": "Infrastructure and cloud",
-        "desc": "Servers, AWS and Docker"
+        "title": "Servers and cloud",
+        "desc": "Setup, monitoring and maintenance"
       },
       "consultoria": {
-        "title": "Architecture and consulting",
-        "desc": "What to build and how"
+        "title": "Technical consulting",
+        "desc": "What to build and what to buy"
       }
     },
     "company": {
       "proceso": {
-        "title": "Process",
-        "desc": "The steps of every project"
+        "title": "How a project works",
+        "desc": "From the first call to delivery"
       },
       "garantia": {
-        "title": "Warranty",
-        "desc": "What goes in the contract"
+        "title": "Contract and warranty",
+        "desc": "Fixed price and a 2-year warranty"
       },
       "confianza": {
         "title": "Before hiring us",
-        "desc": "What to ask and verify"
+        "desc": "What to ask and how to verify it"
       },
       "faq": {
         "title": "FAQ",
-        "desc": "Pricing, contract and warranty"
+        "desc": "Pricing, invoicing and how we work"
       },
       "baradero": {
-        "title": "Baradero",
-        "desc": "Our office in Argentina"
+        "title": "Baradero office",
+        "desc": "Anchorena 1294, Argentina"
       },
       "whatsapp": {
         "title": "WhatsApp",
-        "desc": "Message us directly"
+        "desc": "+54 9 3329 613035"
       },
       "reunion": {
         "title": "Book a meeting",
@@ -107,7 +108,7 @@
     "proceso": "Process",
     "faq": "FAQ",
     "ctaShort": "Let's talk",
-    "ctaLong": "Request a proposal",
+    "ctaLong": "Set up a meeting",
     "menu": "Menu",
     "close": "Close",
     "garantia": "Warranty",
@@ -120,8 +121,13 @@
   "home": {
     "hero": {
       "title": "Tell us the problem.<br></br>We'll take care of the <v>solution.</v>",
-      "text": "Technology and marketing so your company sells more and works better.",
-      "projects": "See projects"
+      "text": "Websites, online stores, apps, systems and advertising so your company sells more and works better.",
+      "projects": "See projects",
+      "proof": [
+        "40+ projects delivered",
+        "Fixed price",
+        "2-year warranty"
+      ]
     },
     "problema": {
       "title": "Sound familiar?",
@@ -153,6 +159,12 @@
           "text": "Price, dates and warranty in writing."
         }
       }
+    },
+    "video": {
+      "title": "Get to know us in <v>38 seconds.</v>",
+      "text": "What we do, how we work and some of the projects already up and running. Video in Spanish.",
+      "label": "PotenciApp introduction video, in Spanish",
+      "play": "Play the introduction video, with sound"
     },
     "servicios": {
       "title": "All of this we can do for you.",
@@ -187,8 +199,18 @@
       "title": "We don't sell you a service. <v>We solve your problem.</v>",
       "text": "First we understand what's holding you back. Then we put every tool within our reach to work until you have the solution."
     },
+    "whatsapp": {
+      "label": "WhatsApp Business Tech Provider",
+      "title": "Meta approved us as a technology provider.",
+      "text": "We connect your company's WhatsApp to one system for your whole team. The account, the numbers and the contacts remain yours.",
+      "agents": "We also build AI agents for WhatsApp, Telegram, Instagram and all your social media.",
+      "cta": "Ask us about it",
+      "waMessage": "Hi PotenciApp, I want to connect my company's WhatsApp so my team can answer together.",
+      "legal": "WhatsApp and Meta are trademarks of Meta Platforms, Inc. PotenciApp is an independent company."
+    },
     "proyectos": {
       "title": "Real projects, running today.",
+      "text": "They are online right now. Open them, look around and see how they work.",
       "count": "+40",
       "countLabel": "projects delivered",
       "items": {
@@ -219,8 +241,8 @@
           "text": "The number you accept doesn't move."
         },
         "garantia": {
-          "title": "Warranty",
-          "text": "Whatever fails is fixed at no charge, for the term set in the contract."
+          "title": "2-year warranty",
+          "text": "If something we built fails, we fix it at no charge."
         },
         "factura": {
           "title": "Invoice",
@@ -382,7 +404,7 @@
       },
       {
         "q": "What does the warranty cover?",
-        "a": "Any error or fault in what we delivered: we fix it free of charge during the warranty period set in the contract. It does not cover new features or scope changes, which are quoted separately."
+        "a": "Any error or fault in what we built: we fix it free of charge for 2 years, and the term is stated in the contract. It does not cover new features or scope changes, which are quoted separately."
       },
       {
         "q": "Do you issue invoices?",
@@ -405,6 +427,14 @@
         "a": "Yes. We hold verified developer accounts and handle the whole publishing process: listings, screenshots, privacy forms, signed builds and updates."
       },
       {
+        "q": "What does being a Meta Tech Provider mean?",
+        "a": "That Meta approved us as a technology provider for the WhatsApp Business Platform: we can connect your company's WhatsApp to our system, with a shared inbox, multiple numbers, chat assignment, templates and an optional AI assistant. You connect your own account, which remains yours, and you pay Meta's charges directly to Meta. PotenciApp is an independent company: it is not part of Meta or endorsed by Meta."
+      },
+      {
+        "q": "Do you build AI agents for WhatsApp and social media?",
+        "a": "Yes. We build AI agents for WhatsApp, Telegram, Instagram and the rest of your social media. They answer recurring questions, talk only about your business, within clear limits, and hand over to a person when needed."
+      },
+      {
         "q": "Do you cover infrastructure, servers and security?",
         "a": "Yes — it's a division of its own. Software architecture, Docker, AWS, VPS, networking, CI/CD, monitoring and ongoing maintenance, plus cybersecurity audits, hardening, backups and certificates. We can run your entire infrastructure or work alongside your current provider."
       },
@@ -414,7 +444,7 @@
       },
       {
         "q": "Do you work with small businesses or only companies?",
-        "a": "Both. The portfolio ranges from a 24/7 convenience store and clothing shops to a factory with 40 years of history. The criterion isn't size: it's a clear problem worth solving."
+        "a": "Both. The portfolio ranges from a barbershop and clothing stores to a factory with 40 years of history. The criterion isn't size: it's a clear problem worth solving."
       }
     ]
   },
@@ -435,7 +465,7 @@
     "ctaBookingHint": "Pick a day and time on our calendar"
   },
   "footer": {
-    "tagline": "Custom software for companies and retailers: apps, e-commerce and internal systems. With a contract, fixed price, invoicing and a written warranty.",
+    "tagline": "Websites, online stores, apps, systems and advertising for companies and retailers. With a contract, fixed price, invoicing and a written warranty.",
     "operamos": "We operate from",
     "operamosValue": "Baradero, Buenos Aires · Remote · Clients abroad",
     "soluciones": "Solutions",

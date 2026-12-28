@@ -5,6 +5,7 @@ import { setRequestLocale } from "next-intl/server"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
+import { ClosingCta, FaqList } from "@/components/editorial/blocks"
 import { Reveal, SectionIndex } from "@/components/editorial/reveal"
 import { Link } from "@/i18n/navigation"
 import { BARADERO_PATH, COMPANY, ORG_ID, TRUST_PATH, faqJsonLd } from "@/lib/company"
@@ -104,23 +105,23 @@ export default async function ArgentinaPage({ params }: PageProps) {
       <Header />
 
       <main className="pt-24 lg:pt-32">
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 pb-16 lg:pb-24">
+        <section className="mx-auto max-w-[1280px] px-4 md:px-8 pb-16 lg:pb-24">
           <Reveal immediate className="grid grid-cols-12 gap-x-6 gap-y-8">
-            <div className="ed-rise col-span-12 lg:col-span-3">
+            <div className="ed-rise col-span-12">
               <SectionIndex n="§" label="Argentina" />
               <Link href="/" className="mt-4 inline-block ed-label text-gray-400 transition-colors hover:text-brand-green">
                 ← Volver al inicio
               </Link>
             </div>
             <h1
-              className="ed-rise col-span-12 lg:col-span-9 font-ed-display font-medium text-[clamp(32px,4.8vw,80px)] leading-[0.98] tracking-[-0.04em]"
+              className="ed-rise col-span-12 lg:col-span-11 font-ed-display font-bold text-[clamp(2rem,4.2vw,3.75rem)] leading-[1.1] tracking-[-0.03em] text-balance"
               style={{ ["--i" as string]: 1 }}
             >
               Software, páginas web y tiendas online para toda Argentina.{" "}
               <span className="ed-mark">Con contrato y factura, desde cualquier provincia.</span>
             </h1>
             <p
-              className="ed-rise col-span-12 lg:col-span-7 lg:col-start-4 font-ed-sans text-lg lg:text-xl leading-[1.55] text-gray-300 max-w-[64ch]"
+              className="ed-rise col-span-12 font-ed-sans text-lg lg:text-xl leading-[1.55] text-gray-300 max-w-[64ch]"
               style={{ ["--i" as string]: 2 }}
             >
               PotenciApp es un estudio de desarrollo de software con oficina en {COMPANY.address.street}, Baradero,
@@ -128,7 +129,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
               mismo contrato, el mismo precio cerrado y la misma garantía de {COMPANY.warrantyYears} años por escrito.
             </p>
             <div
-              className="ed-rise col-span-12 lg:col-span-9 lg:col-start-4 flex flex-col sm:flex-row flex-wrap gap-4"
+              className="ed-rise col-span-12 flex flex-col sm:flex-row flex-wrap gap-4"
               style={{ ["--i" as string]: 3 }}
             >
               <a
@@ -156,7 +157,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
 
         {/* Services */}
         <section className="bg-gray-900 border-y border-gray-800">
-          <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
+          <div className="mx-auto max-w-[1280px] px-4 md:px-8 py-16 lg:py-24">
             <Reveal className="grid grid-cols-12 gap-x-6 gap-y-10">
               <div className="ed-rise col-span-12 lg:col-span-4 lg:sticky lg:top-28 self-start">
                 <SectionIndex n="01" label="Qué hacemos" />
@@ -167,7 +168,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
                     <Link href={servicioPath(s.slug)} className="group grid grid-cols-[2.5rem_1fr] gap-x-4 py-5">
                       <span className="ed-label text-gray-400 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
                       <span>
-                        <span className="block font-ed-display text-lg lg:text-[22px] font-medium tracking-[-0.02em] group-hover:underline decoration-brand-green decoration-[3px] underline-offset-[6px]">
+                        <span className="block font-ed-display text-lg lg:text-[22px] font-semibold tracking-[-0.02em] group-hover:underline decoration-brand-green decoration-[3px] underline-offset-[6px]">
                           {s.name}
                         </span>
                         <span className="mt-1 block font-ed-sans text-[15px] leading-[1.55] text-gray-300">{s.intro}</span>
@@ -181,7 +182,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
         </section>
 
         {/* Remote process */}
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
+        <section className="mx-auto max-w-[1280px] px-4 md:px-8 py-16 lg:py-24">
           <Reveal>
             <div className="ed-rise">
               <SectionIndex n="02" label="Cómo trabajamos a distancia" />
@@ -190,7 +191,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
               {REMOTE.map((r, i) => (
                 <div key={r.title} className="ed-rise" style={{ ["--i" as string]: i + 1 }}>
                   <p className="ed-label text-gray-400 tabular-nums">{String(i + 1).padStart(2, "0")}</p>
-                  <h2 className="mt-2 font-ed-display text-xl font-medium tracking-[-0.02em] leading-[1.15]">{r.title}</h2>
+                  <h3 className="mt-2 font-ed-display text-xl font-semibold tracking-[-0.02em] leading-[1.15]">{r.title}</h3>
                   <p className="mt-3 font-ed-sans text-[16px] leading-[1.6] text-gray-300">{r.desc}</p>
                 </div>
               ))}
@@ -200,7 +201,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
 
         {/* In person */}
         <section className="bg-black border-y border-gray-800">
-          <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-14 lg:py-20">
+          <div className="mx-auto max-w-[1280px] px-4 md:px-8 py-14 lg:py-20">
             <SectionIndex n="03" label="Donde atendemos en persona" />
             <p className="mt-6 font-ed-sans text-[16px] leading-[1.6] text-gray-300 max-w-[60ch]">
               Desde nuestra oficina de {COMPANY.address.street}, Baradero, vamos a tu negocio en la zona norte de la
@@ -216,7 +217,7 @@ export default async function ArgentinaPage({ params }: PageProps) {
         </section>
 
         {/* FAQ */}
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
+        <section className="mx-auto max-w-[1280px] px-4 md:px-8 py-16 lg:py-24">
           <Reveal className="grid grid-cols-12 gap-x-6 gap-y-10">
             <div className="ed-rise col-span-12 lg:col-span-4 lg:sticky lg:top-28 self-start">
               <SectionIndex n="04" label="Preguntas frecuentes" />
@@ -226,23 +227,10 @@ export default async function ArgentinaPage({ params }: PageProps) {
                 </Link>
               </p>
             </div>
-            <ol className="col-span-12 lg:col-span-8 border-t border-gray-100/35">
-              {FAQ.map((f, i) => (
-                <li
-                  key={f.q}
-                  className="ed-rise grid grid-cols-[2.5rem_1fr] gap-x-4 border-b border-gray-800 py-6"
-                  style={{ ["--i" as string]: i + 1 }}
-                >
-                  <span className="ed-label text-gray-400 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
-                  <div>
-                    <h3 className="font-ed-display text-lg lg:text-[22px] font-medium tracking-[-0.02em] leading-[1.25]">{f.q}</h3>
-                    <p className="mt-3 font-ed-sans text-[16px] leading-[1.65] text-gray-300 max-w-[68ch]">{f.a}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
+            <FaqList items={FAQ} className="ed-rise col-span-12 lg:col-span-8" />
           </Reveal>
         </section>
+        <ClosingCta waUrl={whatsAppUrl("Hola PotenciApp, quiero una propuesta para mi negocio.")} />
       </main>
 
       <Footer />

@@ -6,14 +6,15 @@ import { createElement, useEffect, useRef, useState, type CSSProperties, type Re
  * Adds `ed-in` to its element once it scrolls into view; the CSS in
  * globals.css (.ed-line, .ed-rise, .ed-mask, .ed-rule-draw, .ed-mark) does
  * the motion. One observer per element, disconnected after the first hit,
- * so there is no per-frame work. `immediate` reveals on mount (above the fold).
+ * so there is no per-frame work. `immediate` (above the fold) is revealed in the
+ * server HTML itself, so the headline does not wait for JavaScript.
  *
  * threshold 0: a block taller than the viewport would otherwise never reach a
  * ratio like 0.18 and stay hidden; the negative bottom margin keeps it from
  * firing while the block is still a sliver at the fold.
  *
  * Without JS, or with prefers-reduced-motion, content is still visible: the
- * reduced-motion rules neutralise the hidden start states.
+ * hidden start states only apply when scripting is on and motion is allowed.
  */
 export function Reveal({
   as = "div",
@@ -37,7 +38,7 @@ export function Reveal({
   const ref = useRef<HTMLElement>(null)
   // Kept in state (not classList) so a re-render with a new className
   // cannot wipe the revealed state.
-  const [shown, setShown] = useState(false)
+  const [shown, setShown] = useState(immediate)
 
   useEffect(() => {
     const el = ref.current
@@ -50,9 +51,9 @@ export function Reveal({
       const y = Number(new URLSearchParams(window.location.search).get("y") ?? 0)
       if (y) setTimeout(() => window.scrollTo({ top: y, behavior: "instant" }), 600)
     }
-    if (immediate || forced || !("IntersectionObserver" in window)) {
+    if (forced || !("IntersectionObserver" in window)) {
       // setTimeout, not rAF: rAF never fires in a background tab, which would
-      // leave above-the-fold content hidden until the tab is focused.
+      // leave content hidden until the tab is focused.
       const id = setTimeout(() => setShown(true), 30)
       return () => clearTimeout(id)
     }
@@ -67,9 +68,9 @@ export function Reveal({
     )
     io.observe(el)
     return () => io.disconnect()
-  }, [immediate, threshold, shown])
+  }, [threshold, shown])
 
-  return createElement(as, { ref, className: shown ? `${className} ed-in` : className, style, ...rest }, children)
+  return createElement(as, { ref, className: `${className}${shown ? " ed-in" : ""}${immediate ? " ed-now" : ""}`, style, ...rest }, children)
 }
 
 /** A headline line that rises out of its own mask; `i` staggers lines. */
@@ -81,12 +82,17 @@ export function Line({ i = 0, children }: { i?: number; children: ReactNode }) {
   )
 }
 
-/** Mono section index: "§ 02 — Soluciones". */
-export function SectionIndex({ n, label, className = "" }: { n: string; label: string; className?: string }) {
+/**
+ * Heading of a section on the inner pages. `n="§"` marks the page's own label
+ * above the h1, which stays small; the number itself is no longer drawn.
+ */
+export function SectionIndex({ n, label, className = "" }: { n?: string; label: string; className?: string }) {
+  if (n === "§") return <p className={`ed-label text-brand-green ${className}`}>{label}</p>
   return (
-    <p className={`ed-label flex items-center gap-3 text-gray-400 ${className}`}>
-      <span className="text-brand-green tabular-nums">{n}</span>
-      <span>{label}</span>
-    </p>
+    <h2
+      className={`font-ed-display text-[clamp(1.5rem,2.6vw,2.25rem)] font-bold leading-[1.15] tracking-[-0.03em] text-balance ${className}`}
+    >
+      {label}
+    </h2>
   )
 }

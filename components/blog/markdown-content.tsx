@@ -50,7 +50,7 @@ function parseInline(text: string): React.ReactNode {
       return (
         <code
           key={index}
-          className="px-1.5 py-0.5 mx-0.5 rounded-md bg-[#161616] text-[#22F23A] font-mono text-sm border border-[#222222]"
+          className="px-1.5 py-0.5 mx-0.5 rounded-none bg-[#161616] text-[#22F23A] font-mono text-sm border border-[#222222]"
         >
           {codeText}
         </code>
@@ -114,13 +114,13 @@ function CodeBlock({ code, language }: { code: string; language?: string }) {
   }
 
   return (
-    <div className="relative my-6 rounded-2xl overflow-hidden border border-[#1A1A1A] bg-[#0A0A0A] shadow-2xl">
+    <div className="relative my-6 rounded-none overflow-hidden border border-[#1A1A1A] bg-[#0A0A0A] shadow-2xl">
       <div className="flex items-center justify-between px-4 py-2.5 bg-[#111111] border-b border-[#1A1A1A] text-xs font-mono text-gray-400">
         <div className="flex items-center gap-2">
           <div className="flex gap-1.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
-            <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
-            <span className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
+            <span className="w-2.5 h-2.5 rounded-none bg-red-500/80" />
+            <span className="w-2.5 h-2.5 rounded-none bg-yellow-500/80" />
+            <span className="w-2.5 h-2.5 rounded-none bg-green-500/80" />
           </div>
           <span className="ml-2 uppercase tracking-wider text-gray-400 text-[11px]">
             {language || "code"}
@@ -128,7 +128,7 @@ function CodeBlock({ code, language }: { code: string; language?: string }) {
         </div>
         <button
           onClick={handleCopy}
-          className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#1A1A1A] hover:bg-[#252525] text-gray-300 hover:text-white transition text-[11px]"
+          className="flex items-center gap-1.5 px-2.5 py-1 rounded-none bg-[#1A1A1A] hover:bg-[#252525] text-gray-300 hover:text-white transition text-[11px]"
         >
           {copied ? (
             <>
@@ -170,7 +170,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
               src={imageMatch[2]}
               alt={imageMatch[1]}
               loading="lazy"
-              className="my-6 w-full rounded-2xl border border-[#1A1A1A]"
+              className="my-6 w-full rounded-none border border-[#1A1A1A]"
             />
           )
         }
@@ -207,7 +207,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
           return (
             <blockquote
               key={blockIndex}
-              className="relative p-5 my-6 rounded-2xl bg-[#111111]/90 border-l-4 border-l-[#22F23A] border-y border-r border-[#1A1A1A] whitespace-pre-line text-gray-200 italic font-medium leading-relaxed shadow-lg"
+              className="relative p-5 my-6 rounded-none bg-[#111111]/90 border-l-4 border-l-[#22F23A] border-y border-r border-[#1A1A1A] whitespace-pre-line text-gray-200 italic font-medium leading-relaxed shadow-lg"
             >
               <div className="absolute top-2 right-4 text-4xl text-[#22F23A]/10 font-serif select-none pointer-events-none">
                 “
@@ -235,7 +235,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
             <ul key={blockIndex} className="my-4 space-y-2.5 pl-2">
               {items.map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-gray-300">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#22F23A] mt-2.5 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-none bg-[#22F23A] mt-2.5 shrink-0" />
                   <span>{parseInline(item)}</span>
                 </li>
               ))}
@@ -256,7 +256,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
             <ol key={blockIndex} className="my-4 space-y-3 pl-2">
               {items.map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-gray-300">
-                  <span className="flex items-center justify-center w-6 h-6 rounded-lg bg-[#161616] border border-[#22F23A]/40 text-[#22F23A] font-mono text-xs font-bold shrink-0 mt-0.5">
+                  <span className="flex items-center justify-center w-6 h-6 rounded-none bg-[#161616] border border-[#22F23A]/40 text-[#22F23A] font-mono text-xs font-bold shrink-0 mt-0.5">
                     {item.num}
                   </span>
                   <div className="flex-1">{parseInline(item.text)}</div>
@@ -285,7 +285,7 @@ export function MarkdownContent({ content, className = "" }: MarkdownContentProp
           const head = cells(tableLines[0])
           const rows = tableLines.slice(2).map(cells)
           return (
-            <div key={blockIndex} className="my-6 overflow-x-auto rounded-2xl border border-[#1A1A1A]">
+            <div key={blockIndex} className="my-6 overflow-x-auto rounded-none border border-[#1A1A1A]">
               <table className="w-full border-collapse text-left text-sm sm:text-base">
                 <thead>
                   <tr className="bg-[#111111]">

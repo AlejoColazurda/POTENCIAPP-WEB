@@ -1,21 +1,22 @@
 {
   "meta": {
-    "title": "PotenciApp | Software, ciberseguridad e infraestructura con contrato y garantía",
-    "description": "Software, tiendas online y marketing para que tu negocio venda más: apps iOS y Android, sistemas, tiendas a medida, en Tiendanube, Empretienda y Mercado Libre, anuncios en Meta Ads, Google Ads y Mercado Libre Ads, IA y ciberseguridad. Contrato, precio cerrado, factura y garantía.",
-    "ogTitle": "PotenciApp | Software que se firma, se entrega y se garantiza.",
-    "ogDescription": "Apps, e-commerce, sistemas, ciberseguridad e infraestructura cloud. Contrato, precio cerrado, factura y garantía por escrito."
+    "title": "PotenciApp | Páginas web, tiendas online, apps y sistemas a medida",
+    "description": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor. Contrato, precio cerrado, factura y 2 años de garantía.",
+    "ogTitle": "PotenciApp | Páginas web, tiendas online, apps y sistemas a medida",
+    "ogDescription": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor. Contrato, precio cerrado, factura y 2 años de garantía."
   },
   "megaMenu": {
     "servicesLabel": "Servicios",
     "companyLabel": "Empresa",
     "allServices": "Ver todos los servicios",
     "unsure": "¿No sabés por dónde empezar?",
-    "featuredLabel": "Proyecto en vivo",
+    "featuredLabel": "Proyecto destacado",
+    "featuredDesc": "Web y cotizador para una fábrica",
     "promise": "Contrato, precio cerrado y factura. Todo por escrito.",
     "promiseCta": "Qué exigirnos antes de contratar",
     "groups": {
       "desarrollo": "Desarrollo",
-      "ventas": "Ventas y redes",
+      "ventas": "Marketing y ventas",
       "tecnologia": "Tecnología y seguridad",
       "trabajo": "Cómo trabajamos",
       "donde": "Dónde estamos",
@@ -24,27 +25,27 @@
     "services": {
       "sitios": {
         "title": "Páginas web",
-        "desc": "Que te consiguen clientes"
+        "desc": "Para que te encuentren y te escriban"
       },
       "ecommerce": {
         "title": "Tiendas online",
-        "desc": "A medida o en tu plataforma"
+        "desc": "A medida o en Tiendanube y otras"
       },
       "apps": {
         "title": "Apps móviles",
-        "desc": "iOS y Android, publicadas"
+        "desc": "Para iPhone y Android"
       },
       "sistemas": {
         "title": "Sistemas a medida",
-        "desc": "Ventas, stock y gestión"
+        "desc": "Ventas, stock y gestión en un solo lugar"
       },
       "redes": {
-        "title": "Community manager",
-        "desc": "Tus redes, con precio fijo"
+        "title": "Redes sociales",
+        "desc": "Community manager con precio fijo"
       },
       "marketing": {
-        "title": "Meta Ads y Google Ads",
-        "desc": "Anuncios medidos peso por peso"
+        "title": "Publicidad online",
+        "desc": "Meta Ads y Google Ads"
       },
       "mercadolibre": {
         "title": "Mercado Libre",
@@ -56,45 +57,45 @@
       },
       "ciberseguridad": {
         "title": "Ciberseguridad",
-        "desc": "Auditorías, accesos y backups"
+        "desc": "Auditorías, accesos y copias de seguridad"
       },
       "infraestructura": {
-        "title": "Infraestructura y cloud",
-        "desc": "Servidores, AWS y Docker"
+        "title": "Servidores y nube",
+        "desc": "Instalación, monitoreo y mantenimiento"
       },
       "consultoria": {
-        "title": "Arquitectura y consultoría",
-        "desc": "Qué construir y cómo"
+        "title": "Consultoría técnica",
+        "desc": "Qué construir y qué conviene comprar"
       }
     },
     "company": {
       "proceso": {
-        "title": "Proceso",
-        "desc": "Los pasos de cada proyecto"
+        "title": "Cómo es un proyecto",
+        "desc": "De la primera charla a la entrega"
       },
       "garantia": {
-        "title": "Garantía",
-        "desc": "Lo que va en el contrato"
+        "title": "Contrato y garantía",
+        "desc": "Precio cerrado y 2 años de garantía"
       },
       "confianza": {
         "title": "Antes de contratarnos",
-        "desc": "Qué pedirnos y verificar"
+        "desc": "Qué pedirnos y cómo verificarlo"
       },
       "faq": {
         "title": "Preguntas frecuentes",
-        "desc": "Precios, contrato y garantía"
+        "desc": "Precios, factura y forma de trabajo"
       },
       "baradero": {
-        "title": "Baradero",
-        "desc": "Nuestra oficina, Anchorena 1294"
+        "title": "Oficina en Baradero",
+        "desc": "Anchorena 1294"
       },
       "argentina": {
-        "title": "Toda Argentina",
-        "desc": "A distancia, en todo el país"
+        "title": "Todo el país",
+        "desc": "Por WhatsApp y videollamada"
       },
       "whatsapp": {
         "title": "WhatsApp",
-        "desc": "Escribinos directo"
+        "desc": "+54 9 3329 613035"
       },
       "reunion": {
         "title": "Agendar una reunión",
@@ -111,7 +112,7 @@
     "proceso": "Proceso",
     "faq": "FAQ",
     "ctaShort": "Hablemos",
-    "ctaLong": "Pedir propuesta",
+    "ctaLong": "Coordinar reunión",
     "menu": "Menú",
     "close": "Cerrar",
     "garantia": "Garantía",
@@ -124,8 +125,13 @@
   "home": {
     "hero": {
       "title": "Contanos el problema.<br></br>Nosotros nos ocupamos de la <v>solución.</v>",
-      "text": "Tecnología y marketing para que tu empresa venda más y trabaje mejor.",
-      "projects": "Ver proyectos"
+      "text": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor.",
+      "projects": "Ver proyectos",
+      "proof": [
+        "+40 proyectos entregados",
+        "Precio cerrado",
+        "2 años de garantía"
+      ]
     },
     "problema": {
       "title": "¿Te suena?",
@@ -157,6 +163,12 @@
           "text": "Precio, fechas y garantía por escrito."
         }
       }
+    },
+    "video": {
+      "title": "Conocenos en <v>38 segundos.</v>",
+      "text": "Qué hacemos, cómo trabajamos y algunos de los proyectos que ya están funcionando.",
+      "label": "Video de presentación de PotenciApp",
+      "play": "Reproducir el video de presentación, con sonido"
     },
     "servicios": {
       "title": "Todo esto podemos hacer por vos.",
@@ -191,8 +203,18 @@
       "title": "No te vendemos un servicio. <v>Resolvemos tu problema.</v>",
       "text": "Primero entendemos qué te frena. Después ponemos a trabajar todas las herramientas que tenemos a nuestro alcance hasta darte la solución."
     },
+    "whatsapp": {
+      "label": "Tech Provider de WhatsApp Business",
+      "title": "Meta nos aprobó como proveedor de tecnología.",
+      "text": "Conectamos el WhatsApp de tu empresa a un solo sistema para todo tu equipo. La cuenta, los números y los contactos siguen siendo tuyos.",
+      "agents": "También creamos agentes de IA para WhatsApp, Telegram, Instagram y todas tus redes sociales.",
+      "cta": "Cómo funciona",
+      "waMessage": "Hola PotenciApp, quiero conectar el WhatsApp de mi empresa para atender en equipo.",
+      "legal": "WhatsApp y Meta son marcas de Meta Platforms, Inc. PotenciApp es una empresa independiente."
+    },
     "proyectos": {
       "title": "Proyectos reales, funcionando hoy.",
+      "text": "Están en línea ahora mismo. Abrilos, recorrelos y fijate cómo funcionan.",
       "count": "+40",
       "countLabel": "proyectos entregados",
       "items": {
@@ -223,8 +245,8 @@
           "text": "El número que aceptás no se mueve."
         },
         "garantia": {
-          "title": "Garantía",
-          "text": "Lo que falle se corrige sin cargo, por el plazo del contrato."
+          "title": "2 años de garantía",
+          "text": "Si algo de lo que desarrollamos falla, lo corregimos sin cargo."
         },
         "factura": {
           "title": "Factura",
@@ -386,7 +408,7 @@
       },
       {
         "q": "¿Qué cubre la garantía?",
-        "a": "Cualquier error o falla de lo que entregamos: lo corregimos sin cargo durante el período de garantía que fija el contrato. No cubre funcionalidades nuevas ni cambios de alcance, que se cotizan aparte."
+        "a": "Cualquier error o falla de lo que desarrollamos: lo corregimos sin cargo durante 2 años, y el plazo figura en el contrato. No cubre funcionalidades nuevas ni cambios de alcance, que se cotizan aparte."
       },
       {
         "q": "¿Emiten factura?",
@@ -409,6 +431,14 @@
         "a": "Sí. Tenemos cuentas de desarrollador verificadas y nos hacemos cargo del proceso completo: fichas, capturas, formularios de privacidad, builds firmados y actualizaciones."
       },
       {
+        "q": "¿Qué significa que sean Tech Provider de Meta?",
+        "a": "Que Meta nos aprobó como proveedor de tecnología de la plataforma de WhatsApp Business: podemos conectar el WhatsApp de tu empresa a nuestro sistema, con bandeja compartida, varios números, asignación de chats, plantillas y un asistente con IA opcional. Conectás tu propia cuenta, que sigue siendo tuya, y los cargos de Meta los pagás directo a Meta. PotenciApp es una empresa independiente: no es parte de Meta ni está respaldada por Meta."
+      },
+      {
+        "q": "¿Hacen agentes de IA para WhatsApp y redes sociales?",
+        "a": "Sí. Creamos agentes de IA para WhatsApp, Telegram, Instagram y el resto de tus redes sociales. Responden las consultas que se repiten, hablan solo de tu negocio, con límites claros, y derivan a una persona cuando hace falta."
+      },
+      {
         "q": "¿Cubren infraestructura, servidores y seguridad?",
         "a": "Sí, es una división propia. Arquitectura de software, Docker, AWS, VPS, redes, CI/CD, monitoreo y mantenimiento continuo, más auditorías de ciberseguridad, hardening, backups y certificados. Podemos hacernos cargo de tu infraestructura completa o convivir con tu proveedor actual."
       },
@@ -418,7 +448,7 @@
       },
       {
         "q": "¿Trabajan con negocios chicos o solo con empresas?",
-        "a": "Con los dos. En el portfolio hay desde un kiosco 24/7 y tiendas de ropa hasta una fábrica con 40 años de historia. El criterio no es el tamaño: es que el proyecto tenga un problema claro para resolver."
+        "a": "Con los dos. En el portfolio hay desde una barbería y tiendas de ropa hasta una fábrica con 40 años de historia. El criterio no es el tamaño: es que el proyecto tenga un problema claro para resolver."
       }
     ]
   },
@@ -439,7 +469,7 @@
     "ctaBookingHint": "Elegí día y hora en nuestra agenda"
   },
   "footer": {
-    "tagline": "Software a medida para empresas y comercios: apps, e-commerce y sistemas internos. Con contrato, precio cerrado, factura y garantía por escrito.",
+    "tagline": "Páginas web, tiendas online, apps, sistemas y publicidad para empresas y comercios. Con contrato, precio cerrado, factura y garantía por escrito.",
     "operamos": "Operamos desde",
     "operamosValue": "Baradero, Buenos Aires · Remoto · Clientes en el exterior",
     "soluciones": "Soluciones",

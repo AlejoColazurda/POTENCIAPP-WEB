@@ -8,6 +8,8 @@ import type { ProjectKey } from "@/lib/projects"
  * Copy rules: only claims the home page already makes or the founder has
  * confirmed. No prices, no delivery times in days, no partner badges (ad
  * accounts are "verificadas", not Meta/Google Partner), no client counts.
+ * "Tech Provider" of the WhatsApp Business Platform is a real status (approved
+ * by Meta in December 2026), but it is not Meta Business Partner.
  */
 
 export type Item = { title: string; desc: string }
@@ -127,7 +129,7 @@ export const SERVICIOS: Servicio[] = [
       { title: "Marcas de indumentaria, deco y regionales", desc: "Que necesitan buenas fotos, talles y variantes, y envíos a todo el país." },
       { title: "Negocios con local físico", desc: "Que quieren vender también fuera del horario del local." },
     ],
-    projects: ["maxikiosco", "lachola", "newbaby", "mistersandwich"],
+    projects: ["lachola", "newbaby", "mistersandwich", "maxikiosco"],
     faq: [
       {
         q: "¿Me conviene una tienda a medida o Tiendanube?",
@@ -139,7 +141,7 @@ export const SERVICIOS: Servicio[] = [
       },
       {
         q: "¿Puedo ver tiendas que hayan hecho?",
-        a: "Sí. Maxikiosco 24/7, La Chola, New Baby y Mister Sandwich están en vivo y vendiendo. Podés abrirlas y comprar como cualquier cliente.",
+        a: "Sí. La Chola, New Baby y Mister Sandwich están en vivo y vendiendo. Podés abrirlas y comprar como cualquier cliente.",
       },
       {
         q: "¿También pueden publicar mis productos en Mercado Libre?",
@@ -213,7 +215,7 @@ export const SERVICIOS: Servicio[] = [
       { title: "Empresas con personal en la calle", desc: "Que cargan datos, fotos y firmas sin papel." },
       { title: "Emprendedores con una idea de producto", desc: "Que necesitan una primera versión funcionando para validar." },
     ],
-    projects: ["maxikiosco", "losincreibles"],
+    projects: ["losincreibles", "maxikiosco"],
     faq: [
       {
         q: "¿La app queda a mi nombre en las tiendas?",
@@ -476,13 +478,14 @@ export const SERVICIOS: Servicio[] = [
     serviceType: "Inteligencia artificial aplicada y automatización de procesos",
     metaTitle: "IA aplicada y automatización de procesos para empresas | PotenciApp",
     metaDescription:
-      "Asistentes con IA para atención y ventas, y automatizaciones que conectan lo que ya usás (WhatsApp, planillas, CRM, e-commerce). Para pymes y empresas de Argentina.",
+      "Agentes de IA para WhatsApp, Telegram, Instagram y todas tus redes, y automatizaciones que conectan lo que ya usás. Para pymes y empresas de Argentina.",
     h1: "IA y automatizaciones que ahorran horas reales.",
     accent: "Sin cambiar todo lo que ya usás.",
     intro:
       "La inteligencia artificial sirve cuando resuelve una tarea concreta: responder consultas frecuentes, calificar clientes, resumir documentos, cargar datos. Diseñamos asistentes y automatizaciones que se conectan con tus herramientas actuales, como WhatsApp, planillas, tu CRM o tu tienda, para que el equipo deje de hacer a mano lo que una máquina hace mejor.",
     includes: [
-      { title: "Asistentes de atención y ventas", desc: "Responden consultas frecuentes y derivan a una persona cuando hace falta." },
+      { title: "Agentes de IA en todas tus redes", desc: "Atienden en WhatsApp, Telegram, Instagram y el resto de tus redes sociales, y derivan a una persona cuando hace falta." },
+      { title: "WhatsApp para todo el equipo", desc: "Somos Tech Provider de la plataforma de WhatsApp Business: bandeja compartida, varios números, chats asignados y plantillas, con tu propia cuenta." },
       { title: "Automatización de procesos", desc: "Flujos que conectan formularios, planillas, correo, WhatsApp y sistemas." },
       { title: "Procesamiento de documentos", desc: "Extraer datos de facturas, remitos o pedidos y cargarlos donde corresponde." },
       { title: "Reportes automáticos", desc: "El resumen semanal de ventas o stock, sin que nadie lo arme a mano." },
@@ -495,6 +498,10 @@ export const SERVICIOS: Servicio[] = [
     ],
     projects: [],
     faq: [
+      {
+        q: "¿Cómo conectan el WhatsApp de mi empresa?",
+        a: "Con tu propia cuenta de WhatsApp Business, mediante el proceso de registro de Meta. Meta nos aprobó como proveedor de tecnología (Tech Provider) de esa plataforma. La cuenta, los números y los contactos siguen siendo tuyos, podés desconectarte cuando quieras y los cargos de Meta los pagás directo a Meta. PotenciApp es una empresa independiente: no es parte de Meta ni está respaldada por Meta.",
+      },
       {
         q: "¿La IA va a responder cualquier cosa a mis clientes?",
         a: "No. La configuramos para responder solo sobre tu negocio, con límites claros, y para derivar a una persona cuando la consulta lo requiere.",

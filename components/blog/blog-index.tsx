@@ -9,11 +9,11 @@ import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
 import { whatsAppUrl } from "@/lib/site"
 import { PUBLIC_BLOG_CATEGORIES } from "@/lib/blog/categories"
-import type { BlogCategory, BlogPost } from "@/lib/blog/types"
+import type { BlogCategory, BlogCardPost } from "@/lib/blog/types"
 import { BlogCard } from "./blog-card"
 
 interface BlogIndexProps {
-  initialPosts: BlogPost[]
+  initialPosts: BlogCardPost[]
   locale: string
 }
 
@@ -52,7 +52,7 @@ export function BlogIndex({ initialPosts }: BlogIndexProps) {
 
   if (initialPosts.length === 0) {
     return (
-      <Empty className="rounded-2xl border border-[#1A1A1A] bg-[#111111]">
+      <Empty className="rounded-none border border-[#1A1A1A] bg-[#111111]">
         <EmptyHeader>
           <EmptyTitle className="text-[#F5F5F5]">{t("emptyCatalogTitle")}</EmptyTitle>
           <EmptyDescription className="text-[#B8B8B8]">{t("emptyCatalogBody")}</EmptyDescription>
@@ -83,7 +83,7 @@ export function BlogIndex({ initialPosts }: BlogIndexProps) {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder={t("searchPlaceholder")}
-            className="h-11 min-h-11 w-full rounded-xl border-[#1A1A1A] bg-[#111111] pl-10 text-[#F5F5F5] placeholder:text-[#B8B8B8]"
+            className="h-11 min-h-11 w-full rounded-none border-[#1A1A1A] bg-[#111111] pl-10 text-[#F5F5F5] placeholder:text-[#B8B8B8]"
           />
           {searchQuery ? (
             <button
@@ -100,7 +100,7 @@ export function BlogIndex({ initialPosts }: BlogIndexProps) {
           <button
             type="button"
             onClick={() => setSelectedCategory("all")}
-            className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-xl border px-4 text-sm font-semibold transition ${
+            className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-none border px-4 text-sm font-semibold transition ${
               selectedCategory === "all"
                 ? "border-[#22F23A] bg-[#22F23A] text-black"
                 : "border-[#1A1A1A] bg-[#111111] text-[#B8B8B8] hover:text-[#F5F5F5]"
@@ -116,7 +116,7 @@ export function BlogIndex({ initialPosts }: BlogIndexProps) {
                 key={catKey}
                 type="button"
                 onClick={() => setSelectedCategory(catKey)}
-                className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-xl border px-4 text-sm font-semibold transition ${
+                className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-none border px-4 text-sm font-semibold transition ${
                   isSelected
                     ? "border-[#22F23A] bg-[#22F23A] text-black"
                     : "border-[#1A1A1A] bg-[#111111] text-[#B8B8B8] hover:text-[#F5F5F5]"
@@ -131,17 +131,17 @@ export function BlogIndex({ initialPosts }: BlogIndexProps) {
 
       {filteredPosts.length > 0 && featured ? (
         <div className="space-y-8">
-          <BlogCard post={featured} featured />
+          <BlogCard post={featured} featured as="h2" />
           {rest.length > 0 ? (
             <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
               {rest.map((post) => (
-                <BlogCard key={post.slug} post={post} />
+                <BlogCard key={post.slug} post={post} as="h2" />
               ))}
             </div>
           ) : null}
         </div>
       ) : (
-        <Empty className="rounded-2xl border border-[#1A1A1A] bg-[#111111]">
+        <Empty className="rounded-none border border-[#1A1A1A] bg-[#111111]">
           <EmptyHeader>
             <EmptyTitle className="text-[#F5F5F5]">{t("emptyTitle")}</EmptyTitle>
             <EmptyDescription className="text-[#B8B8B8]">{t("emptyBody")}</EmptyDescription>

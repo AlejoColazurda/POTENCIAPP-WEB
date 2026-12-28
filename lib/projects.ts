@@ -24,14 +24,6 @@ export type Project = {
  */
 export const PROJECTS: Project[] = [
   {
-    key: "maxikiosco",
-    url: "https://maxikiosco247.com.ar",
-    image: "/demos/maxikiosco.webp",
-    live: true,
-    handle: "maxikiosco247.com.ar",
-    tags: ["PWA", "E-commerce", "Mercado Pago"],
-  },
-  {
     key: "lachola",
     url: "https://www.lachola.ar",
     image: "/demos/lachola.webp",
@@ -120,6 +112,14 @@ export const PROJECTS: Project[] = [
     tags: ["Corporativa", "Gallery", "WhatsApp API"],
   },
   {
+    key: "maxikiosco",
+    url: "https://maxikiosco247.com.ar",
+    image: "/demos/maxikiosco.webp",
+    live: true,
+    handle: "maxikiosco247.com.ar",
+    tags: ["PWA", "E-commerce", "Mercado Pago"],
+  },
+  {
     key: "jazcal",
     url: `${DEMOS_INDEX}/web/jazcal-software/`,
     image: "/demos/jazcal.webp",
@@ -148,3 +148,6 @@ export const PROJECTS: Project[] = [
     tags: ["Showroom", "Gallery", "WhatsApp API"],
   },
 ]
+
+/** The one project the Servicios menu shows on every page. */
+export const FEATURED_PROJECT = PROJECTS.find((p) => p.key === "gisbert")!

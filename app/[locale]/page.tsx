@@ -11,13 +11,16 @@ import {
   PromiseSlide,
   ServicesSlide,
   StepsSlide,
+  VideoSlide,
+  WhatsAppBand,
   WrittenSlide,
 } from "@/components/home/slides"
 import { faqJsonLd, websiteJsonLd } from "@/lib/company"
 
 /**
- * The home page is the commercial deck, slide by slide: the problem, what you
- * gain, what we do, proof, commitments, how to start and contact.
+ * The home page is the commercial deck, slide by slide: the problem, what we
+ * do, proof, what you gain, commitments, how to start and contact. Proof comes
+ * right after the services: it is what a visitor checks first.
  */
 export default async function HomePage({
   params,
@@ -43,10 +46,12 @@ export default async function HomePage({
       <main>
         <HeroSlide />
         <ProblemSlide />
-        <GainsSlide />
         <ServicesSlide />
-        <PromiseSlide />
         <ProjectsSlide />
+        <PromiseSlide />
+        <WhatsAppBand />
+        <GainsSlide />
+        <VideoSlide />
         <WrittenSlide />
         <StepsSlide />
         <FaqSlide />

@@ -14,7 +14,7 @@ interface SocialShareBarProps {
 }
 
 const shareBtn =
-  "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-[#1A1A1A] bg-[#111111] px-3 text-sm font-medium text-[#F5F5F5] transition hover:border-[#22F23A]/40 hover:text-white"
+  "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-none border border-[#1A1A1A] bg-[#111111] px-3 text-sm font-medium text-[#F5F5F5] transition hover:border-[#22F23A]/40 hover:text-white"
 
 export function SocialShareBar({ post, className = "" }: SocialShareBarProps) {
   const [copied, setCopied] = useState(false)

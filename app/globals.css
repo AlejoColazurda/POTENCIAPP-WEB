@@ -76,6 +76,14 @@
   --radius: 0.75rem;
 }
 
+/* Public site: the shared utilities (font-sans, font-display, font-mono)
+   resolve to its two typefaces, so /admin's fonts are never downloaded. */
+.site {
+  --font-inter: var(--font-inter-tight);
+  --font-space-grotesk: var(--font-unbounded);
+  --font-jetbrains-mono: var(--font-inter-tight);
+}
+
 .dark {
   --background: #0A0A0A;
   --foreground: #F5F5F5;
@@ -359,38 +367,46 @@
 
 /* ---------- Reveals (driven by components/editorial/reveal.tsx) ---------- */
 
-/* Text line rising out of its own mask. */
-.ed-line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
-.ed-line > span {
-  display: block;
-  transform: translateY(105%);
-  transition: transform 1000ms cubic-bezier(0.19, 1, 0.22, 1);
-  transition-delay: calc(var(--i, 0) * 90ms);
+/* Only with JS: without it nothing would ever reveal the content. */
+@media (scripting: enabled) {
+  /* Text line rising out of its own mask. */
+  .ed-line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+  .ed-line > span {
+    display: block;
+    transform: translateY(105%);
+    transition: transform 1000ms cubic-bezier(0.19, 1, 0.22, 1);
+    transition-delay: calc(var(--i, 0) * 90ms);
+  }
+  .ed-in .ed-line > span { transform: none; }
+
+  /* Block fading up a few pixels. */
+  .ed-rise {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 800ms ease, transform 900ms cubic-bezier(0.19, 1, 0.22, 1);
+    transition-delay: calc(var(--i, 0) * 80ms);
+  }
+  .ed-in .ed-rise,
+  .ed-rise.ed-in { opacity: 1; transform: none; }
+
+  /* Image uncovered from bottom to top, settling from a slight zoom. */
+  .ed-mask { clip-path: inset(100% 0 0 0); transition: clip-path 1200ms cubic-bezier(0.77, 0, 0.18, 1); }
+  .ed-mask img { transform: scale(1.12); transition: transform 1600ms cubic-bezier(0.19, 1, 0.22, 1); }
+  .ed-in .ed-mask,
+  .ed-mask.ed-in { clip-path: inset(0 0 0 0); }
+  .ed-in .ed-mask img,
+  .ed-mask.ed-in img { transform: scale(1); }
+
+  /* Horizontal rule drawn left to right. */
+  .ed-rule-draw { transform: scaleX(0); transform-origin: left; transition: transform 1200ms cubic-bezier(0.77, 0, 0.18, 1); }
+  .ed-in .ed-rule-draw,
+  .ed-rule-draw.ed-in { transform: scaleX(1); }
 }
-.ed-in .ed-line > span { transform: none; }
 
-/* Block fading up a few pixels. */
-.ed-rise {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 800ms ease, transform 900ms cubic-bezier(0.19, 1, 0.22, 1);
-  transition-delay: calc(var(--i, 0) * 80ms);
-}
-.ed-in .ed-rise,
-.ed-rise.ed-in { opacity: 1; transform: none; }
-
-/* Image uncovered from bottom to top, settling from a slight zoom. */
-.ed-mask { clip-path: inset(100% 0 0 0); transition: clip-path 1200ms cubic-bezier(0.77, 0, 0.18, 1); }
-.ed-mask img { transform: scale(1.12); transition: transform 1600ms cubic-bezier(0.19, 1, 0.22, 1); }
-.ed-in .ed-mask,
-.ed-mask.ed-in { clip-path: inset(0 0 0 0); }
-.ed-in .ed-mask img,
-.ed-mask.ed-in img { transform: scale(1); }
-
-/* Horizontal rule drawn left to right. */
-.ed-rule-draw { transform: scaleX(0); transform-origin: left; transition: transform 1200ms cubic-bezier(0.77, 0, 0.18, 1); }
-.ed-in .ed-rule-draw,
-.ed-rule-draw.ed-in { transform: scaleX(1); }
+/* Above the fold (`<Reveal immediate>`): painted with the HTML, never hidden.
+   It only slides, because fading in from 0 would delay the largest paint. */
+.ed-now.ed-rise, .ed-now .ed-rise { animation: ed-settle 700ms cubic-bezier(0.19, 1, 0.22, 1) backwards; }
+@keyframes ed-settle { from { transform: translateY(14px); } }
 
 /* Proceso: progress rule filled by scroll where the browser supports it. */
 @supports (animation-timeline: view()) {
@@ -420,7 +436,7 @@
   .ed-line > span, .ed-rise, .ed-mask img { transform: none !important; opacity: 1 !important; }
   .ed-mask { clip-path: none !important; }
   .ed-rule-draw { transform: none !important; }
-  .ed-scroll-fill { animation: none !important; transform: none !important; }
+  .ed-scroll-fill, .ed-now.ed-rise, .ed-now .ed-rise { animation: none !important; transform: none !important; }
 }
 
 /* ---------- Parallax (CSS scroll-driven; static where unsupported) ---------- */
