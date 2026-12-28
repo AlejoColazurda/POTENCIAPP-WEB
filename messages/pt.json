@@ -154,6 +154,12 @@
         }
       }
     },
+    "video": {
+      "title": "Conheça a gente em <v>38 segundos.</v>",
+      "text": "O que fazemos, como trabalhamos e alguns dos projetos que já estão funcionando. Vídeo em espanhol.",
+      "label": "Vídeo de apresentação da PotenciApp, em espanhol",
+      "play": "Reproduzir o vídeo de apresentação, com som"
+    },
     "servicios": {
       "title": "Tudo isto podemos fazer por você.",
       "items": {
@@ -186,6 +192,15 @@
     "promesa": {
       "title": "Não vendemos um serviço. <v>Resolvemos seu problema.</v>",
       "text": "Primeiro entendemos o que trava você. Depois colocamos para trabalhar todas as ferramentas ao nosso alcance até entregar a solução."
+    },
+    "whatsapp": {
+      "label": "Tech Provider do WhatsApp Business",
+      "title": "A Meta nos aprovou como provedor de tecnologia.",
+      "text": "Conectamos o WhatsApp da sua empresa a um único sistema para toda a equipe. A conta, os números e os contatos continuam sendo seus.",
+      "agents": "Também criamos agentes de IA para WhatsApp, Telegram, Instagram e todas as suas redes sociais.",
+      "cta": "Fale com a gente",
+      "waMessage": "Olá PotenciApp, quero conectar o WhatsApp da minha empresa para atender em equipe.",
+      "legal": "WhatsApp e Meta são marcas da Meta Platforms, Inc. A PotenciApp é uma empresa independente."
     },
     "proyectos": {
       "title": "Projetos reais, funcionando hoje.",
@@ -403,6 +418,14 @@
       {
         "q": "Publicam apps na App Store e no Google Play?",
         "a": "Sim. Temos contas de desenvolvedor verificadas e cuidamos do processo completo: fichas, capturas, formulários de privacidade, builds assinados e atualizações."
+      },
+      {
+        "q": "O que significa ser Tech Provider da Meta?",
+        "a": "Que a Meta nos aprovou como provedor de tecnologia da plataforma WhatsApp Business: podemos conectar o WhatsApp da sua empresa ao nosso sistema, com caixa de entrada compartilhada, vários números, atribuição de conversas, modelos de mensagem e um assistente com IA opcional. Você conecta a sua própria conta, que continua sendo sua, e paga as cobranças da Meta diretamente à Meta. A PotenciApp é uma empresa independente: não faz parte da Meta nem é endossada por ela."
+      },
+      {
+        "q": "Vocês fazem agentes de IA para WhatsApp e redes sociais?",
+        "a": "Sim. Criamos agentes de IA para WhatsApp, Telegram, Instagram e as demais redes sociais da sua empresa. Eles respondem às perguntas que se repetem, falam apenas do seu negócio, com limites claros, e passam para uma pessoa quando necessário."
       },
       {
         "q": "Vocês cobrem infraestrutura, servidores e segurança?",

@@ -4,6 +4,7 @@ import { getLocale, getTranslations } from "next-intl/server"
 import { renderSVG } from "uqr"
 import { Link } from "@/i18n/navigation"
 import { ANCHOR, PhotoCard, SLIDE, SplitSlide, Title, WRAP, green } from "@/components/home/ui"
+import { IntroVideo } from "@/components/home/intro-video"
 import { ServicePickerButton } from "@/components/home/service-picker-button"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 import { COMPANY } from "@/lib/company"
@@ -130,6 +131,22 @@ export async function GainsSlide() {
   )
 }
 
+/** Black band between two white slides: the company video, on demand. */
+export async function VideoSlide() {
+  const t = await getTranslations("home.video")
+  return (
+    <section id="video" className={cn("bg-gray-950 text-white", ANCHOR)}>
+      <div className={cn(WRAP, "grid items-center gap-9 py-14 lg:grid-cols-[1fr_auto] lg:gap-16 lg:py-20")}>
+        <div>
+          <Title>{t.rich("title", { v: green })}</Title>
+          <p className="mt-5 max-w-[34ch] text-lg leading-[1.45] lg:mt-7 lg:text-[24px]">{t("text")}</p>
+        </div>
+        <IntroVideo label={t("label")} playLabel={t("play")} />
+      </div>
+    </section>
+  )
+}
+
 /**
  * Six cards cover every service. `services[0]` is where the card leads; the
  * rest only lend their anchor, because outside Spanish the menu links to
@@ -228,6 +245,60 @@ export async function PromiseSlide() {
       <div className={cn(WRAP, "relative pb-14 pt-28 lg:pb-16")}>
         <Title className="[&>span]:block">{t.rich("title", { v: green })}</Title>
         <p className="mt-5 max-w-[62ch] text-lg leading-[1.45] lg:mt-7 lg:text-[24px]">{t("text")}</p>
+      </div>
+    </section>
+  )
+}
+
+/**
+ * Tech Provider status on the WhatsApp Business Platform, plus AI agents.
+ * Never say "partner": that is a separate Meta program. Spanish links to the
+ * service page; the rest open WhatsApp.
+ *
+ * Meta requires approval for every use of its logo
+ * (https://www.meta.com/brand/resources/meta/my-request/): set this to false
+ * to publish without it. Its rules ask for the colour version and for clear
+ * space of twice its height on every side, hence the padded black panel.
+ */
+const SHOW_META_LOGO = true
+
+export async function WhatsAppBand() {
+  const t = await getTranslations("home.whatsapp")
+  const es = (await getLocale()) === "es"
+  const ctaClass = cn(BUTTON, "group shrink-0 justify-self-start bg-ink text-white hover:bg-black lg:col-start-2", SHOW_META_LOGO ? "lg:row-start-2 lg:justify-self-stretch lg:self-start" : "lg:row-start-1 lg:self-center")
+  const cta = (
+    <>
+      {t("cta")}
+      <ArrowRight aria-hidden className="h-5 w-5 transition-transform group-hover:translate-x-1" strokeWidth={2.25} />
+    </>
+  )
+
+  return (
+    <section id="whatsapp" className={cn("bg-brand-green text-ink [&_:focus-visible]:outline-ink", ANCHOR)}>
+      <div className={cn(WRAP, "py-12 lg:py-16")}>
+        <div className="grid gap-7 lg:grid-cols-[1fr_auto] lg:gap-x-12 lg:gap-y-4">
+          {SHOW_META_LOGO && (
+            <div className="flex justify-center bg-ink p-[62px] lg:col-start-2 lg:row-start-1 lg:self-end lg:p-20">
+              <Image src="/branding/meta.svg" alt="Meta" width={512} height={104} unoptimized className="h-auto w-[150px] lg:w-[190px]" />
+            </div>
+          )}
+          <div className={cn("lg:col-start-1 lg:row-start-1", SHOW_META_LOGO && "lg:row-span-2")}>
+            <p className="text-[17px] font-semibold leading-[1.3] lg:text-xl">{t("label")}</p>
+            <Title className="mt-3 max-w-[22ch] lg:text-[clamp(1.75rem,3.2vw,3rem)]">{t("title")}</Title>
+            <p className="mt-4 max-w-[58ch] text-lg leading-[1.45] lg:text-[22px]">{t("text")}</p>
+            <p className="mt-4 max-w-[52ch] text-lg font-semibold leading-[1.4] lg:text-[22px]">{t("agents")}</p>
+          </div>
+          {es ? (
+            <Link href={SERVICE_PATHS.ia} className={ctaClass}>
+              {cta}
+            </Link>
+          ) : (
+            <a href={whatsAppUrl(t("waMessage"))} target="_blank" rel="noopener noreferrer" className={ctaClass}>
+              {cta}
+            </a>
+          )}
+        </div>
+        <p className="mt-7 text-sm leading-[1.4] text-ink/80">{t("legal")}</p>
       </div>
     </section>
   )

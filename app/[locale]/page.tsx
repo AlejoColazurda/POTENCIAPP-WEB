@@ -11,6 +11,8 @@ import {
   PromiseSlide,
   ServicesSlide,
   StepsSlide,
+  VideoSlide,
+  WhatsAppBand,
   WrittenSlide,
 } from "@/components/home/slides"
 import { faqJsonLd, websiteJsonLd } from "@/lib/company"
@@ -44,8 +46,10 @@ export default async function HomePage({
         <HeroSlide />
         <ProblemSlide />
         <GainsSlide />
+        <VideoSlide />
         <ServicesSlide />
         <PromiseSlide />
+        <WhatsAppBand />
         <ProjectsSlide />
         <WrittenSlide />
         <StepsSlide />
