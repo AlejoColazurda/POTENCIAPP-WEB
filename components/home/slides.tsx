@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { ArrowRight, ArrowUpRight, CalendarDays, FileCheck, LockKeyhole, Plus, ReceiptText, ShieldCheck } from "lucide-react"
+import { ArrowRight, ArrowUpRight, CalendarDays, Check, FileCheck, LockKeyhole, Plus, ReceiptText, ShieldCheck } from "lucide-react"
 import { getLocale, getTranslations } from "next-intl/server"
 import { renderSVG } from "uqr"
 import { Link } from "@/i18n/navigation"
@@ -29,6 +29,7 @@ export async function HeroSlide() {
           alt=""
           fill
           priority
+          fetchPriority="high"
           sizes="(min-width: 1024px) 57vw, 100vw"
           className="object-cover object-[70%_center] lg:object-[62%_center]"
         />
@@ -70,6 +71,14 @@ export async function HeroSlide() {
               <ArrowRight aria-hidden className="h-5 w-5 sm:hidden" strokeWidth={2.25} />
             </a>
           </div>
+          <ul className="mt-6 flex flex-col gap-x-7 gap-y-1.5 text-[16px] font-medium leading-[1.35] sm:flex-row sm:flex-wrap lg:mt-9">
+            {(t.raw("proof") as string[]).map((item) => (
+              <li key={item} className="flex items-center gap-2">
+                <Check aria-hidden className="h-5 w-5 shrink-0 text-brand-green" strokeWidth={2.5} />
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
@@ -176,7 +185,7 @@ export async function ServicesSlide() {
 
   return (
     <section id="soluciones" className={cn(SLIDE, "bg-white text-ink")}>
-      <div className={cn(WRAP, "flex flex-1 flex-col pb-14 pt-6 lg:pb-8 lg:pt-28")}>
+      <div className={cn(WRAP, "flex flex-1 flex-col py-14 lg:pb-8 lg:pt-28")}>
         <Title>{t("title")}</Title>
         <ul className="mt-8 grid flex-1 auto-rows-fr gap-3 sm:grid-cols-2 lg:mt-10 lg:grid-cols-3 lg:gap-5">
           {SERVICES.map((s) => {
@@ -304,11 +313,12 @@ export async function WhatsAppBand() {
   )
 }
 
+/** The first one gets the large card: on desktop it takes four cells, so 12 projects fill 5 rows of 3. */
 const FEATURED: ProjectKey[] = [
   "gisbert", "losincreibles", "lachola",
   "celitatua", "entrecanes", "smiles",
   "kairo", "hidradock", "newbaby",
-  "castro", "maxikiosco", "mistersandwich",
+  "castro", "mistersandwich", "maxikiosco",
 ]
 
 export async function ProjectsSlide() {
@@ -317,10 +327,13 @@ export async function ProjectsSlide() {
   const projects = FEATURED.flatMap((key) => PROJECTS.find((p) => p.key === key) ?? [])
 
   return (
-    <section id="proyectos" className={cn(SLIDE, "bg-white text-ink")}>
+    <section id="proyectos" className={cn(SLIDE, "bg-gray-100 text-ink")}>
       <div className={cn(WRAP, "flex flex-1 flex-col py-14 lg:pb-10 lg:pt-28")}>
         <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
-          <Title className="max-w-[16ch] lg:text-[clamp(1.75rem,min(3.6vw,6.6svh),3.25rem)]">{t("title")}</Title>
+          <div>
+            <Title className="max-w-[16ch] lg:text-[clamp(1.75rem,min(3.6vw,6.6svh),3.25rem)]">{t("title")}</Title>
+            <p className="mt-4 max-w-[48ch] text-lg leading-[1.45] lg:text-xl">{t("text")}</p>
+          </div>
           <p className="flex items-center gap-4 bg-brand-green px-5 py-3 text-lg leading-[1.2]">
             <strong className="font-ed-display text-[40px] font-bold leading-none tracking-[-0.04em] lg:text-[50px]">
               {t("count")}
@@ -328,30 +341,46 @@ export async function ProjectsSlide() {
             <span className="max-w-[10ch]">{t("countLabel")}</span>
           </p>
         </div>
-        <ul className="mt-8 grid flex-1 auto-rows-fr grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-5">
-          {projects.map((p) => {
-            const name = tPortfolio(`${p.key}.title`)
+        <ul className="mt-8 grid grid-cols-2 gap-3 lg:mt-10 lg:grid-cols-3 lg:gap-5">
+          {projects.map((p, i) => {
+            const lead = i === 0
             return (
-              <li key={p.key} className="last:odd:col-span-2 lg:last:odd:col-span-1">
+              <li key={p.key} className={cn(lead && "col-span-2 lg:row-span-2", "last:col-span-2 lg:last:col-span-1")}>
                 <a
                   href={p.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex h-full flex-col border border-[#D9DCDF] transition-colors hover:border-ink"
+                  className="group flex h-full flex-col border border-[#D0D4D8] bg-white transition-colors hover:border-ink"
                 >
-                  <span className="relative block h-28 overflow-hidden bg-gray-100 sm:h-52 lg:h-auto lg:min-h-[130px] lg:flex-1">
+                  <span
+                    className={cn(
+                      "relative block overflow-hidden bg-gray-100",
+                      lead ? "aspect-[16/10] lg:aspect-auto lg:flex-1" : "aspect-[16/10]",
+                    )}
+                  >
                     <Image
                       src={p.image}
                       alt=""
                       fill
-                      sizes="(min-width: 1280px) 400px, (min-width: 1024px) 33vw, 50vw"
+                      sizes={
+                        lead
+                          ? "(min-width: 1280px) 800px, (min-width: 1024px) 66vw, 100vw"
+                          : "(min-width: 1280px) 400px, (min-width: 1024px) 33vw, 50vw"
+                      }
                       className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transform-none"
                     />
                   </span>
-                  <span className="flex items-start justify-between gap-2 px-3 py-2.5 text-[15px] leading-[1.3] lg:px-4 lg:text-[17px]">
+                  <span
+                    className={cn(
+                      "flex items-start justify-between gap-2 px-3 py-3 leading-[1.35] lg:px-4",
+                      lead ? "text-[17px] lg:px-6 lg:py-5 lg:text-xl" : "text-[15px] lg:text-[17px]",
+                    )}
+                  >
                     <span>
-                      <strong className="block font-semibold">{name}</strong>
-                      {t(`items.${p.key}`)}
+                      <strong className={cn("block font-semibold", lead && "font-ed-display text-xl font-bold tracking-[-0.02em] lg:text-[28px] lg:leading-[1.25]")}>
+                        {tPortfolio(`${p.key}.title`)}
+                      </strong>
+                      {lead ? tPortfolio(`${p.key}.desc`) : t(`items.${p.key}`)}
                     </span>
                     <ArrowUpRight aria-hidden className="mt-0.5 hidden h-5 w-5 shrink-0 sm:block" strokeWidth={1.75} />
                   </span>

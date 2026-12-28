@@ -67,9 +67,9 @@ export default async function TrustPage({ params }: PageProps) {
       <Header />
 
       <main className="pt-24 lg:pt-32">
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 pb-16 lg:pb-24">
+        <section className="mx-auto max-w-[1280px] px-4 md:px-8 pb-16 lg:pb-24">
           <Reveal immediate className="grid grid-cols-12 gap-x-6 gap-y-8">
-            <div className="ed-rise col-span-12 lg:col-span-3">
+            <div className="ed-rise col-span-12">
               <SectionIndex n="§" label={t("eyebrow")} />
               <Link
                 href="/"
@@ -79,13 +79,13 @@ export default async function TrustPage({ params }: PageProps) {
               </Link>
             </div>
             <h1
-              className="ed-rise col-span-12 lg:col-span-9 font-ed-display font-medium text-[clamp(32px,4.6vw,76px)] leading-[0.98] tracking-[-0.04em]"
+              className="ed-rise col-span-12 lg:col-span-11 font-ed-display font-bold text-[clamp(2rem,4.2vw,3.75rem)] leading-[1.1] tracking-[-0.03em] text-balance"
               style={{ ["--i" as string]: 1 }}
             >
               {t("title")} <span className="ed-mark">{t("accent")}</span>
             </h1>
             <p
-              className="ed-rise col-span-12 lg:col-span-6 lg:col-start-4 font-ed-sans text-lg lg:text-xl leading-[1.5] text-gray-300 max-w-[58ch]"
+              className="ed-rise col-span-12 font-ed-sans text-lg lg:text-xl leading-[1.5] text-gray-300 max-w-[58ch]"
               style={{ ["--i" as string]: 2 }}
             >
               {t("intro")}
@@ -95,7 +95,7 @@ export default async function TrustPage({ params }: PageProps) {
 
         {/* The sheet */}
         <section className="bg-gray-900 border-y border-gray-800">
-          <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-16 lg:py-24">
+          <div className="mx-auto max-w-[1280px] px-4 md:px-8 py-16 lg:py-24">
             <div className="flex items-baseline justify-between border-b border-gray-100/35 pb-4">
               <span className="ed-label text-gray-100">PotenciApp® — {t("listLabel")}</span>
               <span className="ed-label text-gray-400 tabular-nums">
@@ -114,7 +114,7 @@ export default async function TrustPage({ params }: PageProps) {
                     </div>
                     <div className="ed-rise col-span-12 lg:col-span-4" style={{ ["--i" as string]: 1 }}>
                       <p className="ed-label text-gray-400">{t("askLabel")}</p>
-                      <h2 className="mt-2 font-ed-display text-xl lg:text-2xl font-medium tracking-[-0.02em] leading-[1.15]">
+                      <h2 className="mt-2 font-ed-display text-xl lg:text-2xl font-semibold tracking-[-0.02em] leading-[1.15]">
                         {item.ask}
                       </h2>
                     </div>
@@ -136,10 +136,10 @@ export default async function TrustPage({ params }: PageProps) {
         </section>
 
         {/* One message asks for all of it */}
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-20 lg:py-32">
+        <section className="mx-auto max-w-[1280px] px-4 md:px-8 py-20 lg:py-32">
           <Reveal className="grid grid-cols-12 gap-x-6 gap-y-8">
             <h2
-              className="ed-rise col-span-12 lg:col-span-7 font-ed-display font-medium text-[clamp(28px,3.6vw,56px)] leading-[1.02] tracking-[-0.035em]"
+              className="ed-rise col-span-12 lg:col-span-7 font-ed-display font-bold text-[clamp(1.75rem,3.2vw,3rem)] leading-[1.12] tracking-[-0.03em] text-balance"
             >
               {t("ctaTitle")}
             </h2>

@@ -9,6 +9,7 @@ import { blogPostOgImage, generateBlogPostingJsonLd, generateBreadcrumbJsonLd, g
 import { ctaKey, splitForInlineCta } from "@/lib/blog/cta"
 import { blogPostUrl, formatBlogDate } from "@/lib/blog/urls"
 import { whatsAppUrl } from "@/lib/site"
+import { toCardPost } from "@/lib/blog/types"
 import { SocialShareBar } from "@/components/blog/social-share-bar"
 import { MarkdownContent } from "@/components/blog/markdown-content"
 import { BlogCover } from "@/components/blog/cover"
@@ -128,7 +129,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </nav>
 
           <div className="flex flex-wrap items-center gap-3">
-            <span className="rounded-full border border-[#22F23A]/30 bg-[#22F23A]/10 px-3 py-1 text-xs font-semibold text-[#22F23A]">
+            <span className="rounded-none border border-[#22F23A]/30 bg-[#22F23A]/10 px-3 py-1 text-xs font-semibold text-[#22F23A]">
               {t(`categories.${post.category}.label`)}
             </span>
             <div className="flex items-center gap-1.5 text-sm text-[#B8B8B8]">
@@ -141,7 +142,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
           </div>
 
-          <h1 className="font-display text-3xl font-black leading-tight tracking-tight text-[#F5F5F5] sm:text-4xl md:text-5xl">
+          <h1 className="font-display text-[clamp(1.75rem,3.6vw,2.75rem)] font-bold leading-[1.15] tracking-[-0.03em] text-balance text-[#F5F5F5]">
             {post.title}
           </h1>
 
@@ -154,16 +155,18 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             src={post.coverImage}
             alt={post.title}
             label={t(`categories.${post.category}.label`)}
-            className="rounded-2xl border border-[#1A1A1A]"
+            sizes="(min-width: 832px) 768px, 100vw"
+            priority
+            className="border border-[#1A1A1A]"
           />
 
           {!post.translated ? (
-            <p className="rounded-xl border border-[#1A1A1A] bg-[#111111] px-4 py-3 text-sm text-[#B8B8B8]">
+            <p className="rounded-none border border-[#1A1A1A] bg-[#111111] px-4 py-3 text-sm text-[#B8B8B8]">
               {t("onlySpanish")}
             </p>
           ) : null}
 
-          <p className="rounded-2xl border border-[#1A1A1A] border-l-4 border-l-[#22F23A] bg-[#111111] p-5 text-base leading-relaxed text-[#B8B8B8]">
+          <p className="rounded-none border border-[#1A1A1A] border-l-4 border-l-[#22F23A] bg-[#111111] p-5 text-base leading-relaxed text-[#B8B8B8]">
             {post.summary}
           </p>
 
@@ -171,7 +174,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
           {secondHalf ? (
             <>
-              <aside className="flex flex-col gap-4 rounded-2xl border border-[#22F23A]/30 bg-[#22F23A]/5 p-5 sm:flex-row sm:items-center sm:justify-between">
+              <aside className="flex flex-col gap-4 rounded-none border border-[#22F23A]/30 bg-[#22F23A]/5 p-5 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-base font-semibold text-[#F5F5F5]">{t(`ctas.${cta}.inline`)}</p>
                 <Button asChild className="min-h-11 shrink-0 bg-[#22F23A] text-black hover:bg-[#1AD832]">
                   <a href={waUrl} target="_blank" rel="noopener noreferrer">
@@ -189,7 +192,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               {post.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-full border border-[#1A1A1A] bg-[#111111] px-3 py-1 text-xs font-medium text-[#B8B8B8]"
+                  className="rounded-none border border-[#1A1A1A] bg-[#111111] px-3 py-1 text-xs font-medium text-[#B8B8B8]"
                 >
                   {tag}
                 </span>
@@ -230,7 +233,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </h2>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
-                <BlogCard key={r.slug} post={{ ...r, content: "" }} />
+                <BlogCard key={r.slug} post={toCardPost(r)} />
               ))}
             </div>
           </section>

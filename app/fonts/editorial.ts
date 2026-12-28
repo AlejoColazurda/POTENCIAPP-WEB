@@ -1,7 +1,7 @@
 import localFont from "next/font/local"
 
 // Editorial system (public site): Unbounded for display, Inter Tight for
-// reading. Kept apart from ./base because /admin and the root 404 don't use them.
+// reading. Kept apart from ./base because /admin doesn't use them.
 
 export const unbounded = localFont({
   // One entry per weight instead of "300 800": text at 400 and 600 is meant to

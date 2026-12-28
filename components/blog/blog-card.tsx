@@ -4,16 +4,18 @@ import { useLocale, useTranslations } from "next-intl"
 import { ArrowUpRight, Clock } from "lucide-react"
 import { Link } from "@/i18n/navigation"
 import { cn } from "@/lib/utils"
-import type { BlogPost } from "@/lib/blog/types"
+import type { BlogCardPost } from "@/lib/blog/types"
 import { formatBlogDate } from "@/lib/blog/urls"
 import { BlogCover } from "./cover"
 
 interface BlogCardProps {
-  post: BlogPost
+  post: BlogCardPost
   featured?: boolean
+  /** h2 on the index (right under the h1), h3 inside a titled section. */
+  as?: "h2" | "h3"
 }
 
-export function BlogCard({ post, featured = false }: BlogCardProps) {
+export function BlogCard({ post, featured = false, as: Heading = "h3" }: BlogCardProps) {
   const t = useTranslations("blogUi")
   const locale = useLocale()
   const authorName = post.author.name?.trim() || t("roleTeam")
@@ -22,7 +24,7 @@ export function BlogCard({ post, featured = false }: BlogCardProps) {
     <Link
       href={`/blog/${post.slug}`}
       className={cn(
-        "group flex h-full flex-col overflow-hidden rounded-2xl border border-[#1A1A1A] bg-[#111111] shadow-lg transition-colors hover:border-[#22F23A]/50 focus-visible:outline-none",
+        "group flex h-full flex-col overflow-hidden rounded-none border border-[#1A1A1A] bg-[#111111] shadow-lg transition-colors hover:border-[#22F23A]/50 focus-visible:outline-none",
         featured && "lg:grid lg:grid-cols-2",
       )}
     >
@@ -30,6 +32,8 @@ export function BlogCard({ post, featured = false }: BlogCardProps) {
         src={post.coverImage}
         alt={post.title}
         label={t(`categories.${post.category}.label`)}
+        sizes={featured ? "(min-width: 1280px) 608px, (min-width: 1024px) 50vw, 100vw" : "(min-width: 1280px) 390px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"}
+        priority={featured}
         className={featured ? "lg:h-full lg:min-h-[280px]" : undefined}
         imgClassName="transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
       />
@@ -37,7 +41,7 @@ export function BlogCard({ post, featured = false }: BlogCardProps) {
       <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
         <div>
           <div className="mb-3 flex flex-wrap items-center gap-3 text-xs text-[#B8B8B8]">
-            <span className="rounded-full border border-[#22F23A]/30 bg-[#22F23A]/10 px-3 py-1 font-semibold text-[#22F23A]">
+            <span className="rounded-none border border-[#22F23A]/30 bg-[#22F23A]/10 px-3 py-1 font-semibold text-[#22F23A]">
               {t(`categories.${post.category}.short`)}
             </span>
             <span className="inline-flex items-center gap-1">
@@ -47,14 +51,14 @@ export function BlogCard({ post, featured = false }: BlogCardProps) {
             <time dateTime={post.publishedAt}>{formatBlogDate(post.publishedAt, locale, featured ? "long" : "short")}</time>
           </div>
 
-          <h3
+          <Heading
             className={cn(
               "font-display font-bold leading-snug text-[#F5F5F5] transition-colors group-hover:text-[#22F23A]",
-              featured ? "text-2xl sm:text-3xl" : "mb-2.5 line-clamp-2 text-lg sm:text-xl",
+              featured ? "text-xl sm:text-2xl lg:text-[28px]" : "mb-2.5 line-clamp-3 text-base sm:text-lg",
             )}
           >
             {post.title}
-          </h3>
+          </Heading>
 
           <p className={cn("mt-3 text-sm leading-relaxed text-[#B8B8B8]", featured ? "line-clamp-3" : "line-clamp-2")}>
             {post.summary}

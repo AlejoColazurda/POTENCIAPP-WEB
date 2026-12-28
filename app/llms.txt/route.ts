@@ -86,10 +86,9 @@ ${zonaPages}
 
 ## Proyectos en producción
 
-- https://maxikiosco247.com.ar
+- https://gisbertheladeras.com.ar
 - https://www.lachola.ar
 - https://www.newbaby.com.ar
-- https://gisbertheladeras.com.ar
 - https://amoblamientoscastro.com.ar
 - https://entrecanes.com.ar
 - https://losincreibles.com.ar
@@ -98,6 +97,7 @@ ${zonaPages}
 - https://smilesdelsur.com
 - https://www.barberiakairo.com.ar
 - https://www.hidradock.com.ar
+- https://maxikiosco247.com.ar
 
 ## Recursos gratis para comercios (${SITE_URL}${RECURSOS_PATH})
 

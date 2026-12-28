@@ -72,7 +72,7 @@ export function Footer() {
 
   return (
     <footer className="relative bg-black text-gray-100 border-t border-gray-800">
-      <div className="mx-auto max-w-[1440px] px-4 md:px-8 pt-16 lg:pt-24">
+      <div className="mx-auto max-w-[1280px] px-4 md:px-8 pt-16 lg:pt-24">
         <div className="grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-12">
           <div className="col-span-2 md:col-span-5">
             <Link href="/" aria-label="PotenciApp" className="inline-flex">
@@ -145,7 +145,7 @@ export function Footer() {
         </div>
 
         {/* md:pr-20 keeps the legal links clear of the floating button. */}
-        <div className="mt-6 flex flex-col gap-4 border-t border-gray-800 py-6 md:flex-row md:items-center md:justify-between md:pr-20 2xl:pr-0">
+        <div className="mt-6 flex flex-col gap-4 border-t border-gray-800 py-6 md:flex-row md:items-center md:justify-between md:pr-20 min-[1440px]:pr-0">
           <div>
             <p className="ed-label text-gray-400">{t("rights", { year })}</p>
             {/* Legal identity in plain text: the first thing anyone verifying us looks for. */}

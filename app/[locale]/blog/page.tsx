@@ -4,6 +4,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { BlogIndex } from "@/components/blog/blog-index"
 import { getAllPosts } from "@/lib/blog/service"
+import { toCardPost } from "@/lib/blog/types"
 import { blogIndexOgImage, generateBlogIndexJsonLd } from "@/lib/blog/seo"
 import { blogIndexUrl } from "@/lib/blog/urls"
 import { routing } from "@/i18n/routing"
@@ -66,16 +67,15 @@ export default async function BlogPage({ params }: BlogPageProps) {
 
       <main className="flex-1 pb-20 pt-24 sm:pt-32">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="mb-12 max-w-[720px] space-y-4 border-b border-[#1A1A1A] py-8 sm:py-14">
-            <p className="font-mono text-[11px] uppercase tracking-wider text-[#22F23A]">{t("eyebrow")}</p>
-            <h1 className="font-display text-3xl font-black leading-[1.1] tracking-tight text-[#F5F5F5] sm:text-5xl">
+          <div className="mb-12 max-w-[860px] space-y-4 border-b border-[#1A1A1A] py-8 sm:py-14">
+            <p className="ed-label text-[#22F23A]">{t("eyebrow")}</p>
+            <h1 className="font-display text-[clamp(1.75rem,4.2vw,3.5rem)] font-bold leading-[1.12] tracking-[-0.03em] text-balance text-[#F5F5F5]">
               {t("heroTitle")}
             </h1>
             <p className="max-w-2xl text-base leading-relaxed text-[#B8B8B8] sm:text-lg">{t("heroSubtitle")}</p>
           </div>
 
-          {/* Cards don't use the body; sending it would weigh the page down. */}
-          <BlogIndex initialPosts={posts.map((post) => ({ ...post, content: "" }))} locale={locale} />
+          <BlogIndex initialPosts={posts.map(toCardPost)} locale={locale} />
         </div>
       </main>
 

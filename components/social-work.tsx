@@ -15,13 +15,13 @@ import { cn } from "@/lib/utils"
 export function SocialWork({ work }: { work: SocialWorkData }) {
   return (
     <section className="border-y border-gray-800 bg-black">
-      <div className="mx-auto max-w-[1440px] px-4 py-16 md:px-8 lg:py-24">
+      <div className="mx-auto max-w-[1280px] px-4 py-16 md:px-8 lg:py-24">
         <Reveal>
           <div className="ed-rise">
             <SectionIndex n="§" label="Trabajos reales" />
           </div>
           <h2
-            className="ed-rise mt-8 font-ed-display text-[clamp(28px,3.6vw,60px)] font-medium leading-[1.02] tracking-[-0.035em]"
+            className="ed-rise mt-8 font-ed-display text-[clamp(1.75rem,3.2vw,3rem)] font-bold leading-[1.12] tracking-[-0.03em] text-balance"
             style={{ ["--i" as string]: 1 }}
           >
             {work.title} <span className="ed-mark">{work.accent}</span>
