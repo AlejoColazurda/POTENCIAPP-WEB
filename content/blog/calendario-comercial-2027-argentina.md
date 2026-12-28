@@ -5,6 +5,7 @@ date: 2026-12-28
 tag: Fechas 2027
 cover: /blog/covers/calendario-comercial-2027-argentina.jpg
 category: tools
+featured: true
 author: Equipo PotenciApp
 ---
 
