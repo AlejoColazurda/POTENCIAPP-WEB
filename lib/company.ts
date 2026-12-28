@@ -175,6 +175,8 @@ export function organizationJsonLd(description: string) {
       "Mercado Libre",
       "Mercado Libre Ads",
       "Meta Ads",
+      "WhatsApp Business Platform",
+      "Agentes de inteligencia artificial",
       "Google Ads",
       "Marketing digital",
       "Community manager",
