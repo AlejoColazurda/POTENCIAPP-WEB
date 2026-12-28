@@ -614,6 +614,10 @@
       "marketing": {
         "label": "Visibilité",
         "short": "Visibilité"
+      },
+      "tools": {
+        "label": "Outils gratuits",
+        "short": "Outils"
       }
     },
     "emptyCatalogTitle": "Aucune note publiée pour le moment",
@@ -640,6 +644,11 @@
         "inline": "Vous voulez que plus de clients vous trouvent ? Parlez-nous de votre activité et nous vous dirons par où commencer.",
         "title": "Vous voulez que vos clients vous trouvent ?",
         "body": "Nous travaillons votre site, votre fiche Google, vos réseaux et vos publicités, et vous montrons ce qui a été fait avec votre budget."
+      },
+      "tools": {
+        "inline": "Le tableur ne suffit plus, ou vous voulez du sur-mesure ? Expliquez-nous comment vous travaillez et nous vous dirons si cela vaut la peine.",
+        "title": "Besoin de quelque chose qui en fasse plus ?",
+        "body": "Nous créons des systèmes, des boutiques et des automatisations à prix fixe. Si un outil gratuit vous suffit, nous vous le dirons."
       }
     }
   },

@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import { ArrowUpRight, Download } from "lucide-react"
+import { ArrowUpRight, Calculator, Download, QrCode } from "lucide-react"
 import { setRequestLocale } from "next-intl/server"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
@@ -16,9 +16,9 @@ interface PageProps {
 export async function generateMetadata(): Promise<Metadata> {
   return esOnlyMetadata({
     path: RECURSOS_PATH,
-    title: "Recursos gratis para comercios: planillas, textos y checklists | PotenciApp",
+    title: "Herramientas gratis para emprendedores: planillas y modelos | PotenciApp",
     description:
-      "Planilla de stock en Excel, mensajes de WhatsApp para copiar y checklists para tu comercio. Gratis y sin registrarte.",
+      "Planillas de caja, stock y costos, modelos para completar, generador de QR y programas gratis para tu negocio o para programar. Sin registrarte.",
   })
 }
 
@@ -30,12 +30,12 @@ export default async function RecursosPage({ params }: PageProps) {
 
   const entries = [
     ...RECURSOS.map((r) => ({ name: r.name, url: pageUrl(recursoPath(r.slug), "es") })),
-    ...PARA_USAR.map((p) => ({ name: p.title, url: pageUrl(p.href, "es") })),
+    ...PARA_USAR.flatMap((g) => g.items).map((p) => ({ name: p.title, url: pageUrl(p.href, "es") })),
   ]
   const listLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Recursos gratis para comercios",
+    name: "Herramientas y recursos gratis para emprendedores",
     itemListElement: entries.map((e, i) => ({ "@type": "ListItem", position: i + 1, ...e })),
   }
   const crumbs = breadcrumbJsonLd([
@@ -62,20 +62,20 @@ export default async function RecursosPage({ params }: PageProps) {
               className="ed-rise col-span-12 lg:col-span-9 font-ed-display font-medium text-[clamp(32px,4.8vw,80px)] leading-[0.98] tracking-[-0.04em]"
               style={{ ["--i" as string]: 1 }}
             >
-              Recursos gratis <span className="ed-mark">para tu comercio.</span>
+              Herramientas gratis <span className="ed-mark">para emprender.</span>
             </h1>
             <p
               className="ed-rise col-span-12 lg:col-span-7 lg:col-start-4 font-ed-sans text-lg lg:text-xl leading-[1.55] text-gray-300 max-w-[62ch]"
               style={{ ["--i" as string]: 2 }}
             >
-              Planillas, textos y listas para usar hoy en tu negocio. No tenés que registrarte ni dejar el email.
+              Planillas, modelos, generadores y programas para usar hoy en tu negocio o en tu código. No tenés que registrarte ni dejar el email.
             </p>
           </Reveal>
         </section>
 
         <section className="bg-gray-900 border-y border-gray-800">
           <div className="mx-auto max-w-[1440px] px-4 md:px-8 py-14 lg:py-20">
-            <SectionIndex n="01" label="Para descargar" />
+            <SectionIndex n="01" label="Herramientas" />
             <ul className="mt-8 border-t border-gray-100/35">
               {RECURSOS.map((r) => (
                 <li key={r.slug} className="border-b border-gray-800">
@@ -87,14 +87,26 @@ export default async function RecursosPage({ params }: PageProps) {
                       </h2>
                       <p className="mt-3 font-ed-sans text-[16px] lg:text-[17px] leading-[1.55] text-gray-300 max-w-[52ch]">{r.summary}</p>
                       <span className="mt-6 inline-flex items-center gap-2 font-semibold text-brand-green">
-                        <Download className="h-5 w-5" aria-hidden />
-                        Verla y descargarla
+                        {r.file ? <Download className="h-5 w-5" aria-hidden /> : r.tool === "qr" ? <QrCode className="h-5 w-5" aria-hidden /> : <Calculator className="h-5 w-5" aria-hidden />}
+                        {r.file ? "Verla y descargarla" : r.tool === "qr" ? "Hacer un cartel" : "Hacer la cuenta"}
                       </span>
                     </div>
-                    <div className="lg:col-span-6 overflow-hidden border border-gray-800 bg-white">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={r.shots[0].src} width={r.shots[0].width} height={r.shots[0].height} alt={r.shots[0].alt} className="block h-auto w-full" />
-                    </div>
+                    {r.shots && (
+                      <div className="lg:col-span-6 overflow-hidden border border-gray-800 bg-white">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={r.shots[0].src} width={r.shots[0].width} height={r.shots[0].height} alt={r.shots[0].alt} className="block h-auto w-full" />
+                      </div>
+                    )}
+                    {r.preview && (
+                      <dl className="lg:col-span-6 divide-y divide-gray-800 border border-gray-800 bg-gray-950 px-6 lg:px-8">
+                        {r.preview.map((p) => (
+                          <div key={p.label} className="flex items-baseline justify-between gap-4 py-5">
+                            <dt className="font-ed-sans text-[16px] text-gray-300">{p.label}</dt>
+                            <dd className="font-ed-display text-2xl lg:text-3xl font-medium tracking-[-0.03em] tabular-nums">{p.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    )}
                   </Link>
                 </li>
               ))}
@@ -102,10 +114,11 @@ export default async function RecursosPage({ params }: PageProps) {
           </div>
         </section>
 
-        <section className="mx-auto max-w-[1440px] px-4 md:px-8 py-14 lg:py-20">
-          <SectionIndex n="02" label="Para copiar y revisar" />
+        {PARA_USAR.map((g, i) => (
+        <section key={g.title} className="mx-auto max-w-[1440px] px-4 md:px-8 pt-14 lg:pt-20 last:pb-14 lg:last:pb-20">
+          <SectionIndex n={String(i + 2).padStart(2, "0")} label={g.title} />
           <ul className="mt-8 border-t border-gray-100/35">
-            {PARA_USAR.map((p) => (
+            {g.items.map((p) => (
               <li key={p.href} className="border-b border-gray-800">
                 <Link href={p.href} className="group grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-2 py-6 items-baseline">
                   <span className="md:col-span-2 ed-label text-gray-400">{p.kind}</span>
@@ -119,6 +132,7 @@ export default async function RecursosPage({ params }: PageProps) {
             ))}
           </ul>
         </section>
+        ))}
       </main>
       <Footer />
     </div>

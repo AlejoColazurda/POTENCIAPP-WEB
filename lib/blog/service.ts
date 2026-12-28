@@ -228,6 +228,8 @@ function asLocale(value: string | undefined): Locale {
 export async function getAllPosts(options?: BlogFilterOptions): Promise<BlogPost[]> {
   const locale = asLocale(options?.locale)
   let posts = (await allSources()).map((s) => toPost(s, locale))
+  // In other languages, articles that can be read in that language go first.
+  if (locale !== "es") posts.sort((a, b) => Number(b.translated) - Number(a.translated))
 
   if (options?.category && options.category !== "all") {
     posts = posts.filter((p) => p.category === options.category)

@@ -614,6 +614,10 @@
       "marketing": {
         "label": "Visibility",
         "short": "Visibility"
+      },
+      "tools": {
+        "label": "Free tools",
+        "short": "Tools"
       }
     },
     "emptyCatalogTitle": "No notes published yet",
@@ -640,6 +644,11 @@
         "inline": "Want more customers to find you? Tell us about your business and we'll say where to start.",
         "title": "Want your customers to find you?",
         "body": "We work on your website, Google profile, social media and ads, and show you what was done with your budget."
+      },
+      "tools": {
+        "inline": "Outgrown the spreadsheet, or need something made for you? Tell us how you work and we'll say if it's worth it.",
+        "title": "Need something that does more than this?",
+        "body": "We build systems, stores and automations at a fixed price. If a free tool is enough for you, we'll say so."
       }
     }
   },
