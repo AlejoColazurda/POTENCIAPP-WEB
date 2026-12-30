@@ -20,6 +20,8 @@ const BUTTON =
 export async function HeroSlide() {
   const t = await getTranslations("home.hero")
   const tContact = await getTranslations("contact")
+  // Companies abroad book a call; WhatsApp is the habit here.
+  const bookingFirst = (await getLocale()) === "en"
 
   return (
     <section className={cn(SLIDE, "min-h-svh bg-gray-950 text-white lg:justify-center")}>
@@ -51,13 +53,17 @@ export async function HeroSlide() {
           <p className="mt-5 max-w-[30ch] text-lg leading-[1.4] lg:mt-7 lg:text-[26px]">{t("text")}</p>
           <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:gap-3 lg:mt-10">
             <a
-              href={whatsAppUrl(tContact("waGreeting"))}
+              href={bookingFirst ? BOOKING_URL : whatsAppUrl(tContact("waGreeting"))}
               target="_blank"
               rel="noopener noreferrer"
               className={cn(BUTTON, "bg-brand-green text-ink hover:bg-green-hover")}
             >
-              <WhatsAppIcon className="h-5 w-5 shrink-0" />
-              {tContact("ctaWhatsApp")}
+              {bookingFirst ? (
+                <CalendarDays aria-hidden className="h-5 w-5 shrink-0" />
+              ) : (
+                <WhatsAppIcon className="h-5 w-5 shrink-0" />
+              )}
+              {tContact(bookingFirst ? "ctaBooking" : "ctaWhatsApp")}
             </a>
             {/* A quiet link on phones: a second full-width button would sit under the floating one. */}
             <a
@@ -106,6 +112,43 @@ export async function ProblemSlide() {
         <span className="bg-brand-green px-2 py-0.5 text-ink">{t("answer")}</span>
       </p>
     </SplitSlide>
+  )
+}
+
+/**
+ * Three fixed-scope offers, the entry point for companies. They are the only
+ * delivery times the site publishes; prices stay out.
+ */
+export async function OffersSlide() {
+  const t = await getTranslations("home.formas")
+  const bookingFirst = (await getLocale()) === "en"
+  return (
+    <section id="formas" className={cn("bg-gray-100 text-ink", ANCHOR)}>
+      <div className={cn(WRAP, "py-14 lg:py-28")}>
+        <Title className="max-w-[20ch] lg:text-[clamp(1.75rem,3.6vw,3.25rem)]">{t("title")}</Title>
+        <ul className="mt-8 grid gap-3 lg:mt-12 lg:grid-cols-3 lg:gap-5">
+          {(t.raw("items") as { title: string; time: string; text: string }[]).map((offer) => (
+            <li key={offer.title} className="flex flex-col items-start bg-white p-5 lg:p-7">
+              <p className="bg-brand-green px-2.5 py-1 text-[17px] font-semibold leading-[1.3]">{offer.time}</p>
+              <h3 className="mt-5 font-ed-display text-xl font-bold text-balance leading-[1.2] tracking-[-0.02em] lg:text-2xl">
+                {offer.title}
+              </h3>
+              <p className="mb-5 mt-3 text-[17px] leading-[1.5]">{offer.text}</p>
+              <a
+                href={bookingFirst ? BOOKING_URL : whatsAppUrl(t("waMessage", { offer: offer.title }))}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-auto inline-flex min-h-11 items-center gap-2 text-[17px] font-semibold underline decoration-brand-green decoration-[3px] underline-offset-[6px]"
+              >
+                {t("cta")}
+                <span className="sr-only">: {offer.title}</span>
+                <ArrowRight aria-hidden className="h-5 w-5 transition-transform group-hover:translate-x-1" strokeWidth={2.25} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   )
 }
 
@@ -255,6 +298,49 @@ export async function PromiseSlide() {
         <Title className="[&>span]:block">{t.rich("title", { v: green })}</Title>
         <p className="mt-5 max-w-[62ch] text-lg leading-[1.45] lg:mt-7 lg:text-[24px]">{t("text")}</p>
       </div>
+    </section>
+  )
+}
+
+/** The founders, as in the commercial deck: real photos, never stock. */
+export async function TeamSlide() {
+  const t = await getTranslations("home.equipo")
+  return (
+    <section id="equipo" className={cn(SLIDE, "bg-white text-ink lg:grid lg:grid-cols-[42%_58%]")}>
+      <div className="flex flex-col justify-center px-4 py-14 md:px-8 lg:pb-14 lg:pl-[max(2rem,calc((100vw-1280px)/2+2rem))] lg:pr-12 lg:pt-28">
+        <Title className="lg:text-[clamp(1.75rem,min(3.4vw,7svh),3.25rem)]">{t("title")}</Title>
+        <p className="mt-5 max-w-[30ch] text-balance text-lg leading-[1.45] lg:mt-7 lg:text-[24px]">{t("text")}</p>
+        <p className="mt-4 text-lg font-semibold lg:text-[24px]">{t("close")}</p>
+      </div>
+      {/* The top padding keeps the fixed header off their heads. */}
+      <ul className="grid grid-cols-2 gap-1.5 lg:pt-20">
+        {COMPANY.founders.map((f) => (
+          <li key={f.name} className="flex flex-col bg-gray-950 text-white">
+            <div className="relative aspect-[4/5] lg:aspect-auto lg:flex-1">
+              <Image
+                src={f.photo}
+                alt={f.name}
+                fill
+                sizes="(min-width: 1024px) 29vw, 50vw"
+                className="object-cover object-bottom"
+              />
+            </div>
+            <a
+              href={f.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-1 flex-col border-t-[6px] border-brand-green p-4 transition-colors hover:bg-gray-800 focus-visible:-outline-offset-4 lg:flex-none lg:p-7"
+            >
+              <span className="text-[15px] font-semibold text-brand-green lg:text-lg">{t("role")}</span>
+              <span className="mt-1 font-ed-display text-[17px] font-bold leading-[1.2] tracking-[-0.02em] lg:text-2xl">{f.name}</span>
+              <span className="mt-auto inline-flex items-center gap-1.5 pt-3 text-[15px] font-medium lg:text-[17px]">
+                LinkedIn
+                <ArrowUpRight aria-hidden className="h-5 w-5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" strokeWidth={2} />
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }
@@ -495,6 +581,9 @@ export async function ContactSlide() {
   const t = await getTranslations("home.contacto")
   const tContact = await getTranslations("contact")
   const waUrl = whatsAppUrl(tContact("waGreeting"))
+  const bookingFirst = (await getLocale()) === "en"
+  const primary = "bg-ink text-white hover:bg-gray-700"
+  const secondary = "border-2 border-ink hover:bg-ink hover:text-white"
   const { street, locality, region } = COMPANY.address
   const linkClass = "inline-flex min-h-11 items-center underline-offset-4 hover:underline lg:min-h-0"
 
@@ -524,7 +613,7 @@ export async function ContactSlide() {
           href={waUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className={cn(BUTTON, "bg-ink text-white hover:bg-gray-700")}
+          className={cn(BUTTON, bookingFirst ? secondary : primary)}
         >
           <WhatsAppIcon className="h-5 w-5 shrink-0" />
           {tContact("ctaWhatsApp")}
@@ -533,7 +622,7 @@ export async function ContactSlide() {
           href={BOOKING_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className={cn(BUTTON, "border-2 border-ink hover:bg-ink hover:text-white")}
+          className={cn(BUTTON, bookingFirst ? cn(primary, "order-first") : secondary)}
         >
           <CalendarDays aria-hidden className="h-5 w-5 shrink-0" />
           {tContact("ctaBooking")}

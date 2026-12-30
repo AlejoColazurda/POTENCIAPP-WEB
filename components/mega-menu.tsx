@@ -69,9 +69,10 @@ function useMenuGroups(): Record<PanelId, MenuGroup[]> {
         ],
       },
       {
-        key: "donde",
-        title: t("groups.donde"),
+        key: "nosotros",
+        title: t("groups.nosotros"),
         links: [
+          company("equipo", section("equipo")),
           company("baradero", BARADERO_PATH),
           // The national page exists in Spanish only.
           ...(es ? [company("argentina", "/argentina")] : []),

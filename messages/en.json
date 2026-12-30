@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "PotenciApp | Websites, online stores, apps and custom systems",
-    "description": "Websites, online stores, apps, systems and advertising so your company sells more and works better. Contract, fixed price, invoicing and a 2-year warranty.",
+    "description": "We replace spreadsheets and manual work with custom systems and automation, in fixed-price sprints. Signed contract, and the code is yours.",
     "ogTitle": "PotenciApp | Websites, online stores, apps and custom systems",
-    "ogDescription": "Websites, online stores, apps, systems and advertising so your company sells more and works better. Contract, fixed price, invoicing and a 2-year warranty."
+    "ogDescription": "We replace spreadsheets and manual work with custom systems and automation, in fixed-price sprints. Signed contract, and the code is yours."
   },
   "megaMenu": {
     "servicesLabel": "Services",
@@ -19,7 +19,7 @@
       "ventas": "Marketing and sales",
       "tecnologia": "Technology and security",
       "trabajo": "How we work",
-      "donde": "Where we are",
+      "nosotros": "About us",
       "contacto": "Contact"
     },
     "services": {
@@ -85,6 +85,10 @@
         "title": "FAQ",
         "desc": "Pricing, invoicing and how we work"
       },
+      "equipo": {
+        "title": "Team",
+        "desc": "Vladimir Gonzalez and Alejo Colazurda"
+      },
       "baradero": {
         "title": "Baradero office",
         "desc": "Anchorena 1294, Argentina"
@@ -113,7 +117,6 @@
     "close": "Close",
     "garantia": "Warranty",
     "precios": "Pricing",
-    "equipo": "Team",
     "blog": "Blog",
     "confianza": "Before hiring us",
     "baradero": "Baradero"
@@ -138,6 +141,28 @@
         "Customers can't find you."
       ],
       "answer": "There's a solution."
+    },
+    "formas": {
+      "title": "Three ways to start. Fixed price.",
+      "cta": "Start with this one",
+      "waMessage": "Hi PotenciApp, I'd like to start with: {offer}.",
+      "items": [
+        {
+          "title": "Goodbye, spreadsheets",
+          "time": "2 to 3 weeks",
+          "text": "First, a free 90-minute session: we map the process and build a prototype you keep. If it helps, we build one real module that replaces that spreadsheet."
+        },
+        {
+          "title": "One AI or messaging workflow",
+          "time": "3 weeks",
+          "text": "We automate one bottleneck on top of the systems you already use. A person approves what matters. We don't replace your ATS, TMS or accounting software."
+        },
+        {
+          "title": "Cloud, Docker and security audit",
+          "time": "2 weeks",
+          "text": "We review spend, containers, access and backups. You get a prioritized report and organized evidence for security questionnaires."
+        }
+      ]
     },
     "ganas": {
       "title": "Here's what you gain.",
@@ -198,6 +223,12 @@
     "promesa": {
       "title": "We don't sell you a service. <v>We solve your problem.</v>",
       "text": "First we understand what's holding you back. Then we put every tool within our reach to work until you have the solution."
+    },
+    "equipo": {
+      "title": "You talk directly to us.",
+      "text": "We're based in Baradero, Argentina. We listen, do the work and answer for it.",
+      "close": "No middlemen.",
+      "role": "Co-Founder"
     },
     "whatsapp": {
       "label": "WhatsApp Business Tech Provider",
@@ -388,7 +419,11 @@
     "items": [
       {
         "q": "How much does a project cost?",
-        "a": "We don't publish prices because scope sets the number. What is fixed: you get a written proposal with a closed price before signing, and that number doesn't move. If you ask for something outside the scope mid-project, it's quoted separately and also in writing."
+        "a": "We don't publish prices because scope sets the number. What is fixed: you get a written proposal with a closed price before signing, and that number doesn't move. If you ask for something outside the scope mid-project, it's quoted separately and also in writing. If you'd rather start small, we have three fixed-scope jobs: a module that replaces a spreadsheet, one automated workflow or a technical audit. In all three you know the price before signing."
+      },
+      {
+        "q": "Do I have to replace the system I already use?",
+        "a": "No. We work on top of what you have: spreadsheets, email, WhatsApp, your CRM or your industry's software, as long as it can connect or export data. If it can't, we tell you during the diagnosis."
       },
       {
         "q": "Do you only build Empretienda or Tiendanube stores?",

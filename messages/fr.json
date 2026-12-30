@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "PotenciApp | Sites web, boutiques en ligne, apps et systèmes sur mesure",
-    "description": "Sites web, boutiques en ligne, apps, systèmes et publicité pour que votre entreprise vende plus. Contrat, prix ferme, facturation et garantie de 2 ans.",
+    "description": "Nous remplaçons tableurs et tâches manuelles par des systèmes et des automatisations, en sprints à prix ferme. Contrat signé, et le code est à vous.",
     "ogTitle": "PotenciApp | Sites web, boutiques en ligne, apps et systèmes sur mesure",
-    "ogDescription": "Sites web, boutiques en ligne, apps, systèmes et publicité pour que votre entreprise vende plus. Contrat, prix ferme, facturation et garantie de 2 ans."
+    "ogDescription": "Nous remplaçons tableurs et tâches manuelles par des systèmes et des automatisations, en sprints à prix ferme. Contrat signé, et le code est à vous."
   },
   "megaMenu": {
     "servicesLabel": "Services",
@@ -19,7 +19,7 @@
       "ventas": "Marketing et ventes",
       "tecnologia": "Technologie et sécurité",
       "trabajo": "Notre méthode",
-      "donde": "Où nous trouver",
+      "nosotros": "À propos",
       "contacto": "Contact"
     },
     "services": {
@@ -85,6 +85,10 @@
         "title": "Questions fréquentes",
         "desc": "Tarifs, facturation et méthode"
       },
+      "equipo": {
+        "title": "Équipe",
+        "desc": "Vladimir Gonzalez et Alejo Colazurda"
+      },
       "baradero": {
         "title": "Bureau à Baradero",
         "desc": "Anchorena 1294, Argentine"
@@ -113,7 +117,6 @@
     "close": "Fermer",
     "garantia": "Garantie",
     "precios": "Tarifs",
-    "equipo": "Équipe",
     "blog": "Blog",
     "confianza": "Avant de nous engager",
     "baradero": "Baradero"
@@ -138,6 +141,28 @@
         "Les clients ne vous trouvent pas."
       ],
       "answer": "Il y a une solution."
+    },
+    "formas": {
+      "title": "Trois façons de commencer. À prix ferme.",
+      "cta": "Commencer par là",
+      "waMessage": "Bonjour PotenciApp, je souhaite commencer par : {offer}.",
+      "items": [
+        {
+          "title": "Adieu, tableurs",
+          "time": "2 à 3 semaines",
+          "text": "D’abord, une session de 90 minutes sans frais : nous cartographions le processus et créons un prototype que vous gardez. S’il vous est utile, nous construisons un vrai module qui remplace ce tableur."
+        },
+        {
+          "title": "Un flux avec IA ou WhatsApp",
+          "time": "3 semaines",
+          "text": "Nous automatisons un goulot d’étranglement par-dessus les systèmes que vous utilisez déjà. Une personne valide ce qui compte. Nous ne remplaçons ni votre ATS, ni votre TMS, ni votre logiciel comptable."
+        },
+        {
+          "title": "Audit cloud, Docker et sécurité",
+          "time": "2 semaines",
+          "text": "Nous examinons dépenses, conteneurs, accès et sauvegardes. Vous recevez un rapport priorisé et les preuves organisées pour répondre aux questionnaires de sécurité."
+        }
+      ]
     },
     "ganas": {
       "title": "Voici ce que vous gagnez.",
@@ -198,6 +223,12 @@
     "promesa": {
       "title": "Nous ne vendons pas un service. <v>Nous résolvons votre problème.</v>",
       "text": "D'abord, nous comprenons ce qui vous freine. Ensuite, nous mobilisons tous les outils à notre portée jusqu'à vous donner la solution."
+    },
+    "equipo": {
+      "title": "Vous parlez directement avec nous.",
+      "text": "Nous sommes de Baradero, en Argentine. Nous vous écoutons, faisons le travail et en répondons.",
+      "close": "Sans intermédiaires.",
+      "role": "Co-Founder"
     },
     "whatsapp": {
       "label": "Tech Provider WhatsApp Business",
@@ -388,7 +419,11 @@
     "items": [
       {
         "q": "Combien coûte un projet ?",
-        "a": "Nous ne publions pas de prix car le périmètre détermine le montant. Ce qui est fixe : vous recevez une proposition écrite à prix ferme avant de signer, et ce montant ne bouge pas. Toute demande hors périmètre en cours de projet est chiffrée à part et également par écrit."
+        "a": "Nous ne publions pas de prix car le périmètre détermine le montant. Ce qui est fixe : vous recevez une proposition écrite à prix ferme avant de signer, et ce montant ne bouge pas. Toute demande hors périmètre en cours de projet est chiffrée à part et également par écrit. Pour commencer par quelque chose de délimité, nous avons trois missions à périmètre fixe : un module qui remplace un tableur, un flux automatisé ou un audit technique. Dans les trois cas, vous connaissez le prix avant de signer."
+      },
+      {
+        "q": "Dois-je changer le système que j’utilise déjà ?",
+        "a": "Non. Nous travaillons par-dessus ce que vous avez : tableurs, e-mail, WhatsApp, votre CRM ou le logiciel de votre secteur, à condition qu’il permette de se connecter ou d’exporter des données. Sinon, nous vous le disons lors du diagnostic."
       },
       {
         "q": "Vous ne faites que des boutiques Empretienda ou Tiendanube ?",

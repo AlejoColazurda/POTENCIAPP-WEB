@@ -15,6 +15,7 @@ import { NAV_PAGE_LINKS, homeSectionHref } from "@/components/header"
 export function Footer() {
   const t = useTranslations("footer")
   const tNav = useTranslations("nav")
+  const tMenu = useTranslations("megaMenu")
   const tContact = useTranslations("contact")
   const pathname = usePathname()
   const locale = useLocale()
@@ -24,7 +25,6 @@ export function Footer() {
   const pageLinks = (
     [
       ["precios", "/precios"],
-      ["equipo", "/equipo"],
       ["blog", "/blog"],
     ] as const
   )
@@ -49,6 +49,7 @@ export function Footer() {
     {
       title: t("empresa"),
       links: [
+        { label: tMenu("company.equipo.title"), href: section("equipo") },
         { label: tNav("garantia"), href: section("garantia") },
         { label: tNav("proceso"), href: section("proceso") },
         { label: tNav("faq"), href: section("faq") },
