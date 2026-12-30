@@ -19,7 +19,7 @@ const CLIENT_NAMESPACES = [
 ] as const
 
 const ORG_JSONLD = organizationJsonLd(
-  "Empresa de desarrollo de software a medida y marketing digital: aplicaciones iOS y Android, sistemas y tiendas online desarrolladas desde cero, tiendas en Tiendanube, Empretienda, Shopify y WooCommerce, cuentas y anuncios en Mercado Libre, anuncios en Meta Ads, Google Ads y Mercado Libre Ads, sitios en WordPress y a medida, sistemas internos, IA aplicada, ciberseguridad, arquitectura de software e infraestructura cloud (Docker, AWS, VPS, redes, mantenimiento). Contrato con hitos y fechas, precio cerrado, factura y garantía por escrito.",
+  "Empresa argentina de desarrollo de software. Reemplaza planillas y procesos manuales con sistemas a medida, automatizaciones con IA y WhatsApp sobre las herramientas que la empresa ya usa, y auditorías de infraestructura cloud, Docker y seguridad. Trabaja con contrato firmado, precio cerrado y código propiedad del cliente. También desarrolla webs, tiendas online y apps.",
 )
 
 export function generateStaticParams() {

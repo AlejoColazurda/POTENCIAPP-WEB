@@ -6,11 +6,13 @@ import {
   FaqSlide,
   GainsSlide,
   HeroSlide,
+  OffersSlide,
   ProblemSlide,
   ProjectsSlide,
   PromiseSlide,
   ServicesSlide,
   StepsSlide,
+  TeamSlide,
   VideoSlide,
   WhatsAppBand,
   WrittenSlide,
@@ -18,8 +20,8 @@ import {
 import { faqJsonLd, websiteJsonLd } from "@/lib/company"
 
 /**
- * The home page is the commercial deck, slide by slide: the problem, what we
- * do, proof, what you gain, commitments, how to start and contact. Proof comes
+ * The home page is the commercial deck, slide by slide: the problem, how to
+ * start small, what we do, proof, who we are, what you gain, commitments, how to start and contact. Proof comes
  * right after the services: it is what a visitor checks first.
  */
 export default async function HomePage({
@@ -46,9 +48,11 @@ export default async function HomePage({
       <main>
         <HeroSlide />
         <ProblemSlide />
+        <OffersSlide />
         <ServicesSlide />
         <ProjectsSlide />
         <PromiseSlide />
+        <TeamSlide />
         <WhatsAppBand />
         <GainsSlide />
         <VideoSlide />

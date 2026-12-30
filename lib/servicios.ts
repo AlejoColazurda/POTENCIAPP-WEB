@@ -6,7 +6,8 @@ import type { ProjectKey } from "@/lib/projects"
  * the doorway pattern the zonas pages avoid).
  *
  * Copy rules: only claims the home page already makes or the founder has
- * confirmed. No prices, no delivery times in days, no partner badges (ad
+ * confirmed. No prices, no delivery times (the only published ones are the
+ * three fixed-scope offers on the home page), no partner badges (ad
  * accounts are "verificadas", not Meta/Google Partner), no client counts.
  * "Tech Provider" of the WhatsApp Business Platform is a real status (approved
  * by Meta in December 2026), but it is not Meta Business Partner.

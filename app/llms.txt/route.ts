@@ -57,11 +57,17 @@ export async function GET() {
 - Infraestructura y cloud: Docker, AWS, VPS, redes, CI/CD y mantenimiento.
 - Consultoría técnica y arquitectura de software.
 
+## Tres formas de empezar, con alcance y precio cerrados
+
+- Reemplazo de una planilla (2 a 3 semanas): sesión de 90 minutos sin costo para mapear el proceso y armar un prototipo que queda para el cliente; si sirve, un módulo real que reemplaza esa planilla.
+- Un flujo con IA o WhatsApp (3 semanas): automatiza un cuello de botella por encima de los sistemas que la empresa ya usa, con aprobación de una persona. No reemplaza el ATS, el TMS ni el software contable.
+- Auditoría cloud, Docker y seguridad (2 semanas): gasto, contenedores, accesos y copias, con informe priorizado y evidencia ordenada para cuestionarios de seguridad. No es una certificación.
+
 ## Datos de la empresa
 
 - Nombre comercial: PotenciApp.
 ${legalLines}- Oficina: ${COMPANY.address.street}, ${COMPANY.address.locality} (${COMPANY.address.postalCode}), Buenos Aires, Argentina. Atiende en persona en la oficina, coordinando por WhatsApp, a clientes de Baradero y la zona norte de la provincia, y remoto en todo el país.
-- Fundador: ${COMPANY.founder}.
+- Fundadores: ${COMPANY.founders.map((f) => `${f.name} (${f.linkedin})`).join(" y ")}.
 - Página local: ${SITE_URL}${BARADERO_PATH}
 - Qué exigirle antes de contratarla (CUIT, contrato, dominio, accesos, propiedad del código, costos, garantía, pagos por etapas, referencias): ${SITE_URL}${TRUST_PATH}
 

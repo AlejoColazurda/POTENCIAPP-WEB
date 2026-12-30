@@ -37,7 +37,19 @@ export const COMPANY = {
   cuit: "20-44113706-1" as string | null,
   /** Post-delivery warranty term, in years, as written in every contract. */
   warrantyYears: 2 as number | null,
-  founder: "Vladimir Gonzalez",
+  /** Shown on the home page (#equipo) and in the JSON-LD, in this order. */
+  founders: [
+    {
+      name: "Vladimir Gonzalez",
+      photo: "/equipo/vladimir-gonzalez.jpg",
+      linkedin: "https://www.linkedin.com/in/vladimirgonzalez-ar/",
+    },
+    {
+      name: "Alejo Colazurda",
+      photo: "/equipo/alejo-colazurda.jpg",
+      linkedin: "https://www.linkedin.com/in/alejo-colazurda/",
+    },
+  ],
   address: {
     /** Office (rented, open to clients). Not the founder's home. */
     street: "Anchorena 1294",
@@ -62,11 +74,11 @@ export const COMPANY = {
     qrUrl: "http://qr.afip.gob.ar/?qr=CDdazRkwjFwFD1QFh63yPQ,," as string | null,
   },
   /**
-   * Public profiles that back the identity (Maps, demos). Add the LinkedIn,
+   * Public profiles that back the identity (Maps, LinkedIn, demos). Add the
    * Instagram and Facebook page URLs here once they exist and are named
    * exactly "PotenciApp": sameAs is how Google ties them to this entity.
    */
-  sameAs: [GBP_URL, "https://demo.potenciapp.com"] as string[],
+  sameAs: [GBP_URL, "https://www.linkedin.com/company/potenciapp/", "https://demo.potenciapp.com"] as string[],
   /** Opens the Google Business Profile listing (directions, reviews). */
   mapsSearchUrl: GBP_URL,
 } as const
@@ -131,7 +143,13 @@ export function organizationJsonLd(description: string) {
     email: CONTACT_EMAIL,
     telephone: `+${WA_PHONE}`,
     description,
-    founder: { "@type": "Person", name: COMPANY.founder },
+    founder: COMPANY.founders.map((f) => ({
+      "@type": "Person",
+      name: f.name,
+      jobTitle: "Co-Founder",
+      image: `${SITE_URL}${f.photo}`,
+      sameAs: [f.linkedin],
+    })),
     address: {
       "@type": "PostalAddress",
       streetAddress: address.street,

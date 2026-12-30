@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "PotenciApp | Sites, lojas online, apps e sistemas sob medida",
-    "description": "Sites, lojas online, apps, sistemas e publicidade para sua empresa vender mais e trabalhar melhor. Contrato, preço fechado, nota fiscal e 2 anos de garantia.",
+    "description": "Substituímos planilhas e tarefas manuais por sistemas, automações e sprints a preço fechado. Também sites, lojas e apps. Contrato assinado e código seu.",
     "ogTitle": "PotenciApp | Sites, lojas online, apps e sistemas sob medida",
-    "ogDescription": "Sites, lojas online, apps, sistemas e publicidade para sua empresa vender mais e trabalhar melhor. Contrato, preço fechado, nota fiscal e 2 anos de garantia."
+    "ogDescription": "Substituímos planilhas e tarefas manuais por sistemas, automações e sprints a preço fechado. Também sites, lojas e apps. Contrato assinado e código seu."
   },
   "megaMenu": {
     "servicesLabel": "Serviços",
@@ -19,7 +19,7 @@
       "ventas": "Marketing e vendas",
       "tecnologia": "Tecnologia e segurança",
       "trabajo": "Como trabalhamos",
-      "donde": "Onde estamos",
+      "nosotros": "Sobre nós",
       "contacto": "Contato"
     },
     "services": {
@@ -85,6 +85,10 @@
         "title": "Perguntas frequentes",
         "desc": "Preços, fatura e forma de trabalho"
       },
+      "equipo": {
+        "title": "Equipe",
+        "desc": "Vladimir Gonzalez e Alejo Colazurda"
+      },
       "baradero": {
         "title": "Escritório em Baradero",
         "desc": "Anchorena 1294, Argentina"
@@ -113,7 +117,6 @@
     "close": "Fechar",
     "garantia": "Garantia",
     "precios": "Preços",
-    "equipo": "Equipe",
     "blog": "Blog",
     "confianza": "Antes de nos contratar",
     "baradero": "Baradero"
@@ -138,6 +141,28 @@
         "Os clientes não encontram você."
       ],
       "answer": "Tem solução."
+    },
+    "formas": {
+      "title": "Três formas de começar. Com preço fechado.",
+      "cta": "Quero começar por aqui",
+      "waMessage": "Olá PotenciApp, quero começar por: {offer}.",
+      "items": [
+        {
+          "title": "Adeus, planilhas",
+          "time": "2 a 3 semanas",
+          "text": "Primeiro, uma sessão de 90 minutos sem custo: mapeamos o processo e montamos um protótipo que fica com você. Se servir, construímos um módulo real que substitui essa planilha."
+        },
+        {
+          "title": "Um fluxo com IA ou WhatsApp",
+          "time": "3 semanas",
+          "text": "Automatizamos um gargalo por cima dos sistemas que você já usa. Uma pessoa aprova o que é importante. Não substituímos seu ATS, seu TMS nem seu software contábil."
+        },
+        {
+          "title": "Auditoria de nuvem, Docker e segurança",
+          "time": "2 semanas",
+          "text": "Revisamos gastos, contêineres, acessos e backups. Você recebe um relatório priorizado e as evidências organizadas para responder a questionários de segurança."
+        }
+      ]
     },
     "ganas": {
       "title": "Isto é o que você ganha.",
@@ -198,6 +223,12 @@
     "promesa": {
       "title": "Não vendemos um serviço. <v>Resolvemos seu problema.</v>",
       "text": "Primeiro entendemos o que trava você. Depois colocamos para trabalhar todas as ferramentas ao nosso alcance até entregar a solução."
+    },
+    "equipo": {
+      "title": "Você fala direto com a gente.",
+      "text": "Somos de Baradero, Argentina. Ouvimos você, fazemos o trabalho e respondemos por ele.",
+      "close": "Sem intermediários.",
+      "role": "Co-Founder"
     },
     "whatsapp": {
       "label": "Tech Provider do WhatsApp Business",
@@ -388,7 +419,11 @@
     "items": [
       {
         "q": "Quanto custa um projeto?",
-        "a": "Não publicamos preços porque o escopo define o número. O que é fixo: você recebe uma proposta escrita com preço fechado antes de assinar, e esse número não se mexe. Se durante o projeto pedir algo fora do escopo, é orçado à parte e também por escrito."
+        "a": "Não publicamos preços porque o escopo define o número. O que é fixo: você recebe uma proposta escrita com preço fechado antes de assinar, e esse número não se mexe. Se durante o projeto pedir algo fora do escopo, é orçado à parte e também por escrito. Se quiser começar por algo delimitado, temos três trabalhos de escopo fixo: um módulo que substitui uma planilha, um fluxo automatizado ou uma auditoria técnica. Nos três você sabe o preço antes de assinar."
+      },
+      {
+        "q": "Preciso trocar o sistema que já uso?",
+        "a": "Não. Trabalhamos por cima do que você tem: planilhas, e-mail, WhatsApp, seu CRM ou o software do seu setor, desde que permita conexão ou exportação de dados. Se não permitir, avisamos no diagnóstico."
       },
       {
         "q": "Vocês só fazem lojas na Empretienda ou na Tiendanube?",

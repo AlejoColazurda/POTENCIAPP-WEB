@@ -20,13 +20,11 @@ export { homeSectionHref }
  */
 export const NAV_PAGE_LINKS = {
   precios: false,
-  equipo: false,
   blog: true,
 } as const
 
 const PAGE_ITEMS = [
   { key: "precios", href: "/precios" },
-  { key: "equipo", href: "/equipo" },
   { key: "blog", href: "/blog" },
 ] as const
 
@@ -100,7 +98,7 @@ export function Header() {
       {
         label: tMenu("companyLabel"),
         panel: "empresa",
-        spy: ["garantia", "proceso", "faq"],
+        spy: ["equipo", "garantia", "proceso", "faq"],
         paths: ["/antes-de-contratarnos", "/baradero", "/argentina", "/zonas"],
       },
       // Free resources exist in Spanish only.

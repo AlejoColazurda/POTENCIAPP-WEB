@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "PotenciApp | Páginas web, tiendas online, apps y sistemas a medida",
-    "description": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor. Contrato, precio cerrado, factura y 2 años de garantía.",
+    "description": "Reemplazamos planillas y tareas manuales con sistemas, automatizaciones y sprints a precio cerrado. También webs, tiendas y apps. Contrato y código tuyo.",
     "ogTitle": "PotenciApp | Páginas web, tiendas online, apps y sistemas a medida",
-    "ogDescription": "Páginas web, tiendas online, apps, sistemas y publicidad para que tu empresa venda más y trabaje mejor. Contrato, precio cerrado, factura y 2 años de garantía."
+    "ogDescription": "Reemplazamos planillas y tareas manuales con sistemas, automatizaciones y sprints a precio cerrado. También webs, tiendas y apps. Contrato y código tuyo."
   },
   "megaMenu": {
     "servicesLabel": "Servicios",
@@ -19,7 +19,7 @@
       "ventas": "Marketing y ventas",
       "tecnologia": "Tecnología y seguridad",
       "trabajo": "Cómo trabajamos",
-      "donde": "Dónde estamos",
+      "nosotros": "Nosotros",
       "contacto": "Contacto"
     },
     "services": {
@@ -85,6 +85,10 @@
         "title": "Preguntas frecuentes",
         "desc": "Precios, factura y forma de trabajo"
       },
+      "equipo": {
+        "title": "Equipo",
+        "desc": "Vladimir Gonzalez y Alejo Colazurda"
+      },
       "baradero": {
         "title": "Oficina en Baradero",
         "desc": "Anchorena 1294"
@@ -117,7 +121,6 @@
     "close": "Cerrar",
     "garantia": "Garantía",
     "precios": "Precios",
-    "equipo": "Equipo",
     "blog": "Blog",
     "confianza": "Antes de contratarnos",
     "baradero": "Baradero"
@@ -142,6 +145,28 @@
         "Los clientes no te encuentran."
       ],
       "answer": "Tiene solución."
+    },
+    "formas": {
+      "title": "Tres formas de empezar. Con precio cerrado.",
+      "cta": "Quiero empezar por acá",
+      "waMessage": "Hola PotenciApp, quiero empezar por: {offer}.",
+      "items": [
+        {
+          "title": "Chau, planillas",
+          "time": "2 a 3 semanas",
+          "text": "Primero, una sesión de 90 minutos sin costo: mapeamos el proceso y armamos un prototipo que te queda. Si te sirve, construimos un módulo real que reemplaza esa planilla."
+        },
+        {
+          "title": "Un flujo con IA o WhatsApp",
+          "time": "3 semanas",
+          "text": "Automatizamos un cuello de botella por encima de los sistemas que ya usás. Una persona aprueba lo importante. No reemplazamos tu ATS, tu TMS ni tu software contable."
+        },
+        {
+          "title": "Auditoría cloud, Docker y seguridad",
+          "time": "2 semanas",
+          "text": "Revisamos gasto, contenedores, accesos y copias. Te llevás un informe priorizado y la evidencia ordenada para responder cuestionarios de seguridad."
+        }
+      ]
     },
     "ganas": {
       "title": "Esto es lo que ganás.",
@@ -202,6 +227,12 @@
     "promesa": {
       "title": "No te vendemos un servicio. <v>Resolvemos tu problema.</v>",
       "text": "Primero entendemos qué te frena. Después ponemos a trabajar todas las herramientas que tenemos a nuestro alcance hasta darte la solución."
+    },
+    "equipo": {
+      "title": "Hablás directo con nosotros.",
+      "text": "Somos de Baradero. Te escuchamos, hacemos el trabajo y respondemos por él.",
+      "close": "Sin intermediarios.",
+      "role": "Co-Founder"
     },
     "whatsapp": {
       "label": "Tech Provider de WhatsApp Business",
@@ -392,7 +423,11 @@
     "items": [
       {
         "q": "¿Cuánto cuesta un proyecto?",
-        "a": "No publicamos precios porque el alcance define el número. Lo que sí es fijo: recibís una propuesta escrita con precio cerrado antes de firmar, y ese número no se mueve. Si durante el proyecto pedís algo fuera del alcance, se cotiza aparte y también por escrito."
+        "a": "No publicamos precios porque el alcance define el número. Lo que sí es fijo: recibís una propuesta escrita con precio cerrado antes de firmar, y ese número no se mueve. Si durante el proyecto pedís algo fuera del alcance, se cotiza aparte y también por escrito. Si querés empezar por algo acotado, tenemos tres trabajos de alcance fijo: un módulo que reemplaza una planilla, un flujo automatizado o una auditoría técnica. En los tres sabés el precio antes de firmar."
+      },
+      {
+        "q": "¿Tengo que cambiar el sistema que ya uso?",
+        "a": "No. Trabajamos por encima de lo que tenés: planillas, correo, WhatsApp, tu CRM o el software de tu rubro, siempre que permita conectarse o exportar datos. Si no lo permite, te lo decimos en el diagnóstico."
       },
       {
         "q": "¿Solo hacen tiendas en Empretienda o Tiendanube?",
