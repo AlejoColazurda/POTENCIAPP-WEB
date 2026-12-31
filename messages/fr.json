@@ -250,7 +250,7 @@
         "castro": "Site de meubles sur mesure",
         "lachola": "Boutique de vêtements en ligne",
         "maxikiosco": "Commandes en ligne à toute heure",
-        "mistersandwich": "Menu et commandes en ligne",
+        "lmt": "Site pour une usine métallurgique",
         "celitatua": "Site et devis en ligne pour une tatoueuse",
         "entrecanes": "Site et réservations pour une école canine",
         "smiles": "Site et rendez-vous pour un cabinet dentaire",
@@ -352,11 +352,6 @@
         "title": "Los Increíbles",
         "category": "Distributeur · Système intégral",
         "desc": "Boutique en ligne + caisse avec stock centralisé, bons de livraison, comptes clients et caisse. PWA installable avec accès grossiste."
-      },
-      "mistersandwich": {
-        "title": "Mister Sandwich",
-        "category": "Restauration · Commande en ligne",
-        "desc": "Sandwicherie avec menu en ligne, promos du jour, panier et commande par WhatsApp, avec horaires en direct."
       },
       "celitatua": {
         "title": "Celi Tatúa",

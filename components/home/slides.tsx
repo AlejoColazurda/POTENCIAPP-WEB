@@ -404,7 +404,7 @@ const FEATURED: ProjectKey[] = [
   "gisbert", "losincreibles", "lachola",
   "celitatua", "entrecanes", "smiles",
   "kairo", "hidradock", "newbaby",
-  "castro", "mistersandwich", "maxikiosco",
+  "castro", "lmt", "maxikiosco",
 ]
 
 export async function ProjectsSlide() {

@@ -254,7 +254,7 @@
         "castro": "Web para muebles a medida",
         "lachola": "Tienda de ropa online",
         "maxikiosco": "Pedidos online a toda hora",
-        "mistersandwich": "Menú y pedidos online",
+        "lmt": "Web para metalúrgica",
         "celitatua": "Web y cotizador para tatuadora",
         "entrecanes": "Web y reservas para escuela canina",
         "smiles": "Web y turnos para odontología",
@@ -356,11 +356,6 @@
         "title": "Los Increíbles",
         "category": "Distribuidora · Sistema integral",
         "desc": "Tienda online + TPV con stock centralizado, remitos, cuenta corriente y caja. PWA instalable con acceso mayorista."
-      },
-      "mistersandwich": {
-        "title": "Mister Sandwich",
-        "category": "Gastronomía · Pedidos online",
-        "desc": "Rotisería con menú online, promos del día, carrito y pedidos por WhatsApp, con horarios de apertura en vivo."
       },
       "celitatua": {
         "title": "Celi Tatúa",

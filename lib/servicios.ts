@@ -130,7 +130,7 @@ export const SERVICIOS: Servicio[] = [
       { title: "Marcas de indumentaria, deco y regionales", desc: "Que necesitan buenas fotos, talles y variantes, y envíos a todo el país." },
       { title: "Negocios con local físico", desc: "Que quieren vender también fuera del horario del local." },
     ],
-    projects: ["lachola", "newbaby", "mistersandwich", "maxikiosco"],
+    projects: ["lachola", "newbaby", "losincreibles", "maxikiosco"],
     faq: [
       {
         q: "¿Me conviene una tienda a medida o Tiendanube?",
@@ -142,7 +142,7 @@ export const SERVICIOS: Servicio[] = [
       },
       {
         q: "¿Puedo ver tiendas que hayan hecho?",
-        a: "Sí. La Chola, New Baby y Mister Sandwich están en vivo y vendiendo. Podés abrirlas y comprar como cualquier cliente.",
+        a: "Sí. La Chola, New Baby y Los Increíbles están en vivo y vendiendo. Podés abrirlas y comprar como cualquier cliente.",
       },
       {
         q: "¿También pueden publicar mis productos en Mercado Libre?",
