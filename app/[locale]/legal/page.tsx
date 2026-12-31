@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { setRequestLocale, getTranslations } from "next-intl/server"
 import { FileSignature, ShieldCheck } from "lucide-react"
 import { COMPANY } from "@/lib/company"
+import { pageMetadata } from "@/lib/pages"
 
 type Block = { h: string; p: string }
 
@@ -13,10 +14,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "legal" })
-  return {
-    title: `${t("termsTitle")} · PotenciApp`,
-    robots: { index: false },
-  }
+  return pageMetadata({
+    path: "/legal",
+    locale,
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+  })
 }
 
 export default async function LegalPage({

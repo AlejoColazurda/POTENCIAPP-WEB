@@ -35,6 +35,19 @@ export function legalLang(locale: string): LegalLang {
   return locale === "es" ? "es" : "en"
 }
 
+/**
+ * Canonical and hreflang of a platform legal page. /pt and /fr show the
+ * English text, so they point at the English URL instead of at themselves.
+ */
+export function legalAlternates(key: LegalDocKey, locale: string) {
+  const es = LEGAL_PATHS[key]
+  const en = `/en${es}`
+  return {
+    canonical: legalLang(locale) === "es" ? es : en,
+    languages: { es, en, "x-default": es },
+  }
+}
+
 const { address } = COMPANY
 const WA = `+${WA_PHONE.slice(0, 2)} ${WA_PHONE.slice(2, 3)} ${WA_PHONE.slice(3, 7)} ${WA_PHONE.slice(7)}`
 const ADDRESS = `${address.street}, ${address.locality}, ${address.region}, ${address.countryName}`

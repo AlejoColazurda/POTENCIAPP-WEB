@@ -80,12 +80,12 @@ export interface BlogPost {
 /** What a card needs. The full post would be serialized into the page for nothing. */
 export type BlogCardPost = Pick<
   BlogPost,
-  "slug" | "title" | "summary" | "coverImage" | "category" | "tags" | "publishedAt" | "readingTime" | "featured"
+  "slug" | "title" | "summary" | "coverImage" | "category" | "tags" | "publishedAt" | "readingTime" | "featured" | "translated"
 > & { author: Pick<Author, "name"> }
 
 export function toCardPost(p: BlogPost): BlogCardPost {
-  const { slug, title, summary, coverImage, category, tags, publishedAt, readingTime, featured } = p
-  return { slug, title, summary, coverImage, category, tags, publishedAt, readingTime, featured, author: { name: p.author.name } }
+  const { slug, title, summary, coverImage, category, tags, publishedAt, readingTime, featured, translated } = p
+  return { slug, title, summary, coverImage, category, tags, publishedAt, readingTime, featured, translated, author: { name: p.author.name } }
 }
 
 export interface BlogFilterOptions {
