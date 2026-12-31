@@ -3,7 +3,7 @@ const DEMOS_INDEX = "https://demo.potenciapp.com"
 
 export type ProjectKey =
   | "maxikiosco" | "lachola" | "newbaby" | "gisbert"
-  | "castro" | "entrecanes" | "losincreibles" | "mistersandwich"
+  | "castro" | "entrecanes" | "losincreibles"
   | "celitatua" | "smiles" | "kairo" | "hidradock"
   | "jazcal" | "sportivo" | "lmt" | "fussinato"
 
@@ -72,14 +72,6 @@ export const PROJECTS: Project[] = [
     tags: ["POS", "ERP", "PWA"],
   },
   {
-    key: "mistersandwich",
-    url: "https://www.mistersandwich.com.ar",
-    image: "/demos/mistersandwich.webp",
-    live: true,
-    handle: "mistersandwich.com.ar",
-    tags: ["Delivery", "E-commerce", "WhatsApp API"],
-  },
-  {
     key: "celitatua",
     url: "https://celitatua.com.ar",
     image: "/demos/celitatua.webp",
@@ -135,9 +127,10 @@ export const PROJECTS: Project[] = [
   },
   {
     key: "lmt",
-    url: `${DEMOS_INDEX}/web/lmt-metalurgica/`,
+    url: "https://metalurgicaintegral.com.ar",
     image: "/demos/lmt.webp",
-    handle: "DEMO",
+    live: true,
+    handle: "metalurgicaintegral.com.ar",
     tags: ["Landing", "SEO", "WhatsApp API"],
   },
   {

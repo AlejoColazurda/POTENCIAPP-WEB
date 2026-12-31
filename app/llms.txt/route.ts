@@ -98,7 +98,7 @@ ${zonaPages}
 - https://amoblamientoscastro.com.ar
 - https://entrecanes.com.ar
 - https://losincreibles.com.ar
-- https://mistersandwich.com.ar
+- https://metalurgicaintegral.com.ar
 - https://celitatua.com.ar
 - https://smilesdelsur.com
 - https://www.barberiakairo.com.ar
