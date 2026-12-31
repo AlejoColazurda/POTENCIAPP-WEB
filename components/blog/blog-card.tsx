@@ -1,5 +1,6 @@
 "use client"
 
+import NextLink from "next/link"
 import { useLocale, useTranslations } from "next-intl"
 import { ArrowUpRight, Clock } from "lucide-react"
 import { Link } from "@/i18n/navigation"
@@ -20,8 +21,13 @@ export function BlogCard({ post, featured = false, as: Heading = "h3" }: BlogCar
   const locale = useLocale()
   const authorName = post.author.name?.trim() || t("roleTeam")
 
+  // An article without a translation only has its Spanish URL. Linking to
+  // /en/blog/… would send Google to a copy it cannot index; readers in another
+  // language are still taken to their own version by the middleware.
+  const CardLink = post.translated === false ? NextLink : Link
+
   return (
-    <Link
+    <CardLink
       href={`/blog/${post.slug}`}
       className={cn(
         "group flex h-full flex-col overflow-hidden rounded-none border border-[#1A1A1A] bg-[#111111] shadow-lg transition-colors hover:border-[#22F23A]/50 focus-visible:outline-none",
@@ -73,6 +79,6 @@ export function BlogCard({ post, featured = false, as: Heading = "h3" }: BlogCar
           </span>
         </div>
       </div>
-    </Link>
+    </CardLink>
   )
 }

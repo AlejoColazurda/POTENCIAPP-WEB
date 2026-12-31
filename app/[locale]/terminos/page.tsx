@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { setRequestLocale } from "next-intl/server"
 import { LegalDocPage } from "@/components/legal-doc"
-import { LEGAL_PATHS, legalDoc } from "@/lib/legal-plataforma"
+import { legalAlternates, legalDoc } from "@/lib/legal-plataforma"
 
 /** Meta reads this URL from the app settings: keep the route stable. */
 export async function generateMetadata({
@@ -14,9 +14,7 @@ export async function generateMetadata({
   return {
     title: `${doc.title} · PotenciApp`,
     description: doc.intro,
-    alternates: {
-      canonical: locale === "es" ? LEGAL_PATHS.terminos : `/${locale}${LEGAL_PATHS.terminos}`,
-    },
+    alternates: legalAlternates("terminos", locale),
   }
 }
 
